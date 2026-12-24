@@ -11,7 +11,7 @@ Every morning a few facts about the day (the market, the weather, drought, the n
 - **Rejected** appears once or twice a week. It shows a negative that FSA staff refused by punching a hole in it.
 - **The date** opens a calendar of past days.
 - **Double click** a picture to fill the screen with it.
-- **Visitors** can name the mood they see in a picture, next to the one Claude sees, with a short comment. No sign-in. Entries wait for approval.
+- **Visitors** (off until a database is connected) can name the mood they see in a picture, next to the one Claude sees, with a short comment. No sign-in. Entries wait for approval.
 - **Info** lists the credits and every source.
 - **H**, or a click on the white, hides or brings back the buttons.
 
