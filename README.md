@@ -11,15 +11,29 @@ Every morning a few facts about the day (the market, the weather, drought, the n
 - **Rejected** appears once or twice a week. It shows a negative that FSA staff refused by punching a hole in it.
 - **The date** opens a calendar of past days.
 - **Double click** a picture to fill the screen with it.
+- **Visitors** can name the mood they see in a picture, next to the one Claude sees, with a short comment. No sign-in. Entries wait for approval.
 - **Info** lists the credits and every source.
 - **H**, or a click on the white, hides or brings back the buttons.
 
 ## Files
 
-- `index.html` is the whole page. It needs no server or build tools.
+- `index.html` is the whole page. It needs no server or build tools; the visitor moods stay hidden when there is no database.
 - `days/` holds one file per day. `daily/build.py` checks them and writes `days.js`, which the page reads.
 - `img/` holds the photographs.
+- `api/` holds the two Vercel functions that store and approve visitor moods, and `moderate.html` is the page for approving them.
 - `daily/` holds the scripts that collect the day's figures, draw photographs and test the page.
+
+## Visitor moods
+
+They need a free Upstash Redis database and one setting in Vercel:
+
+1. In the Vercel project, open **Storage**, create an **Upstash for Redis** database on the free plan and connect it to this project.
+2. In **Settings > Environment Variables**, add `MODERATOR_KEY`, a password of at least 12 characters that you make up.
+3. Redeploy. Approve or delete entries at `/moderate.html` with that password.
+
+To show entries at once, without approval, add `COMMENTS` with the value `open`.
+
+Stored: the mood, the comment, the picture and the time. A scrambled form of the visitor's address is kept for ten minutes to limit spam.
 
 ## Credits
 

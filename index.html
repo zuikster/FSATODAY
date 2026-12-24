@@ -54,6 +54,15 @@ p{margin:0}
 #about dt{font-weight:600}#about dd{margin:0}
 #about .q{font-size:13px;color:#555;margin-top:20px}
 #shut{margin-top:28px}
+#views{margin:12px 0 20px}
+#said{list-style:none;margin:8px 0 0;padding:0;font-size:13px;max-height:180px;overflow-y:auto}#said li{margin-top:6px;overflow-wrap:anywhere}
+#say{display:grid;gap:8px;margin-top:16px;justify-items:start}
+#say label{font-size:13px;font-weight:600}
+#say input,#say textarea{width:100%;font:inherit;font-size:16px;color:#000;background:#eee;border:0;border-radius:8px;padding:10px 12px;resize:vertical}
+#say ::placeholder{color:#595959}
+#say :focus-visible{outline:2px solid #000;outline-offset:2px}
+#website{position:absolute;left:-9999px}
+#told:empty{display:none}
 #nav{display:flex;gap:8px;margin-top:22px}
 #full{position:fixed;inset:0;z-index:50;background:#fff;display:flex;cursor:pointer}
 #full img{width:100%;height:100%;object-fit:contain}
@@ -79,7 +88,7 @@ p{margin:0}
 </style></head><body>
 <main id="void" aria-label="Floating photographs"></main>
 <div id="near" role="dialog" aria-modal="false" aria-label="Photograph and its story" hidden><section>
-<img id="big" alt=""><div id="text"><h1 id="line"></h1><p id="cap"></p><p id="context"></p><p id="story"></p><dl id="facts"></dl><p id="why" class="q"></p><p id="src" class="q"></p>
+<img id="big" alt=""><div id="text"><h1 id="line"></h1><p id="cap"></p><p id="context"></p><p id="story"></p><dl id="facts"></dl><p id="why" class="q"></p><div id="views" hidden><p id="seen" class="q"></p><ul id="said"></ul><form id="say"><label for="mood">What mood do you see?</label><input id="mood" maxlength="30" autocomplete="off" required placeholder="One to three words"><textarea id="note" maxlength="280" rows="2" aria-label="Why? (optional)" placeholder="Why? (optional)"></textarea><input id="website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><button>Add yours</button><p id="told" class="q" role="status"></p></form></div><p id="src" class="q"></p>
 <div id="nav"><button id="prev">Previous</button><button id="next">Next</button><button id="back">Back</button></div></div>
 </section></div>
 <div id="about" role="dialog" aria-modal="false" aria-label="About this exhibition" hidden><article>
@@ -87,6 +96,7 @@ p{margin:0}
 <p>A project by <a href="https://yurenev.com" target="_blank" rel="noopener">Alexey Yurenev</a>.</p>
 <p>Every day, a few facts about the present are answered by photographs from the past. The pictures were made between 1935 and 1943 by photographers working for the Farm Security Administration and its successor, the Office of War Information.</p>
 <p>They are drawn at random from the archive, and then chosen for their mood by an AI, Claude, made by Anthropic. Claude also writes the stories, and says why it picked each picture. Once or twice a week there is also a picture the FSA itself rejected. The moods are its own reading, not part of the archive.</p>
+<p>Visitors can name the mood they see beside it. That stores the mood, the comment, the picture and the time. A scrambled form of the visitor’s internet address is kept for ten minutes to limit spam.</p>
 <h2>Sources</h2>
 <dl><dt>Photographs</dt><dd><a href="https://www.loc.gov/collections/fsa-owi-black-and-white-negatives/" target="_blank" rel="noopener">Library of Congress</a>, loc.gov API. Farm Security Administration/Office of War Information Collection, Prints &amp; Photographs Division. Every picture shown is listed there with “No known restrictions.”</dd><dt>Economic data</dt><dd><a href="https://fred.stlouisfed.org/" target="_blank" rel="noopener">FRED</a>, Federal Reserve Bank of St. Louis, which republishes the seven series below.</dd><dt>Stock market</dt><dd><a href="https://fred.stlouisfed.org/series/DJIA" target="_blank" rel="noopener">Dow Jones Industrial Average</a>, © S&amp;P Dow Jones Indices LLC.</dd><dt>Market fear</dt><dd><a href="https://fred.stlouisfed.org/series/VIXCLS" target="_blank" rel="noopener">Cboe Volatility Index, VIX</a>, © Chicago Board Options Exchange, Inc.</dd><dt>Uncertainty</dt><dd><a href="https://fred.stlouisfed.org/series/USEPUINDXD" target="_blank" rel="noopener">Economic Policy Uncertainty Index</a> by Scott R. Baker, Nick Bloom and Steven J. Davis.</dd><dt>Unemployment claims</dt><dd><a href="https://fred.stlouisfed.org/series/ICSA" target="_blank" rel="noopener">Initial Claims</a>, U.S. Employment and Training Administration.</dd><dt>Gasoline</dt><dd><a href="https://fred.stlouisfed.org/series/GASREGW" target="_blank" rel="noopener">US Regular All Formulations Gas Price</a>, U.S. Energy Information Administration.</dd><dt>Food prices</dt><dd><a href="https://fred.stlouisfed.org/series/APU0000709112" target="_blank" rel="noopener">Average prices</a>, U.S. Bureau of Labor Statistics.</dd><dt>Crop prices</dt><dd><a href="https://fred.stlouisfed.org/series/PWHEAMTUSDM" target="_blank" rel="noopener">Primary Commodity Prices</a>, © International Monetary Fund.</dd><dt>Drought</dt><dd><a href="https://droughtmonitor.unl.edu/" target="_blank" rel="noopener">U.S. Drought Monitor</a> data service. Data courtesy of NDMC. The Drought Monitor is produced by the National Drought Mitigation Center at the University of Nebraska-Lincoln with USDA, NOAA and NASA.</dd><dt>Weather</dt><dd><a href="https://www.weather.gov/documentation/services-web-api" target="_blank" rel="noopener">National Weather Service API</a>, and news reports linked beside each picture.</dd><dt>Solar storms</dt><dd><a href="https://www.swpc.noaa.gov/" target="_blank" rel="noopener">NOAA Space Weather Prediction Center</a> data service.</dd><dt>Moon and daylight</dt><dd>Calculated with <a href="https://rhodesmill.org/pyephem/" target="_blank" rel="noopener">PyEphem</a>.</dd><dt>News mood</dt><dd><a href="https://www.gdeltproject.org/" target="_blank" rel="noopener">The GDELT Project</a>, Global Knowledge Graph.</dd><dt>Refugees</dt><dd><a href="https://www.unhcr.org/refugee-statistics" target="_blank" rel="noopener">UNHCR Refugee Data Finder</a>, population statistics API.</dd></dl>
 <p class="q">This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis. None of these organizations sponsors or endorses this project.</p>
@@ -145,14 +155,32 @@ function near(i,q=null){
   const list=pics(), first=open<0&&!q; one=q; open=q?0:(i+list.length)%list.length; const p=q||list[open], s=q?null:DAYS[day].signals[p.s];
   from=first?figs[open].el.querySelector('img').getBoundingClientRect():null;
   $('big').src='img/'+p.id+'.jpg'; $('big').alt=p.alt; $('big').width=p.w; $('big').height=p.h; $('big').style.cssText='width:auto;height:auto';
-  $('line').textContent=s?s.line:p.rejected?'Rejected, '+p.when+'.':p.exact?'On this day, '+p.when+'.':'This month, '+p.when+'. The archive does not record the day.'; $('prev').hidden=$('next').hidden=!!q; $('cap').textContent=p.cap+' '+(q?'':p.when+'. ')+'Photograph by '+p.photographer+'.'; $('facts').replaceChildren(...[['Who',p.who],['What',p.alt],['Where',p.where],['When',p.when],['Photographer',p.bio],['Credit',p.credit]].flatMap(([k,v])=>[el('dt',{textContent:k}),el('dd',{textContent:v})])); $('context').textContent=p.rejected?REJECTED:''; $('story').textContent=q?'':p.story; $('why').textContent=q?'':'Mood: '+p.mood+'. '+p.why[0].toUpperCase()+p.why.slice(1);
+  $('line').textContent=s?s.line:p.rejected?'Rejected, '+p.when+'.':p.exact?'On this day, '+p.when+'.':'This month, '+p.when+'. The archive does not record the day.'; $('prev').hidden=$('next').hidden=!!q; $('cap').textContent=p.cap+' '+(q?'':p.when+'. ')+'Photograph by '+p.photographer+'.'; $('facts').replaceChildren(...[['Who',p.who],['What',p.alt],['Where',p.where],['When',p.when],['Photographer',p.bio],['Credit',p.credit]].flatMap(([k,v])=>[el('dt',{textContent:k}),el('dd',{textContent:v})])); $('context').textContent=p.rejected?REJECTED:''; $('story').textContent=q?'':p.story; $('why').textContent=q?'':'Claude sees '+p.mood+'. '+p.why[0].toUpperCase()+p.why.slice(1);
   const a=(h,t)=>el('a',{href:h,textContent:t,target:'_blank',rel:'noopener'});
   $('src').replaceChildren(a('https://www.loc.gov/item/'+p.id+'/','Library of Congress record'),...(s?['. Signal: ',a(s.url,s.src),'.']:p.rejected?['. ',a('https://tile.loc.gov/storage-services/master/pnp/ppbd/11500/11579.pdf','How the FSA rejected pictures (PDF)'),'.']:['.']));
+  views(p.id);
   $('near').hidden=false; $('near').scrollTop=0; V.inert=true;
   if(from&&!still.matches){const r=$('big').getBoundingClientRect();
     $('big').animate([{transformOrigin:'0 0',transform:`translate(${from.x-r.x}px,${from.y-r.y}px) scale(${from.width/r.width})`},{transformOrigin:'0 0',transform:'none'}],{duration:650,easing:'cubic-bezier(.2,.7,.2,1)'});
     $('text').animate([{opacity:0},{opacity:1}],{duration:700})}
   $(q?'back':'next').focus({preventScroll:true});
+}
+// what visitors see in the picture. Stays hidden where the site has no database, such as in a local copy
+let shownFor='';
+async function views(id){
+  shownFor=id; $('views').hidden=true; $('say').reset(); $('told').textContent='';
+  if(location.protocol==='file:')return;
+  const r=await fetch('api/moods?id='+id).catch(()=>null), j=r?.ok?await r.json().catch(()=>null):null; if(!j?.moods||shownFor!==id)return;
+  const n=new Map; j.moods.forEach(m=>n.set(m.mood,(n.get(m.mood)||0)+1));
+  $('seen').textContent=n.size?'Visitors see '+[...n].sort((a,b)=>b[1]-a[1]).slice(0,12).map(([m,k])=>k>1?m+' ('+k+')':m).join(', ')+'.':'No visitor has named a mood yet.';
+  $('said').replaceChildren(...j.moods.filter(m=>m.comment).map(m=>{const l=el('li');l.append(el('b',{textContent:m.mood+'. '}),m.comment);return l})); $('views').hidden=false;
+}
+async function say(e){
+  e.preventDefault(); const id=shownFor, b=$('say').querySelector('button'); b.disabled=true; $('told').textContent='Sending.';
+  const r=await fetch('api/moods',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id,mood:$('mood').value,comment:$('note').value,website:$('website').value})}).catch(()=>null), j=await r?.json().catch(()=>null);
+  b.disabled=false; if(shownFor!==id)return;
+  if(!r?.ok){$('told').textContent=j?.error||'This could not be sent. Please try again.';return}
+  if(j.shown)await views(id); else $('say').reset(); if(shownFor===id)$('told').textContent=j.shown?'Thank you. Yours is up.':'Thank you. Yours will appear once it is approved.';
 }
 function away(){if(open<0)return; const i=open; open=-1; one=null; $('near').hidden=true; V.inert=false; figs[i]?.el.querySelector('button').focus({preventScroll:true})}
 function about(v){if(v)away(); $('about').hidden=!v; toggleCal(false); V.inert=v; $('info').setAttribute('aria-pressed',v); if(v){$('about').scrollTop=0;$('about').querySelector('h1').focus({preventScroll:true})}}
@@ -180,13 +208,14 @@ function full(p){
 function unfull(){if($('full').hidden)return; $('full').hidden=true; tip(''); if(document.fullscreenElement)document.exitFullscreen().catch(()=>{})}
 function menus(v=$('ui').hidden){$('ui').hidden=!v; toggleCal(false); tip(v?'':(matchMedia('(hover:none)').matches?'Tap the white to bring the buttons back':'Press H or click the white to bring the buttons back'))}
 $('refresh').onclick=()=>go(day,(set+1)%DAYS[day].sets.length);
-$('date').onclick=()=>toggleCal(); for(const k of['thisday','rejected'])$(k).onclick=()=>solo(k); $('hide').onclick=()=>menus(false); $('pm').onclick=()=>month(-1); $('nm').onclick=()=>month(1);
+$('date').onclick=()=>toggleCal(); for(const k of['thisday','rejected'])$(k).onclick=()=>solo(k); $('hide').onclick=()=>menus(false); $('say').onsubmit=say; $('pm').onclick=()=>month(-1); $('nm').onclick=()=>month(1);
 $('prev').onclick=()=>near(open-1); $('next').onclick=()=>near(open+1); $('back').onclick=away; $('big').onclick=()=>twice(()=>{},()=>full(one||pics()[open]));
 $('full').onclick=()=>twice(unfull,unfull); document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement)unfull()}); $('info').onclick=()=>about($('about').hidden); $('shut').onclick=()=>{about(false);$('info').focus()};
 const white=e=>{if(e.target.closest('button,a,img,#text'))return; if(!$('cal').hidden)toggleCal(false); else if($('ui').hidden)menus(true); else if(!$('about').hidden)about(false); else if(open>=0)away()};
 V.addEventListener('click',white); $('near').addEventListener('click',white); $('about').addEventListener('click',e=>{if(!e.target.closest('article')||$('ui').hidden)white(e)});
 addEventListener('keydown',e=>{if(e.metaKey||e.ctrlKey||e.altKey)return;
   if(!$('full').hidden){if(e.key==='Escape')unfull(); return}
+  if(e.target.matches?.('input,textarea')){if(e.key==='Escape')e.target.blur(); return}
   if(e.key==='h'||e.key==='H')menus(); if(e.key==='Escape')!$('cal').hidden?toggleCal(false):$('about').hidden?away():about(false);
   if(one)return; if($('about').hidden&&open>=0&&e.key==='ArrowRight')near(open+1); if(open>=0&&e.key==='ArrowLeft')near(open-1)});
 addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5}});

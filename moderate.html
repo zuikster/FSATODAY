@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Visitor moods</title><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:light}*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0 auto;max-width:760px;padding:24px 20px 80px;background:#fff;color:#000;font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+h1{font-size:21px;margin:0 0 14px}h2{font-size:15px;margin:32px 0 10px}p{margin:0}
+button,input{font:inherit;font-size:13px;border:0;border-radius:8px;background:#eee;min-height:44px;padding:0 14px;color:#000}button{cursor:pointer}button:hover{background:#ddd}
+:focus-visible{outline:2px solid #000;outline-offset:3px}
+form{display:flex;gap:8px;flex-wrap:wrap}
+article{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;padding:14px 0;border-top:1px solid #ddd}article img{width:100%}
+article div{overflow-wrap:anywhere}article p+p{color:#555;font-size:13px}nav{display:flex;gap:8px;margin-top:10px}
+</style></head><body>
+<h1>Visitor moods</h1>
+<form id="in"><label for="key" hidden>Key</label><input id="key" type="password" placeholder="Moderator key" autocomplete="current-password" required><button>Open</button></form>
+<p id="say" role="status"></p>
+<section id="all" hidden><h2 id="w"></h2><div id="waiting"></div><h2 id="s"></h2><div id="shown"></div></section>
+<script>
+const $=i=>document.getElementById(i), el=(t,p={})=>Object.assign(document.createElement(t),p); let key=sessionStorage.moderator||'';
+async function ask(body){
+  $('say').textContent='';
+  const r=await fetch('api/moderate',{method:'POST',headers:{'Content-Type':'application/json',Authorization:'Bearer '+encodeURIComponent(key)},body:JSON.stringify(body)}).catch(()=>null), j=await r?.json().catch(()=>null);
+  if(!r?.ok){$('say').textContent=j?.error||'No answer. Try again.'; if(r?.status===401){sessionStorage.removeItem('moderator');$('in').hidden=false;$('all').hidden=true} return}
+  sessionStorage.moderator=key; $('in').hidden=true; $('all').hidden=false;
+  $('w').textContent='Waiting: '+j.waiting.length; $('s').textContent='On the site: '+j.shown.length;
+  const row=(x,wait)=>{const a=el('article'),d=el('div'),n=el('nav'),b=(t,act)=>{const q=el('button',{textContent:t});q.onclick=()=>ask({do:act,key:x.key,id:x.id});n.append(q)};
+    d.append(el('p',{textContent:x.mood+(x.comment?': '+x.comment:'')}),el('p',{textContent:new Date(x.at).toLocaleString()})); if(wait)b('Approve','approve'); b('Delete','delete'); d.append(n);
+    a.append(el('img',{src:'img/'+encodeURIComponent(x.id)+'.jpg',alt:''}),d); return a};
+  $('waiting').replaceChildren(...j.waiting.map(x=>row(x,true))); $('shown').replaceChildren(...j.shown.map(x=>row(x,false)));
+}
+$('in').onsubmit=e=>{e.preventDefault();key=$('key').value;$('key').value='';ask({do:'list'})}; if(key)ask({do:'list'});
+</script></body></html>

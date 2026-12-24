@@ -33,4 +33,5 @@ bad += [f'more than two rejected pictures in one week: {w}' for w in week.values
 if bad:
     sys.exit('\n'.join(bad))
 open(f'{HOME}/days.js', 'w').write('// Written by daily/build.py from days/*.json.\nconst DAYS=' + json.dumps(days, ensure_ascii=False, indent=1) + ';\n')
+json.dump(sorted(seen), open(f'{HOME}/photos.json', 'w'))
 print(len(days), 'days,', len(seen), 'photographs. days.js written.')
