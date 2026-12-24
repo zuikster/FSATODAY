@@ -184,7 +184,7 @@ async function say(e){
   if(j.shown)await views(id); else $('say').reset(); if(shownFor===id)$('told').textContent=j.shown?'Thank you. Yours is up.':'Thank you. Yours will appear once it is approved.';
 }
 function away(){if(open<0)return; const i=open; open=-1; one=null; $('near').hidden=true; V.inert=false; figs[i]?.el.querySelector('button').focus({preventScroll:true})}
-function about(v){if(v)away(); $('about').hidden=!v; toggleCal(false); V.inert=v; $('info').setAttribute('aria-pressed',v); if(v){$('about').scrollTop=0;$('about').querySelector('h1').focus({preventScroll:true})}}
+function about(v){if(v){away(); if($('kept').hidden&&location.protocol!=='file:')fetch('api/moods?id='+pics()[0].id).then(r=>{if(r.ok)$('kept').hidden=false}).catch(()=>{})} $('about').hidden=!v; toggleCal(false); V.inert=v; $('info').setAttribute('aria-pressed',v); if(v){$('about').scrollTop=0;$('about').querySelector('h1').focus({preventScroll:true})}}
 function go(d,s=0){about(false); away(); day=d; set=s; show(); cal()}
 const REJECTED='Until about 1939, the FSA’s photography office, run by Roy Stryker, punched a hole through many of the 35mm negatives it had decided not to print.';
 function cal(){

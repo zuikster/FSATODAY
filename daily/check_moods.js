@@ -26,6 +26,7 @@ const web = http.createServer(async (q, r) => {
   ok('moderation needs the key', (await post('moderate', { do: 'list' })).status === 401); ok('no key in the clear', !JSON.stringify(N).includes('2.2.2.2'));
   const b = await pup.launch({ executablePath: '/usr/bin/google-chrome', args: ['--no-sandbox'] }), g = await b.newPage(), wait = t => new Promise(r => setTimeout(r, t));
   g.on('pageerror', e => bad.push('page error: ' + e.message)); await g.setViewport({ width: 1366, height: 800 }); await g.goto(at); await wait(900);
+  await g.click('#info'); await wait(300); ok('Info says what is stored', await g.$eval('#kept', e => !e.hidden)); await g.click('#shut'); await wait(300);
   await g.click('.f:not(.gone) img'); await wait(1000); ok('form is there', await g.$eval('#views', e => !e.hidden));
   await g.type('#mood', 'Homesick h'); await g.type('#note', '<img src=x onerror=alert(1)> She holds the doll like luggage.'); ok('typing h keeps the buttons', await g.$eval('#ui', e => !e.hidden));
   await g.click('#say button'); await wait(500); ok('waits for approval', /approved/.test(await g.$eval('#told', e => e.textContent)));
