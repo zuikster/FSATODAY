@@ -290,6 +290,20 @@ const DAYS={
    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF34-062085-D",
    "w": 1024,
    "h": 780
+  },
+  "rejected": {
+   "id": "2017735408",
+   "rejected": true,
+   "when": "January 1937",
+   "cap": "Untitled. Possibly related to “Woman flood refugee in schoolhouse at Sikeston, Missouri.”",
+   "alt": "A young woman seen from the side holds a small child who has moved and blurred; other women and children sit behind them, and the punched hole falls on her arm.",
+   "where": "Probably a schoolhouse in Sikeston, Missouri",
+   "who": "Unidentified. The negative reached the Library with no caption. The date, place and photographer come from a related negative.",
+   "photographer": "Russell Lee",
+   "bio": "Russell Lee (1903–1986) trained as a chemical engineer, then turned to painting and photography. He joined the project in 1936 and was known for using direct flash indoors.",
+   "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-011153-M5",
+   "w": 1024,
+   "h": 719
   }
  },
  "2026-12-22": {
@@ -737,6 +751,20 @@ const DAYS={
    "bio": "John Vachon (1914–1975) joined the FSA in 1936 as an assistant messenger and learned photography while looking after its picture files. He was later a staff photographer for Look.",
    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF34-064191-D",
    "w": 794,
+   "h": 1024
+  },
+  "rejected": {
+   "id": "2017716367",
+   "rejected": true,
+   "when": "August 1936",
+   "cap": "Untitled. Possibly related to “Vermont farmer and sheep near North Troy.”",
+   "alt": "A man with a white mustache, straw hat and suspenders stands in a stony pasture holding a shallow tin; the punched hole hangs in the air above it.",
+   "where": "Probably near North Troy, Vermont",
+   "who": "Unidentified. The negative reached the Library with no caption. The date, place and photographer come from a related negative.",
+   "photographer": "Carl Mydans",
+   "bio": "Carl Mydans (1907–2004) joined the program in 1935 and left the next year to become one of Life’s first staff photographers. He was later held prisoner by the Japanese for nearly two years.",
+   "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-000783-M5",
+   "w": 756,
    "h": 1024
   }
  }

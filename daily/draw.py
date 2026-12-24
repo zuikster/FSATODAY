@@ -23,7 +23,7 @@ def curl(url, out=None):
 
 def used():
     days = [json.load(open(f)) for f in glob.glob(f'{HOME}/days/*.json')]
-    return {p['id'] for d in days for s in d['sets'] for p in s} | {d['thisday']['id'] for d in days if d.get('thisday')}
+    return {p['id'] for d in days for s in d['sets'] for p in s} | {d[k]['id'] for d in days for k in ('thisday', 'rejected') if d.get(k)}
 
 
 def draw(work):

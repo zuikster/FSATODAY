@@ -67,10 +67,11 @@ p{margin:0}
 #ui{top:auto;bottom:12px;right:12px;width:auto;flex-direction:row;flex-wrap:wrap}
 #ui>button{flex:1 0 auto;padding:0 8px;white-space:nowrap}
 #ui i{display:none}
-#about article{padding:24px 20px 96px}
+#ui:has(#rejected:not([hidden]))>button{flex-basis:30%}
+#about article{padding:24px 20px 140px}
 #about dl{display:block}#about dd{margin-bottom:14px}
 #cal{order:-1;width:100%;max-width:360px;padding:10px;margin:auto}
-#near section{display:block;padding:20px 20px 96px}
+#near section{display:block;padding:20px 20px 140px}
 #near img{max-height:62vh;margin:0 auto 22px}
 #text{margin:auto;max-width:34em}
 #tip{bottom:72px}
@@ -78,20 +79,20 @@ p{margin:0}
 </style></head><body>
 <main id="void" aria-label="Floating photographs"></main>
 <div id="near" role="dialog" aria-modal="false" aria-label="Photograph and its story" hidden><section>
-<img id="big" alt=""><div id="text"><h1 id="line"></h1><p id="cap"></p><p id="story"></p><dl id="facts"></dl><p id="why" class="q"></p><p id="src" class="q"></p>
+<img id="big" alt=""><div id="text"><h1 id="line"></h1><p id="cap"></p><p id="context"></p><p id="story"></p><dl id="facts"></dl><p id="why" class="q"></p><p id="src" class="q"></p>
 <div id="nav"><button id="prev">Previous</button><button id="next">Next</button><button id="back">Back</button></div></div>
 </section></div>
 <div id="about" role="dialog" aria-modal="false" aria-label="About this exhibition" hidden><article>
 <h1 tabindex="-1">FSA Today</h1>
 <p>A project by <a href="https://yurenev.com" target="_blank" rel="noopener">Alexey Yurenev</a>.</p>
 <p>Every day, a few facts about the present are answered by photographs from the past. The pictures were made between 1935 and 1943 by photographers working for the Farm Security Administration and its successor, the Office of War Information.</p>
-<p>They are drawn at random from the archive, and then chosen for their mood by an AI, Claude, made by Anthropic. Claude also writes the stories, and says why it picked each picture. The moods are its own reading, not part of the archive.</p>
+<p>They are drawn at random from the archive, and then chosen for their mood by an AI, Claude, made by Anthropic. Claude also writes the stories, and says why it picked each picture. Once or twice a week there is also a picture the FSA itself rejected. The moods are its own reading, not part of the archive.</p>
 <h2>Sources</h2>
 <dl><dt>Photographs</dt><dd><a href="https://www.loc.gov/collections/fsa-owi-black-and-white-negatives/" target="_blank" rel="noopener">Library of Congress</a>, loc.gov API. Farm Security Administration/Office of War Information Collection, Prints &amp; Photographs Division. Every picture shown is listed there with “No known restrictions.”</dd><dt>Economic data</dt><dd><a href="https://fred.stlouisfed.org/" target="_blank" rel="noopener">FRED</a>, Federal Reserve Bank of St. Louis, which republishes the seven series below.</dd><dt>Stock market</dt><dd><a href="https://fred.stlouisfed.org/series/DJIA" target="_blank" rel="noopener">Dow Jones Industrial Average</a>, © S&amp;P Dow Jones Indices LLC.</dd><dt>Market fear</dt><dd><a href="https://fred.stlouisfed.org/series/VIXCLS" target="_blank" rel="noopener">Cboe Volatility Index, VIX</a>, © Chicago Board Options Exchange, Inc.</dd><dt>Uncertainty</dt><dd><a href="https://fred.stlouisfed.org/series/USEPUINDXD" target="_blank" rel="noopener">Economic Policy Uncertainty Index</a> by Scott R. Baker, Nick Bloom and Steven J. Davis.</dd><dt>Unemployment claims</dt><dd><a href="https://fred.stlouisfed.org/series/ICSA" target="_blank" rel="noopener">Initial Claims</a>, U.S. Employment and Training Administration.</dd><dt>Gasoline</dt><dd><a href="https://fred.stlouisfed.org/series/GASREGW" target="_blank" rel="noopener">US Regular All Formulations Gas Price</a>, U.S. Energy Information Administration.</dd><dt>Food prices</dt><dd><a href="https://fred.stlouisfed.org/series/APU0000709112" target="_blank" rel="noopener">Average prices</a>, U.S. Bureau of Labor Statistics.</dd><dt>Crop prices</dt><dd><a href="https://fred.stlouisfed.org/series/PWHEAMTUSDM" target="_blank" rel="noopener">Primary Commodity Prices</a>, © International Monetary Fund.</dd><dt>Drought</dt><dd><a href="https://droughtmonitor.unl.edu/" target="_blank" rel="noopener">U.S. Drought Monitor</a> data service. Data courtesy of NDMC. The Drought Monitor is produced by the National Drought Mitigation Center at the University of Nebraska-Lincoln with USDA, NOAA and NASA.</dd><dt>Weather</dt><dd><a href="https://www.weather.gov/documentation/services-web-api" target="_blank" rel="noopener">National Weather Service API</a>, and news reports linked beside each picture.</dd><dt>Solar storms</dt><dd><a href="https://www.swpc.noaa.gov/" target="_blank" rel="noopener">NOAA Space Weather Prediction Center</a> data service.</dd><dt>Moon and daylight</dt><dd>Calculated with <a href="https://rhodesmill.org/pyephem/" target="_blank" rel="noopener">PyEphem</a>.</dd><dt>News mood</dt><dd><a href="https://www.gdeltproject.org/" target="_blank" rel="noopener">The GDELT Project</a>, Global Knowledge Graph.</dd><dt>Refugees</dt><dd><a href="https://www.unhcr.org/refugee-statistics" target="_blank" rel="noopener">UNHCR Refugee Data Finder</a>, population statistics API.</dd></dl>
 <p class="q">This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis. None of these organizations sponsors or endorses this project.</p>
 <button id="shut">Back</button>
 </article></div>
-<div id="ui"><button id="refresh">More<i> pictures</i></button><button id="thisday">On this day</button><button id="date" aria-expanded="false"></button>
+<div id="ui"><button id="refresh">More<i> pictures</i></button><button id="thisday">On this day</button><button id="rejected" hidden>Rejected</button><button id="date" aria-expanded="false"></button>
 <div id="cal" hidden><header><button id="pm" aria-label="Previous month">Back</button><span id="mon"></span><button id="nm" aria-label="Next month">Next</button></header><div id="grid"></div></div>
 <button id="info">Info</button><button id="hide">Hide<i> buttons</i></button></div>
 <div id="full" role="dialog" aria-modal="true" aria-label="Photograph, full screen" hidden><img alt=""></div>
@@ -117,7 +118,7 @@ function show(){
     const ready=()=>f.classList.remove('gone'); im.complete?requestAnimationFrame(ready):(im.onload=im.onerror=ready);
     return{el:f,p,i};
   });
-  hang(); V.scrollTop=0;
+  $('rejected').hidden=!DAYS[day].rejected; hang(); V.scrollTop=0;
   const n=DAYS[day].sets[(set+1)%DAYS[day].sets.length]; setTimeout(()=>n.forEach(p=>new Image().src='img/'+p.id+'.jpg'),1500);
 }
 function hang(){
@@ -144,9 +145,9 @@ function near(i,q=null){
   const list=pics(), first=open<0&&!q; one=q; open=q?0:(i+list.length)%list.length; const p=q||list[open], s=q?null:DAYS[day].signals[p.s];
   from=first?figs[open].el.querySelector('img').getBoundingClientRect():null;
   $('big').src='img/'+p.id+'.jpg'; $('big').alt=p.alt; $('big').width=p.w; $('big').height=p.h; $('big').style.cssText='width:auto;height:auto';
-  $('line').textContent=s?s.line:p.exact?'On this day, '+p.when+'.':'This month, '+p.when+'. The archive does not record the day.'; $('prev').hidden=$('next').hidden=!!q; $('cap').textContent=p.cap+' '+(q?'':p.when+'. ')+'Photograph by '+p.photographer+'.'; $('facts').replaceChildren(...[['Who',p.who],['What',p.alt],['Where',p.where],['When',p.when],['Photographer',p.bio],['Credit',p.credit]].flatMap(([k,v])=>[el('dt',{textContent:k}),el('dd',{textContent:v})])); $('story').textContent=q?'':p.story; $('why').textContent=q?'':'Mood: '+p.mood+'. '+p.why[0].toUpperCase()+p.why.slice(1);
+  $('line').textContent=s?s.line:p.rejected?'Rejected, '+p.when+'.':p.exact?'On this day, '+p.when+'.':'This month, '+p.when+'. The archive does not record the day.'; $('prev').hidden=$('next').hidden=!!q; $('cap').textContent=p.cap+' '+(q?'':p.when+'. ')+'Photograph by '+p.photographer+'.'; $('facts').replaceChildren(...[['Who',p.who],['What',p.alt],['Where',p.where],['When',p.when],['Photographer',p.bio],['Credit',p.credit]].flatMap(([k,v])=>[el('dt',{textContent:k}),el('dd',{textContent:v})])); $('context').textContent=p.rejected?REJECTED:''; $('story').textContent=q?'':p.story; $('why').textContent=q?'':'Mood: '+p.mood+'. '+p.why[0].toUpperCase()+p.why.slice(1);
   const a=(h,t)=>el('a',{href:h,textContent:t,target:'_blank',rel:'noopener'});
-  $('src').replaceChildren(a('https://www.loc.gov/item/'+p.id+'/','Library of Congress record'),...(s?['. Signal: ',a(s.url,s.src),'.']:['.']));
+  $('src').replaceChildren(a('https://www.loc.gov/item/'+p.id+'/','Library of Congress record'),...(s?['. Signal: ',a(s.url,s.src),'.']:p.rejected?['. ',a('https://tile.loc.gov/storage-services/master/pnp/ppbd/11500/11579.pdf','How the FSA rejected pictures (PDF)'),'.']:['.']));
   $('near').hidden=false; $('near').scrollTop=0; V.inert=true;
   if(from&&!still.matches){const r=$('big').getBoundingClientRect();
     $('big').animate([{transformOrigin:'0 0',transform:`translate(${from.x-r.x}px,${from.y-r.y}px) scale(${from.width/r.width})`},{transformOrigin:'0 0',transform:'none'}],{duration:650,easing:'cubic-bezier(.2,.7,.2,1)'});
@@ -156,13 +157,15 @@ function near(i,q=null){
 function away(){if(open<0)return; const i=open; open=-1; one=null; $('near').hidden=true; V.inert=false; figs[i]?.el.querySelector('button').focus({preventScroll:true})}
 function about(v){if(v)away(); $('about').hidden=!v; toggleCal(false); V.inert=v; $('info').setAttribute('aria-pressed',v); if(v){$('about').scrollTop=0;$('about').querySelector('h1').focus({preventScroll:true})}}
 function go(d,s=0){about(false); away(); day=d; set=s; show(); cal()}
+const REJECTED='Until about 1939, the FSA’s photography office, run by Roy Stryker, punched a hole through many of the 35mm negatives it had decided not to print.';
 function cal(){
   const[y,m]=view, g=$('grid'), n=new Date(y,m,0).getDate(), o=new Date(y,m-1,1).getDay();
   $('mon').textContent=M[m-1]+' '+y; g.replaceChildren(...'SMTWTFS'.split('').map(c=>el('span',{textContent:c})),...Array.from({length:o},()=>el('i')));
   for(let i=1;i<=n;i++){const d=`${y}-${String(m).padStart(2,'0')}-${String(i).padStart(2,'0')}`,b=el('button',{textContent:i,disabled:!DAYS[d]});
-    b.setAttribute('aria-label',nice(d)); if(d===day)b.setAttribute('aria-current','date'); b.onclick=()=>{const k=one;go(d);toggleCal(false);if(k)thisday()}; g.append(b)}
+    b.setAttribute('aria-label',nice(d)); if(d===day)b.setAttribute('aria-current','date'); b.onclick=()=>{const k=one&&(one.rejected?'rejected':'thisday');go(d);toggleCal(false);if(k&&DAYS[d][k])solo(k)}; g.append(b)}
 }
-function thisday(){about(false); away(); toggleCal(false); near(0,DAYS[day].thisday)}
+// 'thisday' or 'rejected': one picture on its own, from outside the day's two sets
+function solo(k){const p=DAYS[day][k], again=one===p; about(false); away(); toggleCal(false); if(!again)near(0,p)}
 function toggleCal(v=$('cal').hidden){$('cal').hidden=!v; $('date').setAttribute('aria-expanded',v); if(v){view=day.slice(0,7).split('-').map(Number);cal()}}
 function month(k){let[y,m]=view;m+=k;if(m<1){m=12;y--}if(m>12){m=1;y++}view=[y,m];cal()}
 let tt, ct;
@@ -177,7 +180,7 @@ function full(p){
 function unfull(){if($('full').hidden)return; $('full').hidden=true; tip(''); if(document.fullscreenElement)document.exitFullscreen().catch(()=>{})}
 function menus(v=$('ui').hidden){$('ui').hidden=!v; toggleCal(false); tip(v?'':(matchMedia('(hover:none)').matches?'Tap the white to bring the buttons back':'Press H or click the white to bring the buttons back'))}
 $('refresh').onclick=()=>go(day,(set+1)%DAYS[day].sets.length);
-$('date').onclick=()=>toggleCal(); $('thisday').onclick=()=>one?away():thisday(); $('hide').onclick=()=>menus(false); $('pm').onclick=()=>month(-1); $('nm').onclick=()=>month(1);
+$('date').onclick=()=>toggleCal(); for(const k of['thisday','rejected'])$(k).onclick=()=>solo(k); $('hide').onclick=()=>menus(false); $('pm').onclick=()=>month(-1); $('nm').onclick=()=>month(1);
 $('prev').onclick=()=>near(open-1); $('next').onclick=()=>near(open+1); $('back').onclick=away; $('big').onclick=()=>twice(()=>{},()=>full(one||pics()[open]));
 $('full').onclick=()=>twice(unfull,unfull); document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement)unfull()}); $('info').onclick=()=>about($('about').hidden); $('shut').onclick=()=>{about(false);$('info').focus()};
 const white=e=>{if(e.target.closest('button,a,img,#text'))return; if(!$('cal').hidden)toggleCal(false); else if($('ui').hidden)menus(true); else if(!$('about').hidden)about(false); else if(open>=0)away()};

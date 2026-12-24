@@ -16,6 +16,12 @@ const keys = fs.readdirSync(home + '/days').map(f => f.slice(0, 10)).sort(), tes
   await g.click('#thisday'); await wait(900); await g.screenshot({ path: out + '/thisday.png' });
   if (!/^(On this day|This month), /.test(await g.$eval('#line', e => e.textContent)) || !await g.$eval('#next', e => e.hidden)) bad.push('On this day did not open');
   await g.click('#thisday'); await wait(100); if (!await g.$eval('#near', e => e.hidden)) bad.push('On this day did not close');
+  if (await g.$('#rejected:not([hidden])')) {
+    await g.click('#rejected'); await wait(900); await g.screenshot({ path: out + '/rejected.png' });
+    if (!/^Rejected, /.test(await g.$eval('#line', e => e.textContent)) || !await g.$eval('#context', e => e.textContent)) bad.push('Rejected did not open');
+    await g.click('#thisday'); await wait(100); if (await g.$eval('#context', e => e.textContent)) bad.push('Rejected text stayed on another picture');
+    await g.click('#thisday');
+  }
   await g.click('#info'); await wait(100); await g.screenshot({ path: out + '/info.png' }); if (!await g.$('#about:not([hidden]) a[href="https://yurenev.com"]')) bad.push('info page did not open');
   await g.keyboard.press('Escape'); if (!await g.$eval('#about', e => e.hidden)) bad.push('info page did not close');
   await g.click('.f:not(.gone) img'); await wait(1200); if (await g.$eval('#near', e => e.hidden)) bad.push('one click did not open the story');

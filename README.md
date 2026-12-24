@@ -8,6 +8,7 @@ Every morning a few facts about the day (the market, the weather, drought, the n
 
 - **More pictures** shows the day's second set of three.
 - **On this day** shows one photograph from the archive made on the same calendar date. Most of the archive is dated only by month, so on some days it shows one from the same month and says so.
+- **Rejected** appears once or twice a week. It shows a negative that FSA staff refused by punching a hole in it.
 - **The date** opens a calendar of past days.
 - **Double click** a picture to fill the screen with it.
 - **Info** lists the credits and every source.
