@@ -1,0 +1,130 @@
+{
+ "signals": {
+  "sky": {
+   "line": "Today, Thursday, December 24, 2026, the moon is just past full, and a minor solar storm is reaching the Earth.",
+   "src": "NOAA Space Weather Prediction Center; moon phase calculated",
+   "url": "https://www.swpc.noaa.gov/products/planetary-k-index"
+  },
+  "weather": {
+   "line": "Today, Thursday, December 24, 2026, heavy rain and snow are crossing the eastern United States after more than 10,000 flights were delayed on Wednesday.",
+   "src": "Associated Press, via News4JAX",
+   "url": "https://www.news4jax.com/news/2026/12/24/christmas-eve-travelers-can-expect-heavy-rain-and-snow-across-the-eastern-us/"
+  },
+  "jobless": {
+   "line": "Today, Thursday, December 24, 2026, new unemployment claims stand at 181,000 a week. They were last lower in May 1969.",
+   "src": "Claims for the week ending December 19, St. Louis Fed",
+   "url": "https://fred.stlouisfed.org/series/ICSA"
+  },
+  "market": {
+   "line": "Today, Thursday, December 24, 2026, the Dow starts the day at 50,106, after rising 325 points on Wednesday.",
+   "src": "Dow Jones average, St. Louis Fed",
+   "url": "https://fred.stlouisfed.org/series/DJIA"
+  },
+  "news": {
+   "line": "Today, Thursday, December 24, 2026, the news is almost evenly split. In a sample of 7,950 stories from Wednesday, 51% leaned negative.",
+   "src": "Tone of a sample of stories collected by GDELT",
+   "url": "https://www.gdeltproject.org/"
+  },
+  "drought": {
+   "line": "Today, Thursday, December 24, 2026, 32% of the lower 48 states is in drought, down from 38% at the start of the month.",
+   "src": "U.S. Drought Monitor, map of December 22",
+   "url": "https://droughtmonitor.unl.edu/"
+  }
+ },
+ "sets": [
+  [
+   {
+    "s": "sky",
+    "id": "2017764602",
+    "when": "December 1937",
+    "cap": "Little girl on her way home after acting the part of Madonna in a pageant. San Juan, Puerto Rico.",
+    "alt": "A girl in a long pale satin robe and veil stands in an unpaved street holding a doll; a car is parked behind her.",
+    "where": "San Juan, Puerto Rico",
+    "who": "Unidentified. The archive tells us her part in the play, not her name.",
+    "story": "The pageant is over and she is walking home as the Madonna. She still has the veil on and still holds the doll that played the child, on her arm and facing us, as she must have been told to. Behind her there is a parked car and an ordinary street. It was December, and the sun was strong enough to give her a hard shadow.",
+    "mood": "tenderness",
+    "why": "something bright and slightly unreal, crossing an ordinary place.",
+    "photographer": "Edwin Rosskam",
+    "bio": "Edwin Rosskam (1903–1985) was born in Germany. He and his wife, the photographer Louise Rosskam, both worked for Roy Stryker, and they returned to Puerto Rico to work for its government.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF34-012541-E"
+   },
+   {
+    "s": "weather",
+    "id": "2017723781",
+    "when": "July 1938",
+    "cap": "Steelworker who also does part-time farming, Midland, Pennsylvania.",
+    "alt": "A young man in a wide straw hat leans on a long wooden handle and looks up; a small boy frowns behind him.",
+    "where": "Midland, Pennsylvania",
+    "who": "Unidentified. The archive gives the man’s two jobs. It does not mention the boy.",
+    "story": "He made steel for a living and farmed in the hours left over. He has stopped with both hands on the handle of a tool and is looking up at something outside the picture. The boy behind him is looking at the camera instead, and does not seem to trust it. Rothstein photographed several steel towns along this part of the Ohio River that July.",
+    "mood": "watchfulness",
+    "why": "the pause when you look up and try to decide how long you have.",
+    "photographer": "Arthur Rothstein",
+    "bio": "Arthur Rothstein (1915–1985) was 20 and just out of Columbia University when Roy Stryker, his former professor, hired him in 1935. He was the first photographer Stryker sent into the field, and later ran photography at Look.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-002834-M2"
+   },
+   {
+    "s": "jobless",
+    "id": "2017845027",
+    "when": "February 1943",
+    "cap": "Chef in the cafeteria kitchens. Bethune-Cookman College, Daytona Beach, Florida.",
+    "alt": "A smiling cook in a tall white hat and apron, lit by the sun, in front of a wall of metal panels.",
+    "where": "Bethune-Cookman College, Daytona Beach, Florida",
+    "who": "Unidentified. The archive gives only his job.",
+    "story": "Parks stood a little below him and let the sun do the rest, so that the hat looks like a crown. He is smiling at someone to the side of the camera. This was the kitchen where students worked off their tuition, peeling potatoes and carrying trays, and their captions explain how it worked. His says only that he was the chef.",
+    "mood": "contentment",
+    "why": "a person entirely at home in his work.",
+    "photographer": "Gordon Parks",
+    "bio": "Gordon Parks (1912–2006), born in Fort Scott, Kansas, came to the FSA on a fellowship. He went on to more than two decades at Life and directed The Learning Tree and Shaft.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USW3-016878-C"
+   }
+  ],
+  [
+   {
+    "s": "market",
+    "id": "2017717717",
+    "when": "November 1938",
+    "cap": "Schoolboys, Omaha, Nebraska.",
+    "alt": "Two boys in sweaters lean together in a brick street, one squinting, the other with a hand on his hip and a sly smile.",
+    "where": "Omaha, Nebraska",
+    "who": "Unidentified. The archive calls them schoolboys.",
+    "story": "One squints into the light. The other has his hand on his hip and a smile that suggests he knows something. They had stopped in the middle of a brick street to have this taken. Vachon was 24, in Omaha for the government, and most of what he brought back from there was poorer and colder than this.",
+    "mood": "swagger",
+    "why": "up again, and very pleased about it.",
+    "photographer": "John Vachon",
+    "bio": "John Vachon (1914–1975) joined the FSA in 1936 as an assistant messenger and learned photography while looking after its picture files. He was later a staff photographer for Look.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-001301-M1"
+   },
+   {
+    "s": "news",
+    "id": "2017723773",
+    "when": "July 1938",
+    "cap": "Swimming pool built by children of town, Ambridge, Pennsylvania.",
+    "alt": "Children swim and crowd along a homemade dam under a railroad bridge painted with the words Dead-End-Pool.",
+    "where": "Ambridge, Pennsylvania",
+    "who": "The children of Ambridge. Helen Sokolosky, then 11, later said she had helped fill a hundred sandbags for it.",
+    "story": "The children of this steel town dammed a creek with sandbags to make their own pool, and the name went up in big letters across the bridge. The name is said to come from the 1937 film “Dead End.” Within weeks a test found the water “wholly unfit for bathing purposes,” and the borough drained it. More than 50 children went to the council to complain. A real pool opened in 1942.",
+    "mood": "gallows humor",
+    "why": "half bad news and half not, and someone has painted a joke across the top.",
+    "photographer": "Arthur Rothstein",
+    "bio": "Arthur Rothstein (1915–1985) was 20 and just out of Columbia University when Roy Stryker, his former professor, hired him in 1935. He was the first photographer Stryker sent into the field, and later ran photography at Look.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-002832-M4"
+   },
+   {
+    "s": "drought",
+    "id": "2017724220",
+    "when": "January 1939",
+    "cap": "Evicted sharecroppers along Highway 60, New Madrid County, Missouri.",
+    "alt": "A man in overalls and a cap faces the camera with his hand on a sewing machine; a woman in a flowered scarf looks across at him.",
+    "where": "Beside U.S. Highway 60, New Madrid County, Missouri",
+    "who": "Unidentified. The archive says only that they were evicted.",
+    "story": "His hand is resting on a sewing machine, standing outdoors in a field in January. More than 1,500 evicted people, most of them Black and some white, set up camp along two Missouri highways that month so that the country would have to see them. State police broke up the camps within days. New housing for some of the families followed, finished in 1941.",
+    "mood": "endurance",
+    "why": "a slow disaster has eased a little. They are still standing in it.",
+    "photographer": "Arthur Rothstein",
+    "bio": "Arthur Rothstein (1915–1985) was 20 and just out of Columbia University when Roy Stryker, his former professor, hired him in 1935. He was the first photographer Stryker sent into the field, and later ran photography at Look.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-002929-M3"
+   }
+  ]
+ ]
+}

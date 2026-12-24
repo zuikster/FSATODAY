@@ -1,0 +1,33 @@
+// Opens the exhibition in Chrome and tests it.  NODE_PATH=<dir with puppeteer-core>/node_modules node check.js OUTDIR [YYYY-MM-DD ...]
+// Dates limit the layout test (default: the newest day). Prints PASS or the problems, and saves screenshots to OUTDIR.
+const pup = require('puppeteer-core'), path = require('path'), fs = require('fs');
+const [out, ...only] = process.argv.slice(2), home = path.resolve(__dirname, '..');
+const keys = fs.readdirSync(home + '/days').map(f => f.slice(0, 10)).sort(), test = only.length ? only : keys.slice(-1);
+(async () => {
+  const bad = [], b = await pup.launch({ executablePath: '/usr/bin/google-chrome', args: ['--no-sandbox', '--allow-file-access-from-files'] });
+  const g = await b.newPage(), wait = t => new Promise(r => setTimeout(r, t)), url = 'file://' + home + '/index.html';
+  g.on('pageerror', e => bad.push('page error: ' + e.message)); g.on('requestfailed', r => bad.push('missing: ' + r.url()));
+  await g.setViewport({ width: 1366, height: 800 }); await g.goto(url); await wait(1300); await g.screenshot({ path: out + '/set1.png' });
+  await g.click('#refresh'); await wait(1300); await g.screenshot({ path: out + '/set2.png' });
+  await g.click('.f:not(.gone) button'); await wait(900); await g.screenshot({ path: out + '/story.png' });
+  await g.keyboard.press('h'); await wait(100); if (!await g.$eval('#ui', e => e.hidden)) bad.push('buttons did not hide');
+  await g.keyboard.press('Escape'); await g.mouse.click(700, 5); if (await g.$eval('#ui', e => e.hidden)) bad.push('buttons did not come back');
+  for (const [width, height] of [[1366, 800], [1000, 700], [1920, 1000]]) {
+    await g.setViewport({ width, height });
+    for (const d of test) for (const s of [0, 1]) {
+      const r = await g.evaluate(async (d, s) => {
+        const $ = i => document.getElementById(i), [y, m, n] = d.split('-').map(Number), want = new Date(y, m - 1, 1).toLocaleString('en-US', { month: 'long' }) + ' ' + y;
+        $('date').click(); for (let i = 0; i < 600 && $('mon').textContent !== want; i++) (new Date($('mon').textContent + ' 1').valueOf || 0, new Date($('mon').textContent.replace(' ', ' 1, ')) > new Date(y, m - 1, 1)) ? $('pm').click() : $('nm').click();
+        [...document.querySelectorAll('#grid button')].find(b => b.textContent == n).click(); if (s) $('refresh').click();
+        await new Promise(r => setTimeout(r, 780));
+        const q = [...document.querySelectorAll('.f')].map(e => e.getBoundingClientRect()), hit = [];
+        q.forEach((a, i) => q.forEach((b, j) => { if (i < j && Math.min(a.right, b.right) > Math.max(a.left, b.left) && Math.min(a.bottom, b.bottom) > Math.max(a.top, b.top)) hit.push(i + '/' + j) }));
+        return { n: q.length, hit, over: q.some(a => a.bottom > innerHeight + 12 || a.right > innerWidth + 12) };
+      }, d, s);
+      if (r.n !== 3 || r.hit.length || r.over) bad.push(`${d} set ${s + 1} at ${width}x${height}: ${JSON.stringify(r)}`);
+    }
+  }
+  await g.setViewport({ width: 390, height: 780, isMobile: true, hasTouch: true }); await g.goto(url); await wait(1300); await g.screenshot({ path: out + '/phone.png' });
+  if (await g.evaluate(() => document.documentElement.scrollWidth > 390)) bad.push('phone scrolls sideways');
+  await b.close(); console.log(bad.length ? bad.join('\n') : 'PASS ' + test.join(' ')); process.exit(bad.length ? 1 : 0);
+})();

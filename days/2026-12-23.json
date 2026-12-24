@@ -1,0 +1,120 @@
+{
+ "signals": {
+  "market": {
+   "line": "Today, Wednesday, December 23, 2026, the Dow closed above 50,000.",
+   "src": "The Company Chronicle",
+   "url": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026"
+  },
+  "weather": {
+   "line": "Today, Wednesday, December 23, 2026, a blizzard closed two interstates in Iowa.",
+   "src": "WSLS News",
+   "url": "https://www.wsls.com/news/national/2026/12/23/blizzard-conditions-snarl-midwest-holiday-travel-while-a-texas-tornado-leaves-1-person-dead/"
+  },
+  "uncertainty": {
+   "line": "Today, Wednesday, December 23, 2026, the index of economic policy uncertainty jumped to 704, from 269 the day before.",
+   "src": "Economic Policy Uncertainty Index, St. Louis Fed",
+   "url": "https://fred.stlouisfed.org/series/USEPUINDXD"
+  },
+  "fear": {
+   "line": "Today, Wednesday, December 23, 2026, Wall Street’s fear index fell to 15.7, its lowest close in more than two months.",
+   "src": "Cboe Volatility Index (VIX), from FRED, St. Louis Fed",
+   "url": "https://fred.stlouisfed.org/series/VIXCLS"
+  }
+ },
+ "sets": [
+  [
+   {
+    "s": "market",
+    "id": "2017759992",
+    "when": "April 1936",
+    "cap": "Sneaking under the circus tent. Roswell, New Mexico.",
+    "alt": "Two boys crouch at the lifted edge of a tent while a third has his head and shoulders inside.",
+    "where": "Roswell, Chaves County, New Mexico",
+    "who": "Unidentified. The archive says only what they are doing.",
+    "story": "Two boys crouch at the edge of the canvas. A third is already halfway in, and all that is left of him is his legs and one hand. Rothstein was photographing the carnival in Roswell that month, and this is the view from the side nobody paid for.",
+    "mood": "mischief",
+    "why": "the thrill of slipping past a barrier. A big round number does the same thing to people.",
+    "photographer": "Arthur Rothstein",
+    "bio": "Arthur Rothstein (1915–1985) was 20 and just out of Columbia University when Roy Stryker, his former professor, hired him in 1935. He was the first photographer Stryker sent into the field, and later ran photography at Look.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF34-002942-E"
+   },
+   {
+    "s": "weather",
+    "id": "2017749428",
+    "when": "May 1941",
+    "cap": "On a road near Eutaw, Alabama.",
+    "alt": "Two women walk away down the shoulder of an empty, perfectly straight road.",
+    "where": "Near Eutaw, Alabama",
+    "who": "Unidentified. The archive does not mention the two people walking.",
+    "story": "The road runs dead straight to the horizon and there is nothing on it. Two women are walking along the shoulder with their backs to the camera, and nothing in the picture shows how far they have to go.",
+    "mood": "stillness",
+    "why": "no snow here, and no storm. What matches is the silence of a road with no traffic.",
+    "photographer": "Jack Delano",
+    "bio": "Jack Delano (1914–1997) was born in what is now Ukraine and came to the United States at eight. The FSA hired him in 1940. An assignment took him to Puerto Rico in 1941, and he later settled there for good.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-020915-M3"
+   },
+   {
+    "s": "uncertainty",
+    "id": "2017721490",
+    "when": "October 1935",
+    "cap": "Fennel Corbin, who is being resettled on new land. Virginia.",
+    "alt": "An old man with a white beard looks slightly past the camera.",
+    "where": "The Blue Ridge, in what became Shenandoah National Park, Virginia",
+    "who": "Fennel Corbin. The National Park Service spells his first name Finnell.",
+    "story": "Corbin had bought land in the hollow in 1894. By 1932, 29 of his children and grandchildren lived around him there. Virginia was buying or condemning more than 3,000 tracts to make Shenandoah National Park, and at least 500 families had to leave. Rothstein photographed him on the way out.",
+    "mood": "wariness",
+    "why": "it is the look of someone waiting to see what will be decided about him.",
+    "photographer": "Arthur Rothstein",
+    "bio": "Arthur Rothstein (1915–1985) was 20 and just out of Columbia University when Roy Stryker, his former professor, hired him in 1935. He was the first photographer Stryker sent into the field, and later ran photography at Look.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-002187-M4"
+   }
+  ],
+  [
+   {
+    "s": "market",
+    "id": "2017845029",
+    "when": "February 1943",
+    "cap": "Student cafeteria helper with a large tray of cornbread she has prepared for luncheon. Bethune-Cookman College, Daytona Beach, Florida.",
+    "alt": "A young woman smiles behind an enormous heap of cornbread.",
+    "where": "Bethune-Cookman College, Daytona Beach, Florida",
+    "who": "Unidentified. The archive calls her a student cafeteria helper.",
+    "story": "Parks put the camera low, so the cornbread rises like a hill and she beams over the top of it. She was a student at the college that Mary McLeod Bethune began as a school for Black girls in 1904. Other captions in the series explain that students worked in the kitchen and laundry to pay their tuition.",
+    "mood": "pride",
+    "why": "plenty, and pleasure in it. The number on the board has no face, so this lends it one.",
+    "photographer": "Gordon Parks",
+    "bio": "Gordon Parks (1912–2006), born in Fort Scott, Kansas, came to the FSA on a fellowship. He went on to more than two decades at Life and directed The Learning Tree and Shaft.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USW3-016880-C"
+   },
+   {
+    "s": "weather",
+    "id": "2017728688",
+    "when": "September 1937",
+    "cap": "Chair and dummy, near Concord, New Hampshire.",
+    "alt": "A dummy in a long dress and shawl leans, head tilted, beside an empty Windsor chair.",
+    "where": "Near Concord, New Hampshire",
+    "who": "No one. The figure is a dummy.",
+    "story": "She has a shawl, a bonnet and a painted face, and her head has slipped to one side. The chair next to her is empty. Another picture Locke made there explains it: she stood in the yard of an antique shop.",
+    "mood": "eeriness",
+    "why": "everything has stopped and someone seems to have been left outside.",
+    "photographer": "Edwin Locke",
+    "bio": "Edwin Locke worked from 1935 to 1937 as an assistant to Roy Stryker, who ran the photography program. Little else about him is easy to find.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-004295-M4"
+   },
+   {
+    "s": "fear",
+    "id": "2017764571",
+    "when": "December 1937",
+    "cap": "Head of a fighting cock in fighting trim. Puerto Rico.",
+    "alt": "A rooster in profile against bare boards, a hand just visible holding it.",
+    "where": "San Juan area, Puerto Rico",
+    "who": "A fighting cock. The person holding it is unidentified.",
+    "story": "The bird is posed like a senator, in profile against plain boards. At the bottom right a hand is holding it still. In the same series Rosskam photographed trainers sharpening spurs, squeezing lemon juice into a bird’s throat, and the betting between fights.",
+    "mood": "defiance",
+    "why": "fear went down today, and this bird has none to show. It gives nothing away and backs down from nothing.",
+    "photographer": "Edwin Rosskam",
+    "bio": "Edwin Rosskam (1903–1985) was born in Germany. He and his wife, the photographer Louise Rosskam, both worked for Roy Stryker, and they returned to Puerto Rico to work for its government.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF34-012505-E"
+   }
+  ]
+ ]
+}

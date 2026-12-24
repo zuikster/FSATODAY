@@ -1,0 +1,120 @@
+{
+ "signals": {
+  "market": {
+   "line": "Today, Tuesday, December 22, 2026, the Dow slipped 19 points.",
+   "src": "Dow Jones average, St. Louis Fed",
+   "url": "https://fred.stlouisfed.org/series/DJIA"
+  },
+  "weather": {
+   "line": "Today, Tuesday, December 22, 2026, a tornado killed at least one person in Jasper County, Texas.",
+   "src": "WSLS News",
+   "url": "https://www.wsls.com/news/national/2026/12/23/blizzard-conditions-snarl-midwest-holiday-travel-while-a-texas-tornado-leaves-1-person-dead/"
+  },
+  "displacement": {
+   "line": "Today, Tuesday, December 22, 2026, the UN refugee agency counts 28.5 million refugees in the world.",
+   "src": "UNHCR refugee statistics, provisional 2026 figure",
+   "url": "https://www.unhcr.org/refugee-statistics"
+  },
+  "gas": {
+   "line": "Today, Tuesday, December 22, 2026, a gallon of regular gasoline costs $3.32 on average, the least since early March.",
+   "src": "US average for the week of December 21, St. Louis Fed",
+   "url": "https://fred.stlouisfed.org/series/GASREGW"
+  }
+ },
+ "sets": [
+  [
+   {
+    "s": "market",
+    "id": "2017728697",
+    "when": "September 1937",
+    "cap": "Fat man dozing in the shade of a tree, New Hampshire.",
+    "alt": "A heavy man in work clothes sleeps sitting up under a tree beside a field.",
+    "where": "New Hampshire. The archive does not say where.",
+    "who": "Unidentified. The archive’s blunt caption is all there is.",
+    "story": "He has fallen asleep sitting up, hands on his stomach, with a cornfield behind him and hills beyond it. A few loose boards lie in the grass. Locke did not write down his name or the town.",
+    "mood": "drowsiness",
+    "why": "19 points out of nearly 50,000 is not worth waking up for.",
+    "photographer": "Edwin Locke",
+    "bio": "Edwin Locke worked from 1935 to 1937 as an assistant to Roy Stryker, who ran the photography program. Little else about him is easy to find.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-004297-M3"
+   },
+   {
+    "s": "weather",
+    "id": "2017749413",
+    "when": "May 1941",
+    "cap": "At a funeral of a member of an old Greene County family, the Boswells. Georgia.",
+    "alt": "Older men in dark suits stand with their hats in their hands beside a woman in a print dress.",
+    "where": "Greene County, Georgia",
+    "who": "Mourners at a Boswell family funeral. None is named.",
+    "story": "Some of the men have taken their hats off and do not seem to know what to do with them. One has lowered his head. Delano kept his distance and photographed the people standing around the grief, not the grave. The archive gives the family’s name but not the name of the person who died.",
+    "mood": "grief",
+    "why": "someone died in Texas. This stays with the people left standing there, and shows nothing of the storm.",
+    "photographer": "Jack Delano",
+    "bio": "Jack Delano (1914–1997) was born in what is now Ukraine and came to the United States at eight. The FSA hired him in 1940. An assignment took him to Puerto Rico in 1941, and he later settled there for good.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-020912-M1"
+   },
+   {
+    "s": "displacement",
+    "id": "2017717705",
+    "when": "November 1938",
+    "cap": "Leaving house from which he failed to get something to eat. Omaha, Nebraska.",
+    "alt": "A man with a bundle under his arm walks away from the front door of a large brick house.",
+    "where": "Omaha, Nebraska",
+    "who": "Unidentified. The archive does not name him.",
+    "story": "The house is large, the path is long and he is coming back down it with a cloth bundle under his arm and something close to a smile. Another of Vachon’s Omaha pictures from that month is captioned “Going to back door to ask for handout.” The record keeps the original caption, which called him a bum. The agency took the word out.",
+    "mood": "rejection",
+    "why": "being turned away, and keeping your face about it.",
+    "photographer": "John Vachon",
+    "bio": "John Vachon (1914–1975) joined the FSA in 1936 as an assistant messenger and learned photography while looking after its picture files. He was later a staff photographer for Look.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-001298-M2"
+   }
+  ],
+  [
+   {
+    "s": "market",
+    "id": "2017749423",
+    "when": "May 1941",
+    "cap": "Milk cans along the road near Greensboro, Alabama.",
+    "alt": "Seven milk cans in a row on a rough wooden stand under big clouds.",
+    "where": "Near Greensboro, Alabama",
+    "who": "No one.",
+    "story": "Seven cans stand on a roadside platform at different heights, like a family lined up for a portrait. Behind them is a field, one small barn and a great deal of sky. The picture has no people in it and no hurry.",
+    "mood": "patience",
+    "why": "the market did almost nothing today. So does this picture, and it is content with that.",
+    "photographer": "Jack Delano",
+    "bio": "Jack Delano (1914–1997) was born in what is now Ukraine and came to the United States at eight. The FSA hired him in 1940. An assignment took him to Puerto Rico in 1941, and he later settled there for good.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-020914-M3"
+   },
+   {
+    "s": "weather",
+    "id": "2017736732",
+    "when": "May 1938",
+    "cap": "Wife of FSA client, Southeast Missouri Farms.",
+    "alt": "A woman in a white headscarf sits in a doorway, one hand at her collar, looking away.",
+    "where": "Southeast Missouri Farms, New Madrid County, Missouri",
+    "who": "Unidentified. The archive identifies her only as the wife of a client.",
+    "story": "She sits in a dark doorway with one hand near her throat and looks at something outside the frame. The government had bought 6,700 acres here and asked the 100 sharecropper families on the land to stay and farm it. A survey put everything an average family owned at about $28.",
+    "mood": "dread",
+    "why": "the look of someone watching the weather, or waiting for news. The archive does not say what she saw.",
+    "photographer": "Russell Lee",
+    "bio": "Russell Lee (1903–1986) trained as a chemical engineer, then turned to painting and photography. He joined the project in 1936 and was known for using direct flash indoors.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-011491-M5"
+   },
+   {
+    "s": "gas",
+    "id": "2017717699",
+    "when": "November 1938",
+    "cap": "Work Projects Administration, Omaha, Nebraska.",
+    "alt": "A handful of small figures spread along the foot of a very long blank wall.",
+    "where": "Omaha, Nebraska",
+    "who": "Unidentified. The archive names only the agency.",
+    "story": "A long blank wall fills the picture, and the men are tiny at the bottom of it. Several are down in a trench. One stands with his back to the boards. Someone has hung a coat on the wall, and it looks nearly as large as they do. The agency was the New Deal’s giant jobs program.",
+    "mood": "distance",
+    "why": "gasoline is bought to cross empty space. This picture is made of it, with a few people along the bottom.",
+    "photographer": "John Vachon",
+    "bio": "John Vachon (1914–1975) joined the FSA in 1936 as an assistant messenger and learned photography while looking after its picture files. He was later a staff photographer for Look.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-001296-M3"
+   }
+  ]
+ ]
+}

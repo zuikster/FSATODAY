@@ -1,0 +1,673 @@
+// Written by daily/build.py from days/*.json.
+const DAYS={
+ "2026-12-20": {
+  "signals": {
+   "market": {
+    "line": "Today, Sunday, December 20, 2026, the stock market is closed.",
+    "src": "Sunday; Dow history, St. Louis Fed",
+    "url": "https://fred.stlouisfed.org/series/DJIA"
+   },
+   "weather": {
+    "line": "Today, Sunday, December 20, 2026, a storm cut power to nearly 500,000 customers in Washington State.",
+    "src": "WSLS News",
+    "url": "https://www.wsls.com/news/national/2026/12/23/blizzard-conditions-snarl-midwest-holiday-travel-while-a-texas-tornado-leaves-1-person-dead/"
+   },
+   "drought": {
+    "line": "Today, Sunday, December 20, 2026, almost a third of the lower 48 states is still in drought.",
+    "src": "U.S. Drought Monitor, map of December 15",
+    "url": "https://droughtmonitor.unl.edu/"
+   },
+   "food": {
+    "line": "Today, Sunday, December 20, 2026, a gallon of milk averaged $4.19 at last count, in November. It has hardly moved in two years.",
+    "src": "Whole milk, US city average, St. Louis Fed",
+    "url": "https://fred.stlouisfed.org/series/APU0000709112"
+   }
+  },
+  "sets": [
+   [
+    {
+     "s": "market",
+     "id": "2017845017",
+     "when": "February 1943",
+     "cap": "Girls in the dormitory. Each calls the other “Roomy.” Bethune-Cookman College, Daytona Beach, Florida.",
+     "alt": "Two young women lean together on a bed, reading one book, with a college pennant on the wall.",
+     "where": "Bethune-Cookman College, Daytona Beach, Florida",
+     "who": "Unidentified. The archive gives only the name they used for each other, Roomy.",
+     "story": "Two roommates share one book and one pillow’s worth of space under a Bethune-Cookman pennant. The college had been approved to give four-year degrees only two years earlier, and its first graduates would receive theirs in 1943.",
+     "mood": "ease",
+     "why": "a Sunday feeling. Nothing is due.",
+     "photographer": "Gordon Parks",
+     "bio": "Gordon Parks (1912–2006), born in Fort Scott, Kansas, came to the FSA on a fellowship. He went on to more than two decades at Life and directed The Learning Tree and Shaft.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USW3-016868-C",
+     "w": 1024,
+     "h": 818
+    },
+    {
+     "s": "weather",
+     "id": "2017748392",
+     "when": "November 1940",
+     "cap": "Tapping a furnace in the foundry of the Farrel-Birmingham Company, Ansonia, Connecticut.",
+     "alt": "Silhouettes of foundry workers in front of a burst of white-hot light.",
+     "where": "Ansonia, Connecticut",
+     "who": "Unidentified. The archive names the company, not the workers.",
+     "story": "The only light comes from the metal. Tapping a furnace means opening it to let the molten metal run, and for that moment the men are shapes cut out of the glare. One wears a brimmed hat, as if he had just walked in from the street.",
+     "mood": "awe",
+     "why": "another that touches its subject, from the far side: darkness, and one fierce source of light.",
+     "photographer": "Jack Delano",
+     "bio": "Jack Delano (1914–1997) was born in what is now Ukraine and came to the United States at eight. The FSA hired him in 1940. An assignment took him to Puerto Rico in 1941, and he later settled there for good.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-020691-M4",
+     "w": 1024,
+     "h": 715
+    },
+    {
+     "s": "drought",
+     "id": "2017721502",
+     "when": "October 1935",
+     "cap": "Russ Nicholson, grandfather of all the Nicholsons in Nicholson Hollow, Virginia.",
+     "alt": "An old man with a white beard and straw hat stands with one hand on his hip.",
+     "where": "Nicholson Hollow, in what became Shenandoah National Park, Virginia",
+     "who": "Russ Nicholson.",
+     "story": "One hand on his hip, he looks straight back. The hollow carried his family’s name. It was being cleared for Shenandoah National Park, and the Civilian Conservation Corps later took down most of its buildings. A fire in 2000 destroyed nearly all that were left.",
+     "mood": "stubbornness",
+     "why": "the drought is not leaving, and neither, by the look of him, is he.",
+     "photographer": "Arthur Rothstein",
+     "bio": "Arthur Rothstein (1915–1985) was 20 and just out of Columbia University when Roy Stryker, his former professor, hired him in 1935. He was the first photographer Stryker sent into the field, and later ran photography at Look.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-002190-M1",
+     "w": 744,
+     "h": 1024
+    }
+   ],
+   [
+    {
+     "s": "market",
+     "id": "2017749424",
+     "when": "May 1941",
+     "cap": "Birdhouse and landscape at an old plantation home near Eutaw, Alabama.",
+     "alt": "A birdhouse built like a mansion sits on a tall ivy-covered trunk; empty benches stand under a tree.",
+     "where": "Near Eutaw, Alabama",
+     "who": "No one.",
+     "story": "Someone built a mansion for birds and set it on top of a dead, ivy-covered trunk. Below it the benches face the view and nobody is sitting on them. The caption says this was an old plantation home, but says nothing about the people who were made to work there.",
+     "mood": "emptiness",
+     "why": "a closed day. It is quiet, but not entirely a comfortable quiet.",
+     "photographer": "Jack Delano",
+     "bio": "Jack Delano (1914–1997) was born in what is now Ukraine and came to the United States at eight. The FSA hired him in 1940. An assignment took him to Puerto Rico in 1941, and he later settled there for good.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-020914-M4",
+     "w": 1024,
+     "h": 719
+    },
+    {
+     "s": "weather",
+     "id": "2017748461",
+     "when": "November 1940",
+     "cap": "Street scene on a rainy day in Norwich, Connecticut.",
+     "alt": "A man in a uniform cap and long raincoat stands alone on a small platform in a wet, shining street.",
+     "where": "Norwich, Connecticut",
+     "who": "Unidentified. The archive does not mention the man in the street.",
+     "story": "The rain has turned the street black and shining. A man in a uniform cap and a long raincoat stands on a small platform in the middle of it, where an officer directing traffic would stand, with his own reflection underneath him. Everyone else keeps to the sidewalk under umbrellas. This is the same rainy day on which Delano photographed people waiting for the bus.",
+     "mood": "solitude",
+     "why": "everyone else has taken cover, and one person has to stay out in it.",
+     "photographer": "Jack Delano",
+     "bio": "Jack Delano (1914–1997) was born in what is now Ukraine and came to the United States at eight. The FSA hired him in 1940. An assignment took him to Puerto Rico in 1941, and he later settled there for good.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-020706-M2",
+     "w": 1024,
+     "h": 712
+    },
+    {
+     "s": "food",
+     "id": "2017764588",
+     "when": "December 1937",
+     "cap": "Bulls in the yoke in front of a refinery. Puerto Rico.",
+     "alt": "Two yoked bulls stand still in front of tanks and a corrugated metal building.",
+     "where": "Puerto Rico. The archive gives no town.",
+     "who": "No one.",
+     "story": "Two bulls stand joined at the head in front of a building made for machines. They are not pulling anything at the moment. They look able to stand there all day.",
+     "mood": "obstinacy",
+     "why": "something heavy that stays exactly where it is.",
+     "photographer": "Edwin Rosskam",
+     "bio": "Edwin Rosskam (1903–1985) was born in Germany. He and his wife, the photographer Louise Rosskam, both worked for Roy Stryker, and they returned to Puerto Rico to work for its government.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF34-012526-E",
+     "w": 975,
+     "h": 1024
+    }
+   ]
+  ]
+ },
+ "2026-12-21": {
+  "signals": {
+   "market": {
+    "line": "Today, Monday, December 21, 2026, the Dow rose 225 points.",
+    "src": "Dow Jones average, St. Louis Fed",
+    "url": "https://fred.stlouisfed.org/series/DJIA"
+   },
+   "weather": {
+    "line": "Today, Monday, December 21, 2026, travelers waited in long lines at the Seattle-Tacoma airport.",
+    "src": "WSLS News",
+    "url": "https://www.wsls.com/news/national/2026/12/23/blizzard-conditions-snarl-midwest-holiday-travel-while-a-texas-tornado-leaves-1-person-dead/"
+   },
+   "news": {
+    "line": "Today, Monday, December 21, 2026, the news is evenly split. In a sample of 7,305 stories, half leaned negative.",
+    "src": "Tone of a sample of stories collected by GDELT",
+    "url": "https://www.gdeltproject.org/"
+   },
+   "crops": {
+    "line": "Today, Monday, December 21, 2026, the last monthly wheat price is $196 a metric ton, a fifth lower than in September.",
+    "src": "World wheat price for November, St. Louis Fed",
+    "url": "https://fred.stlouisfed.org/series/PWHEAMTUSDM"
+   }
+  },
+  "sets": [
+   [
+    {
+     "s": "market",
+     "id": "2017736714",
+     "when": "May 1938",
+     "cap": "House erection. Fastening gable end in place. Southeast Missouri Farms Project.",
+     "alt": "A carpenter squats on the top edge of a house frame, against the sky.",
+     "where": "Southeast Missouri Farms, New Madrid County, Missouri",
+     "who": "Unidentified. The archive describes only the work.",
+     "story": "He squats on the edge of a wall with nothing behind him but clouds, driving a fastening into a gable. The houses here were put up from panels made in advance; other pictures in the series show the gables being hoisted with a pole. They replaced sharecroppers’ shacks.",
+     "mood": "confidence",
+     "why": "being up high and not thinking about it.",
+     "photographer": "Russell Lee",
+     "bio": "Russell Lee (1903–1986) trained as a chemical engineer, then turned to painting and photography. He joined the project in 1936 and was known for using direct flash indoors.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-011488-M1",
+     "w": 1024,
+     "h": 731
+    },
+    {
+     "s": "weather",
+     "id": "2017748454",
+     "when": "November 1940",
+     "cap": "Young school girl waiting for a bus on a rainy day in Norwich, Connecticut.",
+     "alt": "A girl with an armful of books and a folded umbrella leans in a doorway, looking down the street.",
+     "where": "Norwich, Connecticut",
+     "who": "Unidentified. The archive calls her a young school girl.",
+     "story": "She has backed into a doorway with her books in one arm and a wet umbrella hanging from her hand. She is looking up the street for the bus. Delano spent the rainy day around these corners and photographed several people waiting for the same thing.",
+     "mood": "impatience",
+     "why": "a picture that touches its subject: a wait, though not an airport.",
+     "photographer": "Jack Delano",
+     "bio": "Jack Delano (1914–1997) was born in what is now Ukraine and came to the United States at eight. The FSA hired him in 1940. An assignment took him to Puerto Rico in 1941, and he later settled there for good.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-020704-M5",
+     "w": 722,
+     "h": 1024
+    },
+    {
+     "s": "news",
+     "id": "2017716252",
+     "when": "September 1936",
+     "cap": "Things saved for many a day are confided at the fair, Albany, Vermont.",
+     "alt": "Two older women sit on the grass, heads together, one with a hand to her mouth.",
+     "where": "Albany, Vermont",
+     "who": "Unidentified. The archive does not name the two women.",
+     "story": "They have found a patch of grass away from the fair. One talks with her hand up to her mouth and the other leans in with her hands folded. Whoever wrote the caption understood it exactly: these were things that had waited a long time to be said.",
+     "mood": "secrecy",
+     "why": "thousands of stories are told out loud today. This one is not meant for us.",
+     "photographer": "Carl Mydans",
+     "bio": "Carl Mydans (1907–2004) joined the program in 1935 and left the next year to become one of Life’s first staff photographers. He was later held prisoner by the Japanese for nearly two years.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-000760-M3",
+     "w": 1024,
+     "h": 762
+    }
+   ],
+   [
+    {
+     "s": "market",
+     "id": "2017749416",
+     "when": "May 1941",
+     "cap": "Soldier playing “sweet potato.” Camp Shelby, near Hattiesburg, Mississippi.",
+     "alt": "A shirtless young man plays a small round wind instrument under an open sky.",
+     "where": "Camp Shelby, near Hattiesburg, Mississippi",
+     "who": "Unidentified. The archive calls him a soldier.",
+     "story": "A sweet potato is an ocarina, a small wind instrument that fits in two hands. He has taken his shirt off and closed himself around the tune. It was May 1941, and the United States would be at war in seven months.",
+     "mood": "lightness",
+     "why": "a good day, enjoyed without looking too far ahead.",
+     "photographer": "Jack Delano",
+     "bio": "Jack Delano (1914–1997) was born in what is now Ukraine and came to the United States at eight. The FSA hired him in 1940. An assignment took him to Puerto Rico in 1941, and he later settled there for good.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-020913-M1",
+     "w": 1024,
+     "h": 715
+    },
+    {
+     "s": "weather",
+     "id": "2017716250",
+     "when": "September 1936",
+     "cap": "Fair at Albany, Vermont. The old timers take to the steps of the general store.",
+     "alt": "Four older men in hats sit along the wooden steps of a store.",
+     "where": "The general store, Albany, Vermont",
+     "who": "Unidentified. The archive calls them old timers.",
+     "story": "There is a fair going on, and four men have found the best seats for not attending it. One leans on a cane. One holds his head. They are spaced along the steps as if each had claimed his place years ago.",
+     "mood": "resignation",
+     "why": "nobody here expects anything to move soon.",
+     "photographer": "Carl Mydans",
+     "bio": "Carl Mydans (1907–2004) joined the program in 1935 and left the next year to become one of Life’s first staff photographers. He was later held prisoner by the Japanese for nearly two years.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-000760-M1",
+     "w": 1024,
+     "h": 760
+    },
+    {
+     "s": "crops",
+     "id": "2017763192",
+     "when": "August 1936",
+     "cap": "Cotton picking in south Texas.",
+     "alt": "A young cotton picker in a wide hat, a long sack over the shoulder, looks off to the side.",
+     "where": "South Texas. The archive gives no town.",
+     "who": "Unidentified. The archive names only the work.",
+     "story": "The empty sack hangs over the shoulder like a cape. Lange has the picker turn away from the row and look at something we cannot see. The face is hard to read, and she left it that way.",
+     "mood": "doubt",
+     "why": "a sideways look at what the work will be worth. This one touches its subject, but the crop is cotton.",
+     "photographer": "Dorothea Lange",
+     "bio": "Dorothea Lange (1895–1965) ran a San Francisco portrait studio before turning to the streets in the Depression. She made this in the same year as “Migrant Mother.”",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF34-009828-E",
+     "w": 983,
+     "h": 1024
+    }
+   ]
+  ]
+ },
+ "2026-12-22": {
+  "signals": {
+   "market": {
+    "line": "Today, Tuesday, December 22, 2026, the Dow slipped 19 points.",
+    "src": "Dow Jones average, St. Louis Fed",
+    "url": "https://fred.stlouisfed.org/series/DJIA"
+   },
+   "weather": {
+    "line": "Today, Tuesday, December 22, 2026, a tornado killed at least one person in Jasper County, Texas.",
+    "src": "WSLS News",
+    "url": "https://www.wsls.com/news/national/2026/12/23/blizzard-conditions-snarl-midwest-holiday-travel-while-a-texas-tornado-leaves-1-person-dead/"
+   },
+   "displacement": {
+    "line": "Today, Tuesday, December 22, 2026, the UN refugee agency counts 28.5 million refugees in the world.",
+    "src": "UNHCR refugee statistics, provisional 2026 figure",
+    "url": "https://www.unhcr.org/refugee-statistics"
+   },
+   "gas": {
+    "line": "Today, Tuesday, December 22, 2026, a gallon of regular gasoline costs $3.32 on average, the least since early March.",
+    "src": "US average for the week of December 21, St. Louis Fed",
+    "url": "https://fred.stlouisfed.org/series/GASREGW"
+   }
+  },
+  "sets": [
+   [
+    {
+     "s": "market",
+     "id": "2017728697",
+     "when": "September 1937",
+     "cap": "Fat man dozing in the shade of a tree, New Hampshire.",
+     "alt": "A heavy man in work clothes sleeps sitting up under a tree beside a field.",
+     "where": "New Hampshire. The archive does not say where.",
+     "who": "Unidentified. The archive’s blunt caption is all there is.",
+     "story": "He has fallen asleep sitting up, hands on his stomach, with a cornfield behind him and hills beyond it. A few loose boards lie in the grass. Locke did not write down his name or the town.",
+     "mood": "drowsiness",
+     "why": "19 points out of nearly 50,000 is not worth waking up for.",
+     "photographer": "Edwin Locke",
+     "bio": "Edwin Locke worked from 1935 to 1937 as an assistant to Roy Stryker, who ran the photography program. Little else about him is easy to find.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-004297-M3",
+     "w": 1024,
+     "h": 721
+    },
+    {
+     "s": "weather",
+     "id": "2017749413",
+     "when": "May 1941",
+     "cap": "At a funeral of a member of an old Greene County family, the Boswells. Georgia.",
+     "alt": "Older men in dark suits stand with their hats in their hands beside a woman in a print dress.",
+     "where": "Greene County, Georgia",
+     "who": "Mourners at a Boswell family funeral. None is named.",
+     "story": "Some of the men have taken their hats off and do not seem to know what to do with them. One has lowered his head. Delano kept his distance and photographed the people standing around the grief, not the grave. The archive gives the family’s name but not the name of the person who died.",
+     "mood": "grief",
+     "why": "someone died in Texas. This stays with the people left standing there, and shows nothing of the storm.",
+     "photographer": "Jack Delano",
+     "bio": "Jack Delano (1914–1997) was born in what is now Ukraine and came to the United States at eight. The FSA hired him in 1940. An assignment took him to Puerto Rico in 1941, and he later settled there for good.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-020912-M1",
+     "w": 1024,
+     "h": 727
+    },
+    {
+     "s": "displacement",
+     "id": "2017717705",
+     "when": "November 1938",
+     "cap": "Leaving house from which he failed to get something to eat. Omaha, Nebraska.",
+     "alt": "A man with a bundle under his arm walks away from the front door of a large brick house.",
+     "where": "Omaha, Nebraska",
+     "who": "Unidentified. The archive does not name him.",
+     "story": "The house is large, the path is long and he is coming back down it with a cloth bundle under his arm and something close to a smile. Another of Vachon’s Omaha pictures from that month is captioned “Going to back door to ask for handout.” The record keeps the original caption, which called him a bum. The agency took the word out.",
+     "mood": "rejection",
+     "why": "being turned away, and keeping your face about it.",
+     "photographer": "John Vachon",
+     "bio": "John Vachon (1914–1975) joined the FSA in 1936 as an assistant messenger and learned photography while looking after its picture files. He was later a staff photographer for Look.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-001298-M2",
+     "w": 1024,
+     "h": 750
+    }
+   ],
+   [
+    {
+     "s": "market",
+     "id": "2017749423",
+     "when": "May 1941",
+     "cap": "Milk cans along the road near Greensboro, Alabama.",
+     "alt": "Seven milk cans in a row on a rough wooden stand under big clouds.",
+     "where": "Near Greensboro, Alabama",
+     "who": "No one.",
+     "story": "Seven cans stand on a roadside platform at different heights, like a family lined up for a portrait. Behind them is a field, one small barn and a great deal of sky. The picture has no people in it and no hurry.",
+     "mood": "patience",
+     "why": "the market did almost nothing today. So does this picture, and it is content with that.",
+     "photographer": "Jack Delano",
+     "bio": "Jack Delano (1914–1997) was born in what is now Ukraine and came to the United States at eight. The FSA hired him in 1940. An assignment took him to Puerto Rico in 1941, and he later settled there for good.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-020914-M3",
+     "w": 1024,
+     "h": 713
+    },
+    {
+     "s": "weather",
+     "id": "2017736732",
+     "when": "May 1938",
+     "cap": "Wife of FSA client, Southeast Missouri Farms.",
+     "alt": "A woman in a white headscarf sits in a doorway, one hand at her collar, looking away.",
+     "where": "Southeast Missouri Farms, New Madrid County, Missouri",
+     "who": "Unidentified. The archive identifies her only as the wife of a client.",
+     "story": "She sits in a dark doorway with one hand near her throat and looks at something outside the frame. The government had bought 6,700 acres here and asked the 100 sharecropper families on the land to stay and farm it. A survey put everything an average family owned at about $28.",
+     "mood": "dread",
+     "why": "the look of someone watching the weather, or waiting for news. The archive does not say what she saw.",
+     "photographer": "Russell Lee",
+     "bio": "Russell Lee (1903–1986) trained as a chemical engineer, then turned to painting and photography. He joined the project in 1936 and was known for using direct flash indoors.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-011491-M5",
+     "w": 734,
+     "h": 1024
+    },
+    {
+     "s": "gas",
+     "id": "2017717699",
+     "when": "November 1938",
+     "cap": "Work Projects Administration, Omaha, Nebraska.",
+     "alt": "A handful of small figures spread along the foot of a very long blank wall.",
+     "where": "Omaha, Nebraska",
+     "who": "Unidentified. The archive names only the agency.",
+     "story": "A long blank wall fills the picture, and the men are tiny at the bottom of it. Several are down in a trench. One stands with his back to the boards. Someone has hung a coat on the wall, and it looks nearly as large as they do. The agency was the New Deal’s giant jobs program.",
+     "mood": "distance",
+     "why": "gasoline is bought to cross empty space. This picture is made of it, with a few people along the bottom.",
+     "photographer": "John Vachon",
+     "bio": "John Vachon (1914–1975) joined the FSA in 1936 as an assistant messenger and learned photography while looking after its picture files. He was later a staff photographer for Look.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-001296-M3",
+     "w": 1024,
+     "h": 743
+    }
+   ]
+  ]
+ },
+ "2026-12-23": {
+  "signals": {
+   "market": {
+    "line": "Today, Wednesday, December 23, 2026, the Dow closed above 50,000.",
+    "src": "The Company Chronicle",
+    "url": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026"
+   },
+   "weather": {
+    "line": "Today, Wednesday, December 23, 2026, a blizzard closed two interstates in Iowa.",
+    "src": "WSLS News",
+    "url": "https://www.wsls.com/news/national/2026/12/23/blizzard-conditions-snarl-midwest-holiday-travel-while-a-texas-tornado-leaves-1-person-dead/"
+   },
+   "uncertainty": {
+    "line": "Today, Wednesday, December 23, 2026, the index of economic policy uncertainty jumped to 704, from 269 the day before.",
+    "src": "Economic Policy Uncertainty Index, St. Louis Fed",
+    "url": "https://fred.stlouisfed.org/series/USEPUINDXD"
+   },
+   "fear": {
+    "line": "Today, Wednesday, December 23, 2026, Wall Street’s fear index fell to 15.7, its lowest close in more than two months.",
+    "src": "Cboe Volatility Index (VIX), from FRED, St. Louis Fed",
+    "url": "https://fred.stlouisfed.org/series/VIXCLS"
+   }
+  },
+  "sets": [
+   [
+    {
+     "s": "market",
+     "id": "2017759992",
+     "when": "April 1936",
+     "cap": "Sneaking under the circus tent. Roswell, New Mexico.",
+     "alt": "Two boys crouch at the lifted edge of a tent while a third has his head and shoulders inside.",
+     "where": "Roswell, Chaves County, New Mexico",
+     "who": "Unidentified. The archive says only what they are doing.",
+     "story": "Two boys crouch at the edge of the canvas. A third is already halfway in, and all that is left of him is his legs and one hand. Rothstein was photographing the carnival in Roswell that month, and this is the view from the side nobody paid for.",
+     "mood": "mischief",
+     "why": "the thrill of slipping past a barrier. A big round number does the same thing to people.",
+     "photographer": "Arthur Rothstein",
+     "bio": "Arthur Rothstein (1915–1985) was 20 and just out of Columbia University when Roy Stryker, his former professor, hired him in 1935. He was the first photographer Stryker sent into the field, and later ran photography at Look.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF34-002942-E",
+     "w": 1024,
+     "h": 955
+    },
+    {
+     "s": "weather",
+     "id": "2017749428",
+     "when": "May 1941",
+     "cap": "On a road near Eutaw, Alabama.",
+     "alt": "Two women walk away down the shoulder of an empty, perfectly straight road.",
+     "where": "Near Eutaw, Alabama",
+     "who": "Unidentified. The archive does not mention the two people walking.",
+     "story": "The road runs dead straight to the horizon and there is nothing on it. Two women are walking along the shoulder with their backs to the camera, and nothing in the picture shows how far they have to go.",
+     "mood": "stillness",
+     "why": "no snow here, and no storm. What matches is the silence of a road with no traffic.",
+     "photographer": "Jack Delano",
+     "bio": "Jack Delano (1914–1997) was born in what is now Ukraine and came to the United States at eight. The FSA hired him in 1940. An assignment took him to Puerto Rico in 1941, and he later settled there for good.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-020915-M3",
+     "w": 1024,
+     "h": 718
+    },
+    {
+     "s": "uncertainty",
+     "id": "2017721490",
+     "when": "October 1935",
+     "cap": "Fennel Corbin, who is being resettled on new land. Virginia.",
+     "alt": "An old man with a white beard looks slightly past the camera.",
+     "where": "The Blue Ridge, in what became Shenandoah National Park, Virginia",
+     "who": "Fennel Corbin. The National Park Service spells his first name Finnell.",
+     "story": "Corbin had bought land in the hollow in 1894. By 1932, 29 of his children and grandchildren lived around him there. Virginia was buying or condemning more than 3,000 tracts to make Shenandoah National Park, and at least 500 families had to leave. Rothstein photographed him on the way out.",
+     "mood": "wariness",
+     "why": "it is the look of someone waiting to see what will be decided about him.",
+     "photographer": "Arthur Rothstein",
+     "bio": "Arthur Rothstein (1915–1985) was 20 and just out of Columbia University when Roy Stryker, his former professor, hired him in 1935. He was the first photographer Stryker sent into the field, and later ran photography at Look.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-002187-M4",
+     "w": 1024,
+     "h": 718
+    }
+   ],
+   [
+    {
+     "s": "market",
+     "id": "2017845029",
+     "when": "February 1943",
+     "cap": "Student cafeteria helper with a large tray of cornbread she has prepared for luncheon. Bethune-Cookman College, Daytona Beach, Florida.",
+     "alt": "A young woman smiles behind an enormous heap of cornbread.",
+     "where": "Bethune-Cookman College, Daytona Beach, Florida",
+     "who": "Unidentified. The archive calls her a student cafeteria helper.",
+     "story": "Parks put the camera low, so the cornbread rises like a hill and she beams over the top of it. She was a student at the college that Mary McLeod Bethune began as a school for Black girls in 1904. Other captions in the series explain that students worked in the kitchen and laundry to pay their tuition.",
+     "mood": "pride",
+     "why": "plenty, and pleasure in it. The number on the board has no face, so this lends it one.",
+     "photographer": "Gordon Parks",
+     "bio": "Gordon Parks (1912–2006), born in Fort Scott, Kansas, came to the FSA on a fellowship. He went on to more than two decades at Life and directed The Learning Tree and Shaft.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USW3-016880-C",
+     "w": 1024,
+     "h": 819
+    },
+    {
+     "s": "weather",
+     "id": "2017728688",
+     "when": "September 1937",
+     "cap": "Chair and dummy, near Concord, New Hampshire.",
+     "alt": "A dummy in a long dress and shawl leans, head tilted, beside an empty Windsor chair.",
+     "where": "Near Concord, New Hampshire",
+     "who": "No one. The figure is a dummy.",
+     "story": "She has a shawl, a bonnet and a painted face, and her head has slipped to one side. The chair next to her is empty. Another picture Locke made there explains it: she stood in the yard of an antique shop.",
+     "mood": "eeriness",
+     "why": "everything has stopped and someone seems to have been left outside.",
+     "photographer": "Edwin Locke",
+     "bio": "Edwin Locke worked from 1935 to 1937 as an assistant to Roy Stryker, who ran the photography program. Little else about him is easy to find.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-004295-M4",
+     "w": 721,
+     "h": 1024
+    },
+    {
+     "s": "fear",
+     "id": "2017764571",
+     "when": "December 1937",
+     "cap": "Head of a fighting cock in fighting trim. Puerto Rico.",
+     "alt": "A rooster in profile against bare boards, a hand just visible holding it.",
+     "where": "San Juan area, Puerto Rico",
+     "who": "A fighting cock. The person holding it is unidentified.",
+     "story": "The bird is posed like a senator, in profile against plain boards. At the bottom right a hand is holding it still. In the same series Rosskam photographed trainers sharpening spurs, squeezing lemon juice into a bird’s throat, and the betting between fights.",
+     "mood": "defiance",
+     "why": "fear went down today, and this bird has none to show. It gives nothing away and backs down from nothing.",
+     "photographer": "Edwin Rosskam",
+     "bio": "Edwin Rosskam (1903–1985) was born in Germany. He and his wife, the photographer Louise Rosskam, both worked for Roy Stryker, and they returned to Puerto Rico to work for its government.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF34-012505-E",
+     "w": 1024,
+     "h": 951
+    }
+   ]
+  ]
+ },
+ "2026-12-24": {
+  "signals": {
+   "sky": {
+    "line": "Today, Thursday, December 24, 2026, the moon is just past full, and a minor solar storm is reaching the Earth.",
+    "src": "NOAA Space Weather Prediction Center; moon phase calculated",
+    "url": "https://www.swpc.noaa.gov/products/planetary-k-index"
+   },
+   "weather": {
+    "line": "Today, Thursday, December 24, 2026, heavy rain and snow are crossing the eastern United States after more than 10,000 flights were delayed on Wednesday.",
+    "src": "Associated Press, via News4JAX",
+    "url": "https://www.news4jax.com/news/2026/12/24/christmas-eve-travelers-can-expect-heavy-rain-and-snow-across-the-eastern-us/"
+   },
+   "jobless": {
+    "line": "Today, Thursday, December 24, 2026, new unemployment claims stand at 181,000 a week. They were last lower in May 1969.",
+    "src": "Claims for the week ending December 19, St. Louis Fed",
+    "url": "https://fred.stlouisfed.org/series/ICSA"
+   },
+   "market": {
+    "line": "Today, Thursday, December 24, 2026, the Dow starts the day at 50,106, after rising 325 points on Wednesday.",
+    "src": "Dow Jones average, St. Louis Fed",
+    "url": "https://fred.stlouisfed.org/series/DJIA"
+   },
+   "news": {
+    "line": "Today, Thursday, December 24, 2026, the news is almost evenly split. In a sample of 7,950 stories from Wednesday, 51% leaned negative.",
+    "src": "Tone of a sample of stories collected by GDELT",
+    "url": "https://www.gdeltproject.org/"
+   },
+   "drought": {
+    "line": "Today, Thursday, December 24, 2026, 32% of the lower 48 states is in drought, down from 38% at the start of the month.",
+    "src": "U.S. Drought Monitor, map of December 22",
+    "url": "https://droughtmonitor.unl.edu/"
+   }
+  },
+  "sets": [
+   [
+    {
+     "s": "sky",
+     "id": "2017764602",
+     "when": "December 1937",
+     "cap": "Little girl on her way home after acting the part of Madonna in a pageant. San Juan, Puerto Rico.",
+     "alt": "A girl in a long pale satin robe and veil stands in an unpaved street holding a doll; a car is parked behind her.",
+     "where": "San Juan, Puerto Rico",
+     "who": "Unidentified. The archive tells us her part in the play, not her name.",
+     "story": "The pageant is over and she is walking home as the Madonna. She still has the veil on and still holds the doll that played the child, on her arm and facing us, as she must have been told to. Behind her there is a parked car and an ordinary street. It was December, and the sun was strong enough to give her a hard shadow.",
+     "mood": "tenderness",
+     "why": "something bright and slightly unreal, crossing an ordinary place.",
+     "photographer": "Edwin Rosskam",
+     "bio": "Edwin Rosskam (1903–1985) was born in Germany. He and his wife, the photographer Louise Rosskam, both worked for Roy Stryker, and they returned to Puerto Rico to work for its government.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF34-012541-E",
+     "w": 1024,
+     "h": 937
+    },
+    {
+     "s": "weather",
+     "id": "2017723781",
+     "when": "July 1938",
+     "cap": "Steelworker who also does part-time farming, Midland, Pennsylvania.",
+     "alt": "A young man in a wide straw hat leans on a long wooden handle and looks up; a small boy frowns behind him.",
+     "where": "Midland, Pennsylvania",
+     "who": "Unidentified. The archive gives the man’s two jobs. It does not mention the boy.",
+     "story": "He made steel for a living and farmed in the hours left over. He has stopped with both hands on the handle of a tool and is looking up at something outside the picture. The boy behind him is looking at the camera instead, and does not seem to trust it. Rothstein photographed several steel towns along this part of the Ohio River that July.",
+     "mood": "watchfulness",
+     "why": "the pause when you look up and try to decide how long you have.",
+     "photographer": "Arthur Rothstein",
+     "bio": "Arthur Rothstein (1915–1985) was 20 and just out of Columbia University when Roy Stryker, his former professor, hired him in 1935. He was the first photographer Stryker sent into the field, and later ran photography at Look.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-002834-M2",
+     "w": 736,
+     "h": 1024
+    },
+    {
+     "s": "jobless",
+     "id": "2017845027",
+     "when": "February 1943",
+     "cap": "Chef in the cafeteria kitchens. Bethune-Cookman College, Daytona Beach, Florida.",
+     "alt": "A smiling cook in a tall white hat and apron, lit by the sun, in front of a wall of metal panels.",
+     "where": "Bethune-Cookman College, Daytona Beach, Florida",
+     "who": "Unidentified. The archive gives only his job.",
+     "story": "Parks stood a little below him and let the sun do the rest, so that the hat looks like a crown. He is smiling at someone to the side of the camera. This was the kitchen where students worked off their tuition, peeling potatoes and carrying trays, and their captions explain how it worked. His says only that he was the chef.",
+     "mood": "contentment",
+     "why": "a person entirely at home in his work.",
+     "photographer": "Gordon Parks",
+     "bio": "Gordon Parks (1912–2006), born in Fort Scott, Kansas, came to the FSA on a fellowship. He went on to more than two decades at Life and directed The Learning Tree and Shaft.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USW3-016878-C",
+     "w": 821,
+     "h": 1024
+    }
+   ],
+   [
+    {
+     "s": "market",
+     "id": "2017717717",
+     "when": "November 1938",
+     "cap": "Schoolboys, Omaha, Nebraska.",
+     "alt": "Two boys in sweaters lean together in a brick street, one squinting, the other with a hand on his hip and a sly smile.",
+     "where": "Omaha, Nebraska",
+     "who": "Unidentified. The archive calls them schoolboys.",
+     "story": "One squints into the light. The other has his hand on his hip and a smile that suggests he knows something. They had stopped in the middle of a brick street to have this taken. Vachon was 24, in Omaha for the government, and most of what he brought back from there was poorer and colder than this.",
+     "mood": "swagger",
+     "why": "up again, and very pleased about it.",
+     "photographer": "John Vachon",
+     "bio": "John Vachon (1914–1975) joined the FSA in 1936 as an assistant messenger and learned photography while looking after its picture files. He was later a staff photographer for Look.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-001301-M1",
+     "w": 1024,
+     "h": 731
+    },
+    {
+     "s": "news",
+     "id": "2017723773",
+     "when": "July 1938",
+     "cap": "Swimming pool built by children of town, Ambridge, Pennsylvania.",
+     "alt": "Children swim and crowd along a homemade dam under a railroad bridge painted with the words Dead-End-Pool.",
+     "where": "Ambridge, Pennsylvania",
+     "who": "The children of Ambridge. Helen Sokolosky, then 11, later said she had helped fill a hundred sandbags for it.",
+     "story": "The children of this steel town dammed a creek with sandbags to make their own pool, and the name went up in big letters across the bridge. The name is said to come from the 1937 film “Dead End.” Within weeks a test found the water “wholly unfit for bathing purposes,” and the borough drained it. More than 50 children went to the council to complain. A real pool opened in 1942.",
+     "mood": "gallows humor",
+     "why": "half bad news and half not, and someone has painted a joke across the top.",
+     "photographer": "Arthur Rothstein",
+     "bio": "Arthur Rothstein (1915–1985) was 20 and just out of Columbia University when Roy Stryker, his former professor, hired him in 1935. He was the first photographer Stryker sent into the field, and later ran photography at Look.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-002832-M4",
+     "w": 1024,
+     "h": 724
+    },
+    {
+     "s": "drought",
+     "id": "2017724220",
+     "when": "January 1939",
+     "cap": "Evicted sharecroppers along Highway 60, New Madrid County, Missouri.",
+     "alt": "A man in overalls and a cap faces the camera with his hand on a sewing machine; a woman in a flowered scarf looks across at him.",
+     "where": "Beside U.S. Highway 60, New Madrid County, Missouri",
+     "who": "Unidentified. The archive says only that they were evicted.",
+     "story": "His hand is resting on a sewing machine, standing outdoors in a field in January. More than 1,500 evicted people, most of them Black and some white, set up camp along two Missouri highways that month so that the country would have to see them. State police broke up the camps within days. New housing for some of the families followed, finished in 1941.",
+     "mood": "endurance",
+     "why": "a slow disaster has eased a little. They are still standing in it.",
+     "photographer": "Arthur Rothstein",
+     "bio": "Arthur Rothstein (1915–1985) was 20 and just out of Columbia University when Roy Stryker, his former professor, hired him in 1935. He was the first photographer Stryker sent into the field, and later ran photography at Look.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-002929-M3",
+     "w": 817,
+     "h": 1024
+    }
+   ]
+  ]
+ }
+};

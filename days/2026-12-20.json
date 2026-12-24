@@ -1,0 +1,120 @@
+{
+ "signals": {
+  "market": {
+   "line": "Today, Sunday, December 20, 2026, the stock market is closed.",
+   "src": "Sunday; Dow history, St. Louis Fed",
+   "url": "https://fred.stlouisfed.org/series/DJIA"
+  },
+  "weather": {
+   "line": "Today, Sunday, December 20, 2026, a storm cut power to nearly 500,000 customers in Washington State.",
+   "src": "WSLS News",
+   "url": "https://www.wsls.com/news/national/2026/12/23/blizzard-conditions-snarl-midwest-holiday-travel-while-a-texas-tornado-leaves-1-person-dead/"
+  },
+  "drought": {
+   "line": "Today, Sunday, December 20, 2026, almost a third of the lower 48 states is still in drought.",
+   "src": "U.S. Drought Monitor, map of December 15",
+   "url": "https://droughtmonitor.unl.edu/"
+  },
+  "food": {
+   "line": "Today, Sunday, December 20, 2026, a gallon of milk averaged $4.19 at last count, in November. It has hardly moved in two years.",
+   "src": "Whole milk, US city average, St. Louis Fed",
+   "url": "https://fred.stlouisfed.org/series/APU0000709112"
+  }
+ },
+ "sets": [
+  [
+   {
+    "s": "market",
+    "id": "2017845017",
+    "when": "February 1943",
+    "cap": "Girls in the dormitory. Each calls the other “Roomy.” Bethune-Cookman College, Daytona Beach, Florida.",
+    "alt": "Two young women lean together on a bed, reading one book, with a college pennant on the wall.",
+    "where": "Bethune-Cookman College, Daytona Beach, Florida",
+    "who": "Unidentified. The archive gives only the name they used for each other, Roomy.",
+    "story": "Two roommates share one book and one pillow’s worth of space under a Bethune-Cookman pennant. The college had been approved to give four-year degrees only two years earlier, and its first graduates would receive theirs in 1943.",
+    "mood": "ease",
+    "why": "a Sunday feeling. Nothing is due.",
+    "photographer": "Gordon Parks",
+    "bio": "Gordon Parks (1912–2006), born in Fort Scott, Kansas, came to the FSA on a fellowship. He went on to more than two decades at Life and directed The Learning Tree and Shaft.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USW3-016868-C"
+   },
+   {
+    "s": "weather",
+    "id": "2017748392",
+    "when": "November 1940",
+    "cap": "Tapping a furnace in the foundry of the Farrel-Birmingham Company, Ansonia, Connecticut.",
+    "alt": "Silhouettes of foundry workers in front of a burst of white-hot light.",
+    "where": "Ansonia, Connecticut",
+    "who": "Unidentified. The archive names the company, not the workers.",
+    "story": "The only light comes from the metal. Tapping a furnace means opening it to let the molten metal run, and for that moment the men are shapes cut out of the glare. One wears a brimmed hat, as if he had just walked in from the street.",
+    "mood": "awe",
+    "why": "another that touches its subject, from the far side: darkness, and one fierce source of light.",
+    "photographer": "Jack Delano",
+    "bio": "Jack Delano (1914–1997) was born in what is now Ukraine and came to the United States at eight. The FSA hired him in 1940. An assignment took him to Puerto Rico in 1941, and he later settled there for good.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-020691-M4"
+   },
+   {
+    "s": "drought",
+    "id": "2017721502",
+    "when": "October 1935",
+    "cap": "Russ Nicholson, grandfather of all the Nicholsons in Nicholson Hollow, Virginia.",
+    "alt": "An old man with a white beard and straw hat stands with one hand on his hip.",
+    "where": "Nicholson Hollow, in what became Shenandoah National Park, Virginia",
+    "who": "Russ Nicholson.",
+    "story": "One hand on his hip, he looks straight back. The hollow carried his family’s name. It was being cleared for Shenandoah National Park, and the Civilian Conservation Corps later took down most of its buildings. A fire in 2000 destroyed nearly all that were left.",
+    "mood": "stubbornness",
+    "why": "the drought is not leaving, and neither, by the look of him, is he.",
+    "photographer": "Arthur Rothstein",
+    "bio": "Arthur Rothstein (1915–1985) was 20 and just out of Columbia University when Roy Stryker, his former professor, hired him in 1935. He was the first photographer Stryker sent into the field, and later ran photography at Look.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-002190-M1"
+   }
+  ],
+  [
+   {
+    "s": "market",
+    "id": "2017749424",
+    "when": "May 1941",
+    "cap": "Birdhouse and landscape at an old plantation home near Eutaw, Alabama.",
+    "alt": "A birdhouse built like a mansion sits on a tall ivy-covered trunk; empty benches stand under a tree.",
+    "where": "Near Eutaw, Alabama",
+    "who": "No one.",
+    "story": "Someone built a mansion for birds and set it on top of a dead, ivy-covered trunk. Below it the benches face the view and nobody is sitting on them. The caption says this was an old plantation home, but says nothing about the people who were made to work there.",
+    "mood": "emptiness",
+    "why": "a closed day. It is quiet, but not entirely a comfortable quiet.",
+    "photographer": "Jack Delano",
+    "bio": "Jack Delano (1914–1997) was born in what is now Ukraine and came to the United States at eight. The FSA hired him in 1940. An assignment took him to Puerto Rico in 1941, and he later settled there for good.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-020914-M4"
+   },
+   {
+    "s": "weather",
+    "id": "2017748461",
+    "when": "November 1940",
+    "cap": "Street scene on a rainy day in Norwich, Connecticut.",
+    "alt": "A man in a uniform cap and long raincoat stands alone on a small platform in a wet, shining street.",
+    "where": "Norwich, Connecticut",
+    "who": "Unidentified. The archive does not mention the man in the street.",
+    "story": "The rain has turned the street black and shining. A man in a uniform cap and a long raincoat stands on a small platform in the middle of it, where an officer directing traffic would stand, with his own reflection underneath him. Everyone else keeps to the sidewalk under umbrellas. This is the same rainy day on which Delano photographed people waiting for the bus.",
+    "mood": "solitude",
+    "why": "everyone else has taken cover, and one person has to stay out in it.",
+    "photographer": "Jack Delano",
+    "bio": "Jack Delano (1914–1997) was born in what is now Ukraine and came to the United States at eight. The FSA hired him in 1940. An assignment took him to Puerto Rico in 1941, and he later settled there for good.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-020706-M2"
+   },
+   {
+    "s": "food",
+    "id": "2017764588",
+    "when": "December 1937",
+    "cap": "Bulls in the yoke in front of a refinery. Puerto Rico.",
+    "alt": "Two yoked bulls stand still in front of tanks and a corrugated metal building.",
+    "where": "Puerto Rico. The archive gives no town.",
+    "who": "No one.",
+    "story": "Two bulls stand joined at the head in front of a building made for machines. They are not pulling anything at the moment. They look able to stand there all day.",
+    "mood": "obstinacy",
+    "why": "something heavy that stays exactly where it is.",
+    "photographer": "Edwin Rosskam",
+    "bio": "Edwin Rosskam (1903–1985) was born in Germany. He and his wife, the photographer Louise Rosskam, both worked for Roy Stryker, and they returned to Puerto Rico to work for its government.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF34-012526-E"
+   }
+  ]
+ ]
+}

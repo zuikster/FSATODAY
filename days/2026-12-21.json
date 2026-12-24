@@ -1,0 +1,120 @@
+{
+ "signals": {
+  "market": {
+   "line": "Today, Monday, December 21, 2026, the Dow rose 225 points.",
+   "src": "Dow Jones average, St. Louis Fed",
+   "url": "https://fred.stlouisfed.org/series/DJIA"
+  },
+  "weather": {
+   "line": "Today, Monday, December 21, 2026, travelers waited in long lines at the Seattle-Tacoma airport.",
+   "src": "WSLS News",
+   "url": "https://www.wsls.com/news/national/2026/12/23/blizzard-conditions-snarl-midwest-holiday-travel-while-a-texas-tornado-leaves-1-person-dead/"
+  },
+  "news": {
+   "line": "Today, Monday, December 21, 2026, the news is evenly split. In a sample of 7,305 stories, half leaned negative.",
+   "src": "Tone of a sample of stories collected by GDELT",
+   "url": "https://www.gdeltproject.org/"
+  },
+  "crops": {
+   "line": "Today, Monday, December 21, 2026, the last monthly wheat price is $196 a metric ton, a fifth lower than in September.",
+   "src": "World wheat price for November, St. Louis Fed",
+   "url": "https://fred.stlouisfed.org/series/PWHEAMTUSDM"
+  }
+ },
+ "sets": [
+  [
+   {
+    "s": "market",
+    "id": "2017736714",
+    "when": "May 1938",
+    "cap": "House erection. Fastening gable end in place. Southeast Missouri Farms Project.",
+    "alt": "A carpenter squats on the top edge of a house frame, against the sky.",
+    "where": "Southeast Missouri Farms, New Madrid County, Missouri",
+    "who": "Unidentified. The archive describes only the work.",
+    "story": "He squats on the edge of a wall with nothing behind him but clouds, driving a fastening into a gable. The houses here were put up from panels made in advance; other pictures in the series show the gables being hoisted with a pole. They replaced sharecroppers’ shacks.",
+    "mood": "confidence",
+    "why": "being up high and not thinking about it.",
+    "photographer": "Russell Lee",
+    "bio": "Russell Lee (1903–1986) trained as a chemical engineer, then turned to painting and photography. He joined the project in 1936 and was known for using direct flash indoors.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-011488-M1"
+   },
+   {
+    "s": "weather",
+    "id": "2017748454",
+    "when": "November 1940",
+    "cap": "Young school girl waiting for a bus on a rainy day in Norwich, Connecticut.",
+    "alt": "A girl with an armful of books and a folded umbrella leans in a doorway, looking down the street.",
+    "where": "Norwich, Connecticut",
+    "who": "Unidentified. The archive calls her a young school girl.",
+    "story": "She has backed into a doorway with her books in one arm and a wet umbrella hanging from her hand. She is looking up the street for the bus. Delano spent the rainy day around these corners and photographed several people waiting for the same thing.",
+    "mood": "impatience",
+    "why": "a picture that touches its subject: a wait, though not an airport.",
+    "photographer": "Jack Delano",
+    "bio": "Jack Delano (1914–1997) was born in what is now Ukraine and came to the United States at eight. The FSA hired him in 1940. An assignment took him to Puerto Rico in 1941, and he later settled there for good.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-020704-M5"
+   },
+   {
+    "s": "news",
+    "id": "2017716252",
+    "when": "September 1936",
+    "cap": "Things saved for many a day are confided at the fair, Albany, Vermont.",
+    "alt": "Two older women sit on the grass, heads together, one with a hand to her mouth.",
+    "where": "Albany, Vermont",
+    "who": "Unidentified. The archive does not name the two women.",
+    "story": "They have found a patch of grass away from the fair. One talks with her hand up to her mouth and the other leans in with her hands folded. Whoever wrote the caption understood it exactly: these were things that had waited a long time to be said.",
+    "mood": "secrecy",
+    "why": "thousands of stories are told out loud today. This one is not meant for us.",
+    "photographer": "Carl Mydans",
+    "bio": "Carl Mydans (1907–2004) joined the program in 1935 and left the next year to become one of Life’s first staff photographers. He was later held prisoner by the Japanese for nearly two years.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-000760-M3"
+   }
+  ],
+  [
+   {
+    "s": "market",
+    "id": "2017749416",
+    "when": "May 1941",
+    "cap": "Soldier playing “sweet potato.” Camp Shelby, near Hattiesburg, Mississippi.",
+    "alt": "A shirtless young man plays a small round wind instrument under an open sky.",
+    "where": "Camp Shelby, near Hattiesburg, Mississippi",
+    "who": "Unidentified. The archive calls him a soldier.",
+    "story": "A sweet potato is an ocarina, a small wind instrument that fits in two hands. He has taken his shirt off and closed himself around the tune. It was May 1941, and the United States would be at war in seven months.",
+    "mood": "lightness",
+    "why": "a good day, enjoyed without looking too far ahead.",
+    "photographer": "Jack Delano",
+    "bio": "Jack Delano (1914–1997) was born in what is now Ukraine and came to the United States at eight. The FSA hired him in 1940. An assignment took him to Puerto Rico in 1941, and he later settled there for good.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-020913-M1"
+   },
+   {
+    "s": "weather",
+    "id": "2017716250",
+    "when": "September 1936",
+    "cap": "Fair at Albany, Vermont. The old timers take to the steps of the general store.",
+    "alt": "Four older men in hats sit along the wooden steps of a store.",
+    "where": "The general store, Albany, Vermont",
+    "who": "Unidentified. The archive calls them old timers.",
+    "story": "There is a fair going on, and four men have found the best seats for not attending it. One leans on a cane. One holds his head. They are spaced along the steps as if each had claimed his place years ago.",
+    "mood": "resignation",
+    "why": "nobody here expects anything to move soon.",
+    "photographer": "Carl Mydans",
+    "bio": "Carl Mydans (1907–2004) joined the program in 1935 and left the next year to become one of Life’s first staff photographers. He was later held prisoner by the Japanese for nearly two years.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-000760-M1"
+   },
+   {
+    "s": "crops",
+    "id": "2017763192",
+    "when": "August 1936",
+    "cap": "Cotton picking in south Texas.",
+    "alt": "A young cotton picker in a wide hat, a long sack over the shoulder, looks off to the side.",
+    "where": "South Texas. The archive gives no town.",
+    "who": "Unidentified. The archive names only the work.",
+    "story": "The empty sack hangs over the shoulder like a cape. Lange has the picker turn away from the row and look at something we cannot see. The face is hard to read, and she left it that way.",
+    "mood": "doubt",
+    "why": "a sideways look at what the work will be worth. This one touches its subject, but the crop is cotton.",
+    "photographer": "Dorothea Lange",
+    "bio": "Dorothea Lange (1895–1965) ran a San Francisco portrait studio before turning to the streets in the Depression. She made this in the same year as “Migrant Mother.”",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF34-009828-E"
+   }
+  ]
+ ]
+}
