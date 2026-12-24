@@ -9,6 +9,8 @@ const keys = fs.readdirSync(home + '/days').map(f => f.slice(0, 10)).sort(), tes
   g.on('pageerror', e => bad.push('page error: ' + e.message)); g.on('requestfailed', r => bad.push('missing: ' + r.url()));
   await g.setViewport({ width: 1366, height: 800 }); await g.goto(url); await wait(1300); await g.screenshot({ path: out + '/set1.png' });
   await g.click('#refresh'); await wait(1300); await g.screenshot({ path: out + '/set2.png' });
+  await g.hover('.f:not(.gone) img'); await wait(100); if (await g.$eval('#hint', e => e.hidden)) bad.push('no label over a picture'); await g.screenshot({ path: out + '/hover.png' });
+  await g.mouse.move(700, 4); await wait(100); if (!await g.$eval('#hint', e => e.hidden)) bad.push('label stays after leaving the picture');
   await g.click('.f:not(.gone) img', { count: 2, delay: 20 }); await wait(500); if (await g.$eval('#full', e => e.hidden) || !await g.$eval('#near', e => e.hidden)) bad.push('double click did not open full screen');
   await g.screenshot({ path: out + '/full.png' }); await g.mouse.click(600, 400); await wait(500); if (!await g.$eval('#full', e => e.hidden)) bad.push('full screen did not close');
   await g.click('#info'); await wait(100); await g.screenshot({ path: out + '/info.png' }); if (!await g.$('#about:not([hidden]) a[href="https://yurenev.com"]')) bad.push('info page did not open');

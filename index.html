@@ -59,6 +59,7 @@ p{margin:0}
 #full img{width:100%;height:100%;object-fit:contain}
 .f img,#big,#full{touch-action:manipulation;user-select:none;-webkit-user-select:none}
 #big{cursor:pointer}
+#hint{position:fixed;left:0;top:0;z-index:45;padding:3px 10px;border-radius:8px;background:#fff;font-size:13px;white-space:nowrap;pointer-events:none}
 #tip{position:fixed;left:0;right:0;width:fit-content;margin:auto;padding:0 10px;border-radius:8px;background:#fff;bottom:24px;text-align:center;font-size:13px;z-index:60;pointer-events:none}
 @media(max-width:820px){
 #void{overflow-y:auto}
@@ -94,6 +95,7 @@ p{margin:0}
 <div id="cal" hidden><header><button id="pm" aria-label="Previous month">Back</button><span id="mon"></span><button id="nm" aria-label="Next month">Next</button></header><div id="grid"></div></div>
 <button id="info">Info</button><button id="hide">Hide<i> buttons</i></button></div>
 <div id="full" role="dialog" aria-modal="true" aria-label="Photograph, full screen" hidden><img alt=""></div>
+<div id="hint" aria-hidden="true" hidden>Double click for full screen</div>
 <p id="tip" role="status"></p>
 <script src="days.js"></script>
 <script>
@@ -167,7 +169,7 @@ function twice(one,two){if(ct){clearTimeout(ct);ct=0;two()}else ct=setTimeout(()
 function tip(t){clearTimeout(tt); $('tip').textContent=t; if(t)tt=setTimeout(()=>$('tip').textContent='',3500)}
 // fills the whole screen where the browser allows it, otherwise the whole window
 function full(p){
-  const f=$('full'), i=f.firstElementChild; i.src='img/'+p.id+'.jpg'; i.alt=p.alt; f.hidden=false; tip('Click or press Esc to go back');
+  const f=$('full'), i=f.firstElementChild; i.src='img/'+p.id+'.jpg'; i.alt=p.alt; f.hidden=false; $('hint').hidden=true; tip('Click or press Esc to go back');
   try{document.documentElement.requestFullscreen?.({navigationUI:'hide'})?.catch(()=>{})}catch{}
 }
 function unfull(){if($('full').hidden)return; $('full').hidden=true; tip(''); if(document.fullscreenElement)document.exitFullscreen().catch(()=>{})}
@@ -183,6 +185,10 @@ addEventListener('keydown',e=>{if(e.metaKey||e.ctrlKey||e.altKey)return;
   if(e.key==='h'||e.key==='H')menus(); if(e.key==='Escape')!$('cal').hidden?toggleCal(false):$('about').hidden?away():about(false);
   if($('about').hidden&&open>=0&&e.key==='ArrowRight')near(open+1); if(open>=0&&e.key==='ArrowLeft')near(open-1)});
 addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5}});
+// the label rides beside the mouse while it is over a picture
+const hint=e=>{const h=$('hint'), on=e.pointerType==='mouse'&&$('full').hidden&&e.target.closest?.('.f img,#big'); h.hidden=!on;
+  if(on)h.style.transform=`translate(${Math.min(e.clientX+14,innerWidth-h.offsetWidth-8)}px,${Math.min(e.clientY+18,innerHeight-h.offsetHeight-8)}px)`};
+addEventListener('pointermove',hint); addEventListener('pointerover',hint); document.documentElement.addEventListener('pointerleave',()=>$('hint').hidden=true);
 addEventListener('resize',hang);
 show(); requestAnimationFrame(tick);
 }
