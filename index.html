@@ -168,7 +168,7 @@ function tip(t){clearTimeout(tt); $('tip').textContent=t; if(t)tt=setTimeout(()=
 // fills the whole screen where the browser allows it, otherwise the whole window
 function full(p){
   const f=$('full'), i=f.firstElementChild; i.src='img/'+p.id+'.jpg'; i.alt=p.alt; f.hidden=false; tip('Click or press Esc to go back');
-  try{f.requestFullscreen?.({navigationUI:'hide'})?.catch(()=>{})}catch{}
+  try{document.documentElement.requestFullscreen?.({navigationUI:'hide'})?.catch(()=>{})}catch{}
 }
 function unfull(){if($('full').hidden)return; $('full').hidden=true; tip(''); if(document.fullscreenElement)document.exitFullscreen().catch(()=>{})}
 function menus(v=$('ui').hidden){$('ui').hidden=!v; toggleCal(false); tip(v?'':(matchMedia('(hover:none)').matches?'Tap the white to bring the buttons back':'Press H or click the white to bring the buttons back'))}
