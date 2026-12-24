@@ -22,7 +22,8 @@ def curl(url, out=None):
 
 
 def used():
-    return {p['id'] for f in glob.glob(f'{HOME}/days/*.json') for s in json.load(open(f))['sets'] for p in s}
+    days = [json.load(open(f)) for f in glob.glob(f'{HOME}/days/*.json')]
+    return {p['id'] for d in days for s in d['sets'] for p in s} | {d['thisday']['id'] for d in days if d.get('thisday')}
 
 
 def draw(work):

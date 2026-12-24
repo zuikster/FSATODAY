@@ -38,7 +38,7 @@ p{margin:0}
 @media(min-width:821px){#near img{position:sticky;top:6vh;align-self:start;margin-top:4vh}}
 #text{max-width:27em}
 #text h1{font-size:21px;line-height:1.25;font-weight:600;margin:0 0 14px;text-wrap:balance}
-#text p+p{margin-top:12px}
+#text p+p{margin-top:12px}#text p:empty{display:none}
 #text .q{font-size:13px;color:#555}
 #facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px;margin:18px 0;font-size:13px;line-height:1.45}
 #facts dt{font-weight:600}#facts dd{margin:0}
@@ -65,7 +65,7 @@ p{margin:0}
 #void{overflow-y:auto}
 #void.nar .f{position:relative;margin:0 0 15vh}
 #ui{top:auto;bottom:12px;right:12px;width:auto;flex-direction:row;flex-wrap:wrap}
-#ui>button{flex:1;padding:0 8px;white-space:nowrap}
+#ui>button{flex:1 0 auto;padding:0 8px;white-space:nowrap}
 #ui i{display:none}
 #about article{padding:24px 20px 96px}
 #about dl{display:block}#about dd{margin-bottom:14px}
@@ -91,7 +91,7 @@ p{margin:0}
 <p class="q">This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis. None of these organizations sponsors or endorses this project.</p>
 <button id="shut">Back</button>
 </article></div>
-<div id="ui"><button id="refresh">More<i> pictures</i></button><button id="date" aria-expanded="false"></button>
+<div id="ui"><button id="refresh">More<i> pictures</i></button><button id="thisday">On this day</button><button id="date" aria-expanded="false"></button>
 <div id="cal" hidden><header><button id="pm" aria-label="Previous month">Back</button><span id="mon"></span><button id="nm" aria-label="Next month">Next</button></header><div id="grid"></div></div>
 <button id="info">Info</button><button id="hide">Hide<i> buttons</i></button></div>
 <div id="full" role="dialog" aria-modal="true" aria-label="Photograph, full screen" hidden><img alt=""></div>
@@ -102,7 +102,7 @@ p{margin:0}
 {
 const $=i=>document.getElementById(i), V=$('void'), keys=Object.keys(DAYS).sort(), still=matchMedia('(prefers-reduced-motion:reduce)');
 const M='January February March April May June July August September October November December'.split(' ');
-let day=keys.at(-1), set=0, figs=[], open=-1, mx=0, my=0, px=0, py=0, view=day.slice(0,7).split('-').map(Number), from=null;
+let one=null, day=keys.at(-1), set=0, figs=[], open=-1, mx=0, my=0, px=0, py=0, view=day.slice(0,7).split('-').map(Number), from=null;
 const wide=()=>innerWidth>820;
 // the largest picture hangs in one part of the void, the two smaller ones above each other in the other
 const el=(t,p={})=>Object.assign(document.createElement(t),p);
@@ -139,28 +139,30 @@ function tick(t){
     f.el.style.transform=`translate3d(${f.x+m*(Math.sin(t*.23+k)*a-px*22*f.z)}px,${f.y+m*(Math.cos(t*.31+k)*a-py*16*f.z)}px,0)`});
   if(open<0||!w)requestAnimationFrame(tick); else setTimeout(()=>requestAnimationFrame(tick),200);
 }
-function near(i){
-  const list=pics(), first=open<0; open=(i+list.length)%list.length; const p=list[open], s=DAYS[day].signals[p.s];
+// with q, shows that one picture on its own: no signal, mood or story
+function near(i,q=null){
+  const list=pics(), first=open<0&&!q; one=q; open=q?0:(i+list.length)%list.length; const p=q||list[open], s=q?null:DAYS[day].signals[p.s];
   from=first?figs[open].el.querySelector('img').getBoundingClientRect():null;
   $('big').src='img/'+p.id+'.jpg'; $('big').alt=p.alt; $('big').width=p.w; $('big').height=p.h; $('big').style.cssText='width:auto;height:auto';
-  $('line').textContent=s.line; $('cap').textContent=p.cap+' '+p.when+'. Photograph by '+p.photographer+'.'; $('facts').replaceChildren(...[['Who',p.who],['What',p.alt],['Where',p.where],['When',p.when],['Photographer',p.bio],['Credit',p.credit]].flatMap(([k,v])=>[el('dt',{textContent:k}),el('dd',{textContent:v})])); $('story').textContent=p.story; $('why').textContent='Mood: '+p.mood+'. '+p.why[0].toUpperCase()+p.why.slice(1);
+  $('line').textContent=s?s.line:p.exact?'On this day, '+p.when+'.':'This month, '+p.when+'. The archive does not record the day.'; $('prev').hidden=$('next').hidden=!!q; $('cap').textContent=p.cap+' '+(q?'':p.when+'. ')+'Photograph by '+p.photographer+'.'; $('facts').replaceChildren(...[['Who',p.who],['What',p.alt],['Where',p.where],['When',p.when],['Photographer',p.bio],['Credit',p.credit]].flatMap(([k,v])=>[el('dt',{textContent:k}),el('dd',{textContent:v})])); $('story').textContent=q?'':p.story; $('why').textContent=q?'':'Mood: '+p.mood+'. '+p.why[0].toUpperCase()+p.why.slice(1);
   const a=(h,t)=>el('a',{href:h,textContent:t,target:'_blank',rel:'noopener'});
-  $('src').replaceChildren(a('https://www.loc.gov/item/'+p.id+'/','Library of Congress record'),'. Signal: ',a(s.url,s.src),'.');
+  $('src').replaceChildren(a('https://www.loc.gov/item/'+p.id+'/','Library of Congress record'),...(s?['. Signal: ',a(s.url,s.src),'.']:['.']));
   $('near').hidden=false; $('near').scrollTop=0; V.inert=true;
   if(from&&!still.matches){const r=$('big').getBoundingClientRect();
     $('big').animate([{transformOrigin:'0 0',transform:`translate(${from.x-r.x}px,${from.y-r.y}px) scale(${from.width/r.width})`},{transformOrigin:'0 0',transform:'none'}],{duration:650,easing:'cubic-bezier(.2,.7,.2,1)'});
     $('text').animate([{opacity:0},{opacity:1}],{duration:700})}
-  $('next').focus({preventScroll:true});
+  $(q?'back':'next').focus({preventScroll:true});
 }
-function away(){if(open<0)return; const i=open; open=-1; $('near').hidden=true; V.inert=false; figs[i]?.el.querySelector('button').focus({preventScroll:true})}
+function away(){if(open<0)return; const i=open; open=-1; one=null; $('near').hidden=true; V.inert=false; figs[i]?.el.querySelector('button').focus({preventScroll:true})}
 function about(v){if(v)away(); $('about').hidden=!v; toggleCal(false); V.inert=v; $('info').setAttribute('aria-pressed',v); if(v){$('about').scrollTop=0;$('about').querySelector('h1').focus({preventScroll:true})}}
 function go(d,s=0){about(false); away(); day=d; set=s; show(); cal()}
 function cal(){
   const[y,m]=view, g=$('grid'), n=new Date(y,m,0).getDate(), o=new Date(y,m-1,1).getDay();
   $('mon').textContent=M[m-1]+' '+y; g.replaceChildren(...'SMTWTFS'.split('').map(c=>el('span',{textContent:c})),...Array.from({length:o},()=>el('i')));
   for(let i=1;i<=n;i++){const d=`${y}-${String(m).padStart(2,'0')}-${String(i).padStart(2,'0')}`,b=el('button',{textContent:i,disabled:!DAYS[d]});
-    b.setAttribute('aria-label',nice(d)); if(d===day)b.setAttribute('aria-current','date'); b.onclick=()=>{go(d);toggleCal(false)}; g.append(b)}
+    b.setAttribute('aria-label',nice(d)); if(d===day)b.setAttribute('aria-current','date'); b.onclick=()=>{const k=one;go(d);toggleCal(false);if(k)thisday()}; g.append(b)}
 }
+function thisday(){about(false); away(); toggleCal(false); near(0,DAYS[day].thisday)}
 function toggleCal(v=$('cal').hidden){$('cal').hidden=!v; $('date').setAttribute('aria-expanded',v); if(v){view=day.slice(0,7).split('-').map(Number);cal()}}
 function month(k){let[y,m]=view;m+=k;if(m<1){m=12;y--}if(m>12){m=1;y++}view=[y,m];cal()}
 let tt, ct;
@@ -175,15 +177,15 @@ function full(p){
 function unfull(){if($('full').hidden)return; $('full').hidden=true; tip(''); if(document.fullscreenElement)document.exitFullscreen().catch(()=>{})}
 function menus(v=$('ui').hidden){$('ui').hidden=!v; toggleCal(false); tip(v?'':(matchMedia('(hover:none)').matches?'Tap the white to bring the buttons back':'Press H or click the white to bring the buttons back'))}
 $('refresh').onclick=()=>go(day,(set+1)%DAYS[day].sets.length);
-$('date').onclick=()=>toggleCal(); $('hide').onclick=()=>menus(false); $('pm').onclick=()=>month(-1); $('nm').onclick=()=>month(1);
-$('prev').onclick=()=>near(open-1); $('next').onclick=()=>near(open+1); $('back').onclick=away; $('big').onclick=()=>twice(()=>{},()=>full(pics()[open]));
+$('date').onclick=()=>toggleCal(); $('thisday').onclick=()=>one?away():thisday(); $('hide').onclick=()=>menus(false); $('pm').onclick=()=>month(-1); $('nm').onclick=()=>month(1);
+$('prev').onclick=()=>near(open-1); $('next').onclick=()=>near(open+1); $('back').onclick=away; $('big').onclick=()=>twice(()=>{},()=>full(one||pics()[open]));
 $('full').onclick=()=>twice(unfull,unfull); document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement)unfull()}); $('info').onclick=()=>about($('about').hidden); $('shut').onclick=()=>{about(false);$('info').focus()};
 const white=e=>{if(e.target.closest('button,a,img,#text'))return; if(!$('cal').hidden)toggleCal(false); else if($('ui').hidden)menus(true); else if(!$('about').hidden)about(false); else if(open>=0)away()};
 V.addEventListener('click',white); $('near').addEventListener('click',white); $('about').addEventListener('click',e=>{if(!e.target.closest('article')||$('ui').hidden)white(e)});
 addEventListener('keydown',e=>{if(e.metaKey||e.ctrlKey||e.altKey)return;
   if(!$('full').hidden){if(e.key==='Escape')unfull(); return}
   if(e.key==='h'||e.key==='H')menus(); if(e.key==='Escape')!$('cal').hidden?toggleCal(false):$('about').hidden?away():about(false);
-  if($('about').hidden&&open>=0&&e.key==='ArrowRight')near(open+1); if(open>=0&&e.key==='ArrowLeft')near(open-1)});
+  if(one)return; if($('about').hidden&&open>=0&&e.key==='ArrowRight')near(open+1); if(open>=0&&e.key==='ArrowLeft')near(open-1)});
 addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5}});
 // the label rides beside the mouse while it is over a picture
 const hint=e=>{const h=$('hint'), on=e.pointerType==='mouse'&&$('full').hidden&&e.target.closest?.('.f img,#big'); h.hidden=!on;

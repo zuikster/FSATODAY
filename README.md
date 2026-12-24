@@ -7,6 +7,7 @@ A daily exhibition of photographs from the Farm Security Administration, 1935 to
 Every morning a few facts about the day (the market, the weather, drought, the news, prices, the sky) are each answered by a photograph from the Library of Congress. The pictures are drawn at random from the archive, then chosen by an AI for their mood. Each one says why it was picked.
 
 - **More pictures** shows the day's second set of three.
+- **On this day** shows one photograph from the archive made on the same calendar date. Most of the archive is dated only by month, so on some days it shows one from the same month and says so.
 - **The date** opens a calendar of past days.
 - **Double click** a picture to fill the screen with it.
 - **Info** lists the credits and every source.

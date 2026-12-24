@@ -13,6 +13,9 @@ const keys = fs.readdirSync(home + '/days').map(f => f.slice(0, 10)).sort(), tes
   await g.mouse.move(700, 4); await wait(100); if (!await g.$eval('#hint', e => e.hidden)) bad.push('label stays after leaving the picture');
   await g.click('.f:not(.gone) img', { count: 2, delay: 20 }); await wait(500); if (await g.$eval('#full', e => e.hidden) || !await g.$eval('#near', e => e.hidden)) bad.push('double click did not open full screen');
   await g.screenshot({ path: out + '/full.png' }); await g.mouse.click(600, 400); await wait(500); if (!await g.$eval('#full', e => e.hidden)) bad.push('full screen did not close');
+  await g.click('#thisday'); await wait(900); await g.screenshot({ path: out + '/thisday.png' });
+  if (!/^(On this day|This month), /.test(await g.$eval('#line', e => e.textContent)) || !await g.$eval('#next', e => e.hidden)) bad.push('On this day did not open');
+  await g.click('#thisday'); await wait(100); if (!await g.$eval('#near', e => e.hidden)) bad.push('On this day did not close');
   await g.click('#info'); await wait(100); await g.screenshot({ path: out + '/info.png' }); if (!await g.$('#about:not([hidden]) a[href="https://yurenev.com"]')) bad.push('info page did not open');
   await g.keyboard.press('Escape'); if (!await g.$eval('#about', e => e.hidden)) bad.push('info page did not close');
   await g.click('.f:not(.gone) img'); await wait(1200); if (await g.$eval('#near', e => e.hidden)) bad.push('one click did not open the story');

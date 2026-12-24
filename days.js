@@ -130,7 +130,21 @@ const DAYS={
      "h": 1024
     }
    ]
-  ]
+  ],
+  "thisday": {
+   "id": "2017868727",
+   "exact": true,
+   "when": "December 20, 1944",
+   "cap": "Justice Reed administering oath of office to Archibald MacLeish, Assistant Secretary in charge of Public and Cultural Relations.",
+   "alt": "A man in a pinstriped suit raises his right hand while an older man holds a book out to him; others stand close around them.",
+   "where": "U.S. State Department, Washington, D.C.",
+   "who": "Supreme Court Justice Stanley Reed, left, and Archibald MacLeish, right. MacLeish was a poet and had been Librarian of Congress. His 1938 book Land of the Free set a poem beside photographs mostly from the Farm Security Administration.",
+   "photographer": "J. Sherrel Lakey",
+   "bio": "J. Sherrel Lakey is credited with these pictures of the ceremony. We have not found a biography.",
+   "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USW3-056448-C",
+   "w": 1024,
+   "h": 816
+  }
  },
  "2026-12-21": {
   "signals": {
@@ -262,7 +276,21 @@ const DAYS={
      "h": 1024
     }
    ]
-  ]
+  ],
+  "thisday": {
+   "id": "2017811561",
+   "exact": true,
+   "when": "December 21, 1940",
+   "cap": "Christmas shopping crowds on main street of Gadsden, Alabama.",
+   "alt": "A crowd crosses a wide street hung with garlands and bells, past parked cars and a sign for a toy department.",
+   "where": "Main street, Gadsden, Alabama",
+   "who": "Shoppers. None is named.",
+   "photographer": "John Vachon",
+   "bio": "John Vachon (1914–1975) joined the FSA in 1936 as an assistant messenger and learned photography while looking after its picture files. He was later a staff photographer for Look.",
+   "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF34-062085-D",
+   "w": 1024,
+   "h": 780
+  }
  },
  "2026-12-22": {
   "signals": {
@@ -394,7 +422,21 @@ const DAYS={
      "h": 743
     }
    ]
-  ]
+  ],
+  "thisday": {
+   "id": "2017764581",
+   "exact": false,
+   "when": "December 1937",
+   "cap": "Christmas raffle in the streets of Cidra. The kid and chicken are the prizes. Puerto Rico.",
+   "alt": "A man in a cap calls out through a horn and holds up a paper while two boys carry a young goat and a chicken.",
+   "where": "Cidra, Puerto Rico",
+   "who": "Unidentified. The archive does not name the man or the boys. The kid is the young goat.",
+   "photographer": "Edwin Rosskam",
+   "bio": "Edwin Rosskam (1903–1985) was born in Germany. He and his wife, the photographer Louise Rosskam, both worked for Roy Stryker, and they returned to Puerto Rico to work for its government.",
+   "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF34-012518-E",
+   "w": 1024,
+   "h": 936
+  }
  },
  "2026-12-23": {
   "signals": {
@@ -526,7 +568,21 @@ const DAYS={
      "h": 951
     }
    ]
-  ]
+  ],
+  "thisday": {
+   "id": "2017723077",
+   "exact": false,
+   "when": "December 1937",
+   "cap": "Employment agency on Sixth Avenue, New York, New York.",
+   "alt": "A crowd of men in hats, seen from behind, read job slips posted at a doorway beside a board of lunch prices.",
+   "where": "Sixth Avenue, New York, New York",
+   "who": "Unidentified. The archive names only the place. Signs in the picture name the Pierce and Sherman agencies.",
+   "photographer": "Arthur Rothstein",
+   "bio": "Arthur Rothstein (1915–1985) was 20 and just out of Columbia University when Roy Stryker, his former professor, hired him in 1935. He was the first photographer Stryker sent into the field, and later ran photography at Look.",
+   "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-002680-M3",
+   "w": 1024,
+   "h": 743
+  }
  },
  "2026-12-24": {
   "signals": {
@@ -668,6 +724,20 @@ const DAYS={
      "h": 1024
     }
    ]
-  ]
+  ],
+  "thisday": {
+   "id": "2017813708",
+   "exact": true,
+   "when": "December 24, 1941",
+   "cap": "Greyhound bus terminal on the day before Christmas. Little girl waiting. Washington, D.C.",
+   "alt": "A girl in a winter coat, scarf and knitted hood stands against a post between two buses, looking to the side; someone in a hat is half hidden behind her.",
+   "where": "Greyhound bus terminal, Washington, D.C.",
+   "who": "Unidentified. The archive calls her a little girl. It does not mention the person behind her.",
+   "photographer": "John Vachon",
+   "bio": "John Vachon (1914–1975) joined the FSA in 1936 as an assistant messenger and learned photography while looking after its picture files. He was later a staff photographer for Look.",
+   "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF34-064191-D",
+   "w": 794,
+   "h": 1024
+  }
  }
 };
