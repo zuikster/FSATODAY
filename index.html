@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>FSA daily exhibition</title>
-<meta name="claude:search" content="A daily exhibition of Farm Security Administration photographs floating in an empty white space. Each day's news, weather, prices, markets, drought and sky call up three pictures from the 1930s and 40s, chosen for their mood. Click a picture for its caption and story, refresh for another set, or use the calendar to visit other days.">
+<meta name="claude:search" content="A daily exhibition of Farm Security Administration photographs floating in an empty white space. Each day's news, weather, prices, markets, drought and sky call up three pictures from the 1930s and 40s, chosen for their mood. Click a picture for its caption and story, ask for more pictures, or use the calendar to visit other days.">
 <meta name="description" content="A new day every morning: today’s news, weather and prices, each answered by a Farm Security Administration photograph chosen for its mood.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
@@ -43,7 +43,7 @@ p{margin:0}
 #facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px;margin:18px 0;font-size:13px;line-height:1.45}
 #facts dt{font-weight:600}#facts dd{margin:0}
 .f em{display:block;font-style:normal;font-size:13px;color:#555}
-#hide i{font-style:normal}
+#ui i{font-style:normal}
 #about{position:fixed;inset:0;z-index:20;background:#fff;overflow-y:auto}
 #about article{max-width:900px;padding:24px 24px 64px 208px}
 #about h1:focus{outline:0}
@@ -65,7 +65,7 @@ p{margin:0}
 #void.nar .f{position:relative;margin:0 0 15vh}
 #ui{top:auto;bottom:12px;right:12px;width:auto;flex-direction:row;flex-wrap:wrap}
 #ui>button{flex:1;padding:0 8px;white-space:nowrap}
-#hide i{display:none}
+#ui i{display:none}
 #about article{padding:24px 20px 96px}
 #about dl{display:block}#about dd{margin-bottom:14px}
 #cal{order:-1;width:100%;max-width:360px;padding:10px;margin:auto}
@@ -90,7 +90,7 @@ p{margin:0}
 <p class="q">This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis. None of these organizations sponsors or endorses this project.</p>
 <button id="shut">Back</button>
 </article></div>
-<div id="ui"><button id="refresh">Refresh</button><button id="date" aria-expanded="false"></button>
+<div id="ui"><button id="refresh">More<i> pictures</i></button><button id="date" aria-expanded="false"></button>
 <div id="cal" hidden><header><button id="pm" aria-label="Previous month">Back</button><span id="mon"></span><button id="nm" aria-label="Next month">Next</button></header><div id="grid"></div></div>
 <button id="info">Info</button><button id="hide">Hide<i> buttons</i></button></div>
 <div id="full" role="dialog" aria-modal="true" aria-label="Photograph, full screen" hidden><img alt=""></div>
