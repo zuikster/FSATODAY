@@ -43,13 +43,31 @@ p{margin:0}
 #facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px;margin:18px 0;font-size:13px;line-height:1.45}
 #facts dt{font-weight:600}#facts dd{margin:0}
 .f em{display:block;font-style:normal;font-size:13px;color:#555}
+#hide i{font-style:normal}
+#about{position:fixed;inset:0;z-index:20;background:#fff;overflow-y:auto}
+#about article{max-width:900px;padding:24px 24px 64px 208px}
+#about h1:focus{outline:0}
+#about h1{font-size:21px;line-height:1.25;font-weight:600;margin:0 0 14px}
+#about h2{font-size:15px;font-weight:600;margin:32px 0 10px}
+#about p{max-width:36em}#about p+p{margin-top:12px}
+#about dl{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:10px 20px;margin:0;font-size:13px;line-height:1.5}
+#about dt{font-weight:600}#about dd{margin:0}
+#about .q{font-size:13px;color:#555;margin-top:20px}
+#shut{margin-top:28px}
 #nav{display:flex;gap:8px;margin-top:22px}
-#tip{position:fixed;left:0;right:0;bottom:24px;text-align:center;font-size:13px;z-index:40;pointer-events:none}
+#full{position:fixed;inset:0;z-index:50;background:#fff;display:flex;cursor:pointer}
+#full img{width:100%;height:100%;object-fit:contain}
+.f img,#big,#full{touch-action:manipulation;user-select:none;-webkit-user-select:none}
+#big{cursor:pointer}
+#tip{position:fixed;left:0;right:0;width:fit-content;margin:auto;padding:0 10px;border-radius:8px;background:#fff;bottom:24px;text-align:center;font-size:13px;z-index:60;pointer-events:none}
 @media(max-width:820px){
 #void{overflow-y:auto}
 #void.nar .f{position:relative;margin:0 0 15vh}
 #ui{top:auto;bottom:12px;right:12px;width:auto;flex-direction:row;flex-wrap:wrap}
 #ui>button{flex:1;padding:0 8px;white-space:nowrap}
+#hide i{display:none}
+#about article{padding:24px 20px 96px}
+#about dl{display:block}#about dd{margin-bottom:14px}
 #cal{order:-1;width:100%;max-width:360px;padding:10px;margin:auto}
 #near section{display:block;padding:20px 20px 96px}
 #near img{max-height:62vh;margin:0 auto 22px}
@@ -62,9 +80,20 @@ p{margin:0}
 <img id="big" alt=""><div id="text"><h1 id="line"></h1><p id="cap"></p><p id="story"></p><dl id="facts"></dl><p id="why" class="q"></p><p id="src" class="q"></p>
 <div id="nav"><button id="prev">Previous</button><button id="next">Next</button><button id="back">Back</button></div></div>
 </section></div>
+<div id="about" role="dialog" aria-modal="false" aria-label="About this exhibition" hidden><article>
+<h1 tabindex="-1">FSA Today</h1>
+<p>A project by <a href="https://yurenev.com" target="_blank" rel="noopener">Alexey Yurenev</a>.</p>
+<p>Every day, a few facts about the present are answered by photographs from the past. The pictures were made between 1935 and 1943 by photographers working for the Farm Security Administration and its successor, the Office of War Information.</p>
+<p>They are drawn at random from the archive, and then chosen for their mood by an AI, Claude, made by Anthropic. Claude also writes the stories, and says why it picked each picture. The moods are its own reading, not part of the archive.</p>
+<h2>Sources</h2>
+<dl><dt>Photographs</dt><dd><a href="https://www.loc.gov/collections/fsa-owi-black-and-white-negatives/" target="_blank" rel="noopener">Library of Congress</a>, loc.gov API. Farm Security Administration/Office of War Information Collection, Prints &amp; Photographs Division. Every picture shown is listed there with “No known restrictions.”</dd><dt>Economic data</dt><dd><a href="https://fred.stlouisfed.org/" target="_blank" rel="noopener">FRED</a>, Federal Reserve Bank of St. Louis, which republishes the seven series below.</dd><dt>Stock market</dt><dd><a href="https://fred.stlouisfed.org/series/DJIA" target="_blank" rel="noopener">Dow Jones Industrial Average</a>, © S&amp;P Dow Jones Indices LLC.</dd><dt>Market fear</dt><dd><a href="https://fred.stlouisfed.org/series/VIXCLS" target="_blank" rel="noopener">Cboe Volatility Index, VIX</a>, © Chicago Board Options Exchange, Inc.</dd><dt>Uncertainty</dt><dd><a href="https://fred.stlouisfed.org/series/USEPUINDXD" target="_blank" rel="noopener">Economic Policy Uncertainty Index</a> by Scott R. Baker, Nick Bloom and Steven J. Davis.</dd><dt>Unemployment claims</dt><dd><a href="https://fred.stlouisfed.org/series/ICSA" target="_blank" rel="noopener">Initial Claims</a>, U.S. Employment and Training Administration.</dd><dt>Gasoline</dt><dd><a href="https://fred.stlouisfed.org/series/GASREGW" target="_blank" rel="noopener">US Regular All Formulations Gas Price</a>, U.S. Energy Information Administration.</dd><dt>Food prices</dt><dd><a href="https://fred.stlouisfed.org/series/APU0000709112" target="_blank" rel="noopener">Average prices</a>, U.S. Bureau of Labor Statistics.</dd><dt>Crop prices</dt><dd><a href="https://fred.stlouisfed.org/series/PWHEAMTUSDM" target="_blank" rel="noopener">Primary Commodity Prices</a>, © International Monetary Fund.</dd><dt>Drought</dt><dd><a href="https://droughtmonitor.unl.edu/" target="_blank" rel="noopener">U.S. Drought Monitor</a> data service. Data courtesy of NDMC. The Drought Monitor is produced by the National Drought Mitigation Center at the University of Nebraska-Lincoln with USDA, NOAA and NASA.</dd><dt>Weather</dt><dd><a href="https://www.weather.gov/documentation/services-web-api" target="_blank" rel="noopener">National Weather Service API</a>, and news reports linked beside each picture.</dd><dt>Solar storms</dt><dd><a href="https://www.swpc.noaa.gov/" target="_blank" rel="noopener">NOAA Space Weather Prediction Center</a> data service.</dd><dt>Moon and daylight</dt><dd>Calculated with <a href="https://rhodesmill.org/pyephem/" target="_blank" rel="noopener">PyEphem</a>.</dd><dt>News mood</dt><dd><a href="https://www.gdeltproject.org/" target="_blank" rel="noopener">The GDELT Project</a>, Global Knowledge Graph.</dd><dt>Refugees</dt><dd><a href="https://www.unhcr.org/refugee-statistics" target="_blank" rel="noopener">UNHCR Refugee Data Finder</a>, population statistics API.</dd></dl>
+<p class="q">This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis. None of these organizations sponsors or endorses this project.</p>
+<button id="shut">Back</button>
+</article></div>
 <div id="ui"><button id="refresh">Refresh</button><button id="date" aria-expanded="false"></button>
 <div id="cal" hidden><header><button id="pm" aria-label="Previous month">Back</button><span id="mon"></span><button id="nm" aria-label="Next month">Next</button></header><div id="grid"></div></div>
-<button id="hide">Hide buttons</button></div>
+<button id="info">Info</button><button id="hide">Hide<i> buttons</i></button></div>
+<div id="full" role="dialog" aria-modal="true" aria-label="Photograph, full screen" hidden><img alt=""></div>
 <p id="tip" role="status"></p>
 <script src="days.js"></script>
 <script>
@@ -82,7 +111,7 @@ function show(){
   figs=pics().map((p,i)=>{
     const f=el('figure',{className:'f gone'}),b=el('button'),im=el('img',{src:'img/'+p.id+'.jpg',alt:p.alt,width:p.w,height:p.h});
     b.append(im,el('b',{textContent:DAYS[day].signals[p.s].line}),el('span',{textContent:p.cap}),el('em',{textContent:p.photographer+', '+p.when}));
-    b.onclick=()=>near(i); f.append(b); V.append(f);
+    b.onclick=e=>e.detail?twice(()=>near(i),()=>full(p)):near(i); f.append(b); V.append(f);
     const ready=()=>f.classList.remove('gone'); im.complete?requestAnimationFrame(ready):(im.onload=im.onerror=ready);
     return{el:f,p,i};
   });
@@ -122,7 +151,8 @@ function near(i){
   $('next').focus({preventScroll:true});
 }
 function away(){if(open<0)return; const i=open; open=-1; $('near').hidden=true; V.inert=false; figs[i]?.el.querySelector('button').focus({preventScroll:true})}
-function go(d,s=0){away(); day=d; set=s; show(); cal()}
+function about(v){if(v)away(); $('about').hidden=!v; toggleCal(false); V.inert=v; $('info').setAttribute('aria-pressed',v); if(v){$('about').scrollTop=0;$('about').querySelector('h1').focus({preventScroll:true})}}
+function go(d,s=0){about(false); away(); day=d; set=s; show(); cal()}
 function cal(){
   const[y,m]=view, g=$('grid'), n=new Date(y,m,0).getDate(), o=new Date(y,m-1,1).getDay();
   $('mon').textContent=M[m-1]+' '+y; g.replaceChildren(...'SMTWTFS'.split('').map(c=>el('span',{textContent:c})),...Array.from({length:o},()=>el('i')));
@@ -131,16 +161,27 @@ function cal(){
 }
 function toggleCal(v=$('cal').hidden){$('cal').hidden=!v; $('date').setAttribute('aria-expanded',v); if(v){view=day.slice(0,7).split('-').map(Number);cal()}}
 function month(k){let[y,m]=view;m+=k;if(m<1){m=12;y--}if(m>12){m=1;y++}view=[y,m];cal()}
-let tt;
-function menus(v=$('ui').hidden){$('ui').hidden=!v; toggleCal(false); clearTimeout(tt); $('tip').textContent=v?'':(matchMedia('(hover:none)').matches?'Tap the white to bring the buttons back':'Press H or click the white to bring the buttons back'); tt=setTimeout(()=>$('tip').textContent='',3500)}
+let tt, ct;
+// one click acts after a short wait, so that a second click can mean full screen instead
+function twice(one,two){if(ct){clearTimeout(ct);ct=0;two()}else ct=setTimeout(()=>{ct=0;one()},280)}
+function tip(t){clearTimeout(tt); $('tip').textContent=t; if(t)tt=setTimeout(()=>$('tip').textContent='',3500)}
+// fills the whole screen where the browser allows it, otherwise the whole window
+function full(p){
+  const f=$('full'), i=f.firstElementChild; i.src='img/'+p.id+'.jpg'; i.alt=p.alt; f.hidden=false; tip('Click or press Esc to go back');
+  try{f.requestFullscreen?.({navigationUI:'hide'})?.catch(()=>{})}catch{}
+}
+function unfull(){if($('full').hidden)return; $('full').hidden=true; tip(''); if(document.fullscreenElement)document.exitFullscreen().catch(()=>{})}
+function menus(v=$('ui').hidden){$('ui').hidden=!v; toggleCal(false); tip(v?'':(matchMedia('(hover:none)').matches?'Tap the white to bring the buttons back':'Press H or click the white to bring the buttons back'))}
 $('refresh').onclick=()=>go(day,(set+1)%DAYS[day].sets.length);
 $('date').onclick=()=>toggleCal(); $('hide').onclick=()=>menus(false); $('pm').onclick=()=>month(-1); $('nm').onclick=()=>month(1);
-$('prev').onclick=()=>near(open-1); $('next').onclick=()=>near(open+1); $('back').onclick=away;
-const white=e=>{if(e.target.closest('button,a,img,#text'))return; if(!$('cal').hidden)toggleCal(false); else if($('ui').hidden)menus(true); else if(open>=0)away()};
-V.addEventListener('click',white); $('near').addEventListener('click',white);
+$('prev').onclick=()=>near(open-1); $('next').onclick=()=>near(open+1); $('back').onclick=away; $('big').onclick=()=>twice(()=>{},()=>full(pics()[open]));
+$('full').onclick=()=>twice(unfull,unfull); document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement)unfull()}); $('info').onclick=()=>about($('about').hidden); $('shut').onclick=()=>{about(false);$('info').focus()};
+const white=e=>{if(e.target.closest('button,a,img,#text'))return; if(!$('cal').hidden)toggleCal(false); else if($('ui').hidden)menus(true); else if(!$('about').hidden)about(false); else if(open>=0)away()};
+V.addEventListener('click',white); $('near').addEventListener('click',white); $('about').addEventListener('click',e=>{if(!e.target.closest('article')||$('ui').hidden)white(e)});
 addEventListener('keydown',e=>{if(e.metaKey||e.ctrlKey||e.altKey)return;
-  if(e.key==='h'||e.key==='H')menus(); if(e.key==='Escape')$('cal').hidden?away():toggleCal(false);
-  if(open>=0&&e.key==='ArrowRight')near(open+1); if(open>=0&&e.key==='ArrowLeft')near(open-1)});
+  if(!$('full').hidden){if(e.key==='Escape')unfull(); return}
+  if(e.key==='h'||e.key==='H')menus(); if(e.key==='Escape')!$('cal').hidden?toggleCal(false):$('about').hidden?away():about(false);
+  if($('about').hidden&&open>=0&&e.key==='ArrowRight')near(open+1); if(open>=0&&e.key==='ArrowLeft')near(open-1)});
 addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5}});
 addEventListener('resize',hang);
 show(); requestAnimationFrame(tick);

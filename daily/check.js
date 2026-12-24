@@ -9,7 +9,13 @@ const keys = fs.readdirSync(home + '/days').map(f => f.slice(0, 10)).sort(), tes
   g.on('pageerror', e => bad.push('page error: ' + e.message)); g.on('requestfailed', r => bad.push('missing: ' + r.url()));
   await g.setViewport({ width: 1366, height: 800 }); await g.goto(url); await wait(1300); await g.screenshot({ path: out + '/set1.png' });
   await g.click('#refresh'); await wait(1300); await g.screenshot({ path: out + '/set2.png' });
-  await g.click('.f:not(.gone) button'); await wait(900); await g.screenshot({ path: out + '/story.png' });
+  await g.click('.f:not(.gone) img', { count: 2, delay: 20 }); await wait(500); if (await g.$eval('#full', e => e.hidden) || !await g.$eval('#near', e => e.hidden)) bad.push('double click did not open full screen');
+  await g.screenshot({ path: out + '/full.png' }); await g.mouse.click(600, 400); await wait(500); if (!await g.$eval('#full', e => e.hidden)) bad.push('full screen did not close');
+  await g.click('#info'); await wait(100); await g.screenshot({ path: out + '/info.png' }); if (!await g.$('#about:not([hidden]) a[href="https://yurenev.com"]')) bad.push('info page did not open');
+  await g.keyboard.press('Escape'); if (!await g.$eval('#about', e => e.hidden)) bad.push('info page did not close');
+  await g.click('.f:not(.gone) img'); await wait(1200); if (await g.$eval('#near', e => e.hidden)) bad.push('one click did not open the story');
+  await g.click('#big', { count: 2, delay: 20 }); await wait(500); if (await g.$eval('#full', e => e.hidden)) bad.push('double click in the story did not open full screen');
+  await g.keyboard.press('Escape'); await wait(500); if (!await g.$eval('#full', e => e.hidden) || await g.$eval('#near', e => e.hidden)) bad.push('Esc from full screen should return to the story'); await g.screenshot({ path: out + '/story.png' });
   await g.keyboard.press('h'); await wait(100); if (!await g.$eval('#ui', e => e.hidden)) bad.push('buttons did not hide');
   await g.keyboard.press('Escape'); await g.mouse.click(700, 5); if (await g.$eval('#ui', e => e.hidden)) bad.push('buttons did not come back');
   for (const [width, height] of [[1366, 800], [1000, 700], [1920, 1000]]) {
@@ -27,7 +33,7 @@ const keys = fs.readdirSync(home + '/days').map(f => f.slice(0, 10)).sort(), tes
       if (r.n !== 3 || r.hit.length || r.over) bad.push(`${d} set ${s + 1} at ${width}x${height}: ${JSON.stringify(r)}`);
     }
   }
-  await g.setViewport({ width: 390, height: 780, isMobile: true, hasTouch: true }); await g.goto(url); await wait(1300); await g.screenshot({ path: out + '/phone.png' });
+  await g.setViewport({ width: 390, height: 780, isMobile: true, hasTouch: true }); await g.goto(url); await wait(1300); await g.screenshot({ path: out + '/phone.png' }); await g.tap('#info'); await wait(200); await g.screenshot({ path: out + '/phone-info.png' });
   if (await g.evaluate(() => document.documentElement.scrollWidth > 390)) bad.push('phone scrolls sideways');
   await b.close(); console.log(bad.length ? bad.join('\n') : 'PASS ' + test.join(' ')); process.exit(bad.length ? 1 : 0);
 })();

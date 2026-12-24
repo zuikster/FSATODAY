@@ -1,11 +1,15 @@
 # FSA Today
 
+A project by [Alexey Yurenev](https://yurenev.com).
+
 A daily exhibition of photographs from the Farm Security Administration, 1935 to 1943.
 
 Every morning a few facts about the day (the market, the weather, drought, the news, prices, the sky) are each answered by a photograph from the Library of Congress. The pictures are drawn at random from the archive, then chosen by an AI for their mood. Each one says why it was picked.
 
 - **Refresh** shows the day's second set of three.
 - **The date** opens a calendar of past days.
+- **Double click** a picture to fill the screen with it.
+- **Info** lists the credits and every source.
 - **H**, or a click on the white, hides or brings back the buttons.
 
 ## Files
