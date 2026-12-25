@@ -767,5 +767,161 @@ const DAYS={
    "w": 756,
    "h": 1024
   }
+ },
+ "2026-12-25": {
+  "signals": {
+   "weather": {
+    "line": "Today, Friday, December 25, 2026, Buffalo is under a lake-effect snow warning, with 8 to 14 inches expected and winds up to 50 miles an hour.",
+    "src": "National Weather Service, Buffalo, warning of 4:32 AM",
+    "url": "https://www.weather.gov/buf/"
+   },
+   "market": {
+    "line": "Today, Friday, December 25, 2026, the stock market is closed. The Dow stopped at 50,539 on Thursday, up 433 points.",
+    "src": "Dow Jones average, St. Louis Fed",
+    "url": "https://fred.stlouisfed.org/series/DJIA"
+   },
+   "sky": {
+    "line": "Today, Friday, December 25, 2026, New York has 9 hours and 16 minutes of daylight, 14 seconds more than yesterday.",
+    "src": "Calculated for New York City",
+    "url": "https://aa.usno.navy.mil/data/RS_OneYear"
+   },
+   "crops": {
+    "line": "Today, Friday, December 25, 2026, the last monthly corn price is $210 a metric ton, down from $237 in September.",
+    "src": "World price for November, St. Louis Fed",
+    "url": "https://fred.stlouisfed.org/series/PMAIZMTUSDM"
+   },
+   "news": {
+    "line": "Today, Friday, December 25, 2026, the news leans slightly dark. In a sample of 6,538 stories from Thursday, 53% were negative.",
+    "src": "Tone of a sample of stories collected by GDELT",
+    "url": "https://www.gdeltproject.org/"
+   },
+   "food": {
+    "line": "Today, Friday, December 25, 2026, a pound of white bread costs about $1.88. It last cost more in May 2025.",
+    "src": "US city average for November, St. Louis Fed",
+    "url": "https://fred.stlouisfed.org/series/APU0000702111"
+   }
+  },
+  "sets": [
+   [
+    {
+     "s": "weather",
+     "id": "2017760364",
+     "when": "April 1936",
+     "cap": "Sand dunes on a farm in Cimarron County, Oklahoma.",
+     "alt": "A smooth rippled dune covers a farmyard, with bare trees along its crest and a metal drum half sunk in the sand.",
+     "where": "Cimarron County, Oklahoma",
+     "who": "Nobody is in the picture. The archive does not name the farm.",
+     "story": "This was a farm. The drum still stands where someone left it, and the wind has drawn even ripples around it, right up to the foot of the trees. In the same county, in the same month, he photographed a farmer and his two sons running for shelter through blowing dust, which became one of the best-known pictures of the Dust Bowl.",
+     "mood": "hush",
+     "why": "a place slowly covered over, until even the edges are soft.",
+     "photographer": "Arthur Rothstein",
+     "bio": "Arthur Rothstein (1915–1985) was 20 and just out of Columbia University when Roy Stryker, his former professor, hired him in 1935. He was the first photographer Stryker sent into the field, and later ran photography at Look.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF34-004099-E",
+     "w": 1024,
+     "h": 1015
+    },
+    {
+     "s": "market",
+     "id": "2017743540",
+     "when": "April 1941",
+     "cap": "Children, South Side of Chicago, Illinois.",
+     "alt": "Three girls hang in midair over a turning jump rope on a wide sidewalk, beside a mailbox and a street of brick buildings.",
+     "where": "South Side, Chicago, Illinois",
+     "who": "Unidentified. The archive calls them only children.",
+     "story": "All three are off the ground at once. A small child in overalls has one end of the rope, and two girls by the mailbox have turned to look at the photographer. Lee spent part of that April on the South Side with another FSA photographer, Edwin Rosskam. Their guide was Richard Wright, the author of “Native Son.”",
+     "mood": "elation",
+     "why": "up in the air, and nobody has to come down until tomorrow.",
+     "photographer": "Russell Lee",
+     "bio": "Russell Lee (1903–1986) trained as a chemical engineer, then turned to painting and photography. He joined the project in 1936 and was known for using direct flash indoors.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-012980-B-M3",
+     "w": 1024,
+     "h": 717
+    },
+    {
+     "s": "sky",
+     "id": "2017842488",
+     "when": "January 1943",
+     "cap": "Train crew going to work early in the morning. Clinton, Iowa.",
+     "alt": "Three railroad men in work clothes walk toward the camera over icy ground in the dark, past a lit gasoline pump.",
+     "where": "Clinton, Iowa",
+     "who": "Unidentified. The archive calls them a train crew.",
+     "story": "It is still night, and the ground is ice. The three men walk past a gasoline pump and straight into the photographer’s flash. One carries a bag, another a lantern, and a breath hangs in the air behind them. Delano was riding the railroads for the Office of War Information that winter. Another of his pictures shows a crew in this town at breakfast before taking a train to Chicago.",
+     "mood": "resolve",
+     "why": "the dark has only just begun to give way, and they are already up.",
+     "photographer": "Jack Delano",
+     "bio": "Jack Delano (1914–1997) was born in what is now Ukraine and came to the United States at eight. The FSA hired him in 1940. An assignment took him to Puerto Rico in 1941, and he later settled there for good.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USW3-014102-D",
+     "w": 1024,
+     "h": 788
+    }
+   ],
+   [
+    {
+     "s": "crops",
+     "id": "2017769836",
+     "when": "March 1937",
+     "cap": "Ex-tenant farmer on relief grant in the Imperial Valley, California.",
+     "alt": "A lean man in a torn felt hat and worn jacket looks hard at the camera, between two other men in hats.",
+     "where": "Imperial Valley, California",
+     "who": "Unidentified. The archive says he had been a tenant farmer and was living on relief. It does not mention the men beside him.",
+     "story": "His hat has come apart at the crown, and he does not look away. Lange wrote from the valley that February that a freeze had nearly wiped out the crop, and that people kept arriving to find no work. In June, Life cut the two other men out, ran his face across a full page and called him a “new pioneer.” The magazine did not credit Lange.",
+     "mood": "defiance",
+     "why": "marked down, and not about to agree with it.",
+     "photographer": "Dorothea Lange",
+     "bio": "Dorothea Lange (1895–1965) ran a San Francisco portrait studio before turning to the streets in the Depression. She had made “Migrant Mother” the year before this.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF347-016336-C",
+     "w": 1024,
+     "h": 804
+    },
+    {
+     "s": "news",
+     "id": "2017868506",
+     "when": "Summer 1937",
+     "cap": "On board S.S. Athenia. Passengers’ deck chairs.",
+     "alt": "Rows of empty wooden deck chairs on a wet ship’s deck in low sun; a strip of another frame shows above.",
+     "where": "On board the S.S. Athenia",
+     "who": "Nobody is in the picture.",
+     "story": "The deck is wet, the sun is out and the chairs are empty. The strip along the top belongs to another picture on the same film. Two years later, on September 3, 1939, a German submarine torpedoed the Athenia hours after Britain declared war. She was the first British ship Germany sank in that war. Of the 1,418 people aboard, 117 died.",
+     "mood": "unease",
+     "why": "an ordinary view that will not stay ordinary.",
+     "photographer": "Paul Vanderbilt",
+     "bio": "Paul Vanderbilt (1905–1992) was a librarian. In the 1940s he put more than 200,000 of the project’s photographs in order, and then became the first head of prints and photographs at the Library of Congress.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USW3-056186-E",
+     "w": 1024,
+     "h": 969
+    },
+    {
+     "s": "food",
+     "id": "2017755106",
+     "when": "Probably October 1939",
+     "cap": "Pawn shop, Beale Street, Memphis, Tennessee.",
+     "alt": "Two men in flat caps, seen from behind, study rows of small goods in the window of a loan office.",
+     "where": "174 Beale Street, Memphis, Tennessee",
+     "who": "The two men are unidentified. The painted window calls the shop Lippman’s Loan Office and its proprietor Lerner.",
+     "story": "They stand shoulder to shoulder with their hands in their pockets and study the window. A pawn shop lends money on what people own, and sells what they cannot come back for. Beale Street was the center of Black Memphis, and Wolcott photographed its pawn shops, its movie house and its billiard hall. Near a bridge in the same city, before dawn, she photographed day laborers being hired to pick cotton, for fifty cents to a dollar a day.",
+     "mood": "calculation",
+     "why": "the long look before deciding what you can do without.",
+     "photographer": "Marion Post Wolcott",
+     "bio": "Marion Post Wolcott (1910–1990) was a teacher, then a newspaper photographer in Philadelphia who was kept on “ladies’ stories.” She left the FSA in 1942, soon after she married.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-030639-M2",
+     "w": 1024,
+     "h": 703
+    }
+   ]
+  ],
+  "thisday": {
+   "id": "2017800044",
+   "exact": true,
+   "when": "December 25, 1938",
+   "cap": "Christmas Day at the docks, Charleston, South Carolina. These are fishermen.",
+   "alt": "Two fishermen sit on a wooden dock on either side of a post, in front of a large pale sail.",
+   "where": "The docks, Charleston, South Carolina",
+   "who": "Unidentified. The archive calls them fishermen.",
+   "photographer": "Marion Post Wolcott",
+   "bio": "Marion Post Wolcott (1910–1990) was a teacher, then a newspaper photographer in Philadelphia who was kept on “ladies’ stories.” She left the FSA in 1942, soon after she married.",
+   "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF34-050820-E",
+   "w": 996,
+   "h": 1024
+  }
  }
 };

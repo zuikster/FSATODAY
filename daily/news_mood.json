@@ -38,5 +38,10 @@
   "mean_tone": -0.53,
   "percent_negative": 51.1,
   "stories": 7950
+ },
+ "2026-12-24": {
+  "mean_tone": -0.78,
+  "percent_negative": 52.9,
+  "stories": 6538
  }
 }
