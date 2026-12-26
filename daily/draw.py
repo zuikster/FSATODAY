@@ -1,9 +1,11 @@
 """Draw photographs at random from the FSA/OWI negatives at the Library of Congress.
 
 python3 -I draw.py draw WORKDIR          random pages -> WORKDIR/pool.json, small images, numbered contact sheets
+python3 -I draw.py draw X-spare           the same, from kept pages only, without asking loc.gov
 python3 -I draw.py get WORKDIR N N ...   the chosen numbers at full size -> exhibition img/, their records printed
 
 Needs: pip install pillow.  loc.gov allows 20 requests a minute; going over blocks us for an hour, so keep the pauses.
+When loc.gov fails, pages kept from earlier draws in spare/ are used instead.
 Left out: photographs already shown, untitled ones, and any without "No known restrictions".
 """
 import glob, json, os, random, subprocess, sys, time
@@ -17,7 +19,7 @@ GAP = 4
 
 
 def curl(url, out=None):
-    r = subprocess.run(['curl', '-sS', '-m', '50'] + (['-o', out] if out else []) + [url], capture_output=True)
+    r = subprocess.run(['curl', '-sS', '-m', '150'] + (['-o', out] if out else []) + [url], capture_output=True)
     return r.stdout
 
 
@@ -36,12 +38,21 @@ def draw(work):
         time.sleep(n * GAP)
         top = 60 if year == 1935 else 300
         try:
-            return json.loads(curl(f'{BASE}&dates={year}&sp={random.randint(1, top)}'))['results']
+            sp = random.randint(1, top)
+            found = json.loads(curl(f'{BASE}&dates={year}&sp={sp}'))['results']
+            os.makedirs(f'{HOME}/spare', exist_ok=True)
+            json.dump(found, open(f'{HOME}/spare/{year}-{sp}.json', 'w'), ensure_ascii=False)
+            return found
         except Exception:
             print('no answer for', year, file=sys.stderr)
             return []
-    with ThreadPoolExecutor(8) as e:
-        found = [r for p in e.map(page, enumerate(plan)) for r in p]
+    with ThreadPoolExecutor(3) as e:
+        pages = [p for p in e.map(page, enumerate([] if work.endswith('-spare') else plan)) if p]
+    if len(pages) < 8:
+        kept = glob.glob(f'{HOME}/spare/*.json')
+        print('using kept pages', file=sys.stderr)
+        pages += [json.load(open(f)) for f in random.sample(kept, min(14 - len(pages), len(kept)))]
+    found = [r for p in pages for r in p]
     seen, pool = used(), []
     for r in found:
         i, it = r['id'].rstrip('/').split('/')[-1], r.get('item') or {}

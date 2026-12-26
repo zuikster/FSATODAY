@@ -923,5 +923,161 @@ const DAYS={
    "w": 996,
    "h": 1024
   }
+ },
+ "2026-12-26": {
+  "signals": {
+   "news": {
+    "line": "Today, Saturday, December 26, 2026, the news is quieter. Our sample holds 4,224 stories from Christmas Day, against 7,950 from Wednesday.",
+    "src": "A sample of stories collected by GDELT",
+    "url": "https://www.gdeltproject.org/"
+   },
+   "uncertainty": {
+    "line": "Today, Saturday, December 26, 2026, the index of economic policy uncertainty stands at 400, four times its long-run average.",
+    "src": "Reading for December 24, St. Louis Fed",
+    "url": "https://fred.stlouisfed.org/series/USEPUINDXD"
+   },
+   "gas": {
+    "line": "Today, Saturday, December 26, 2026, a gallon of regular gasoline costs $3.32 on average, almost a dollar less than in mid-October.",
+    "src": "Weekly average of December 21, St. Louis Fed",
+    "url": "https://fred.stlouisfed.org/series/GASREGW"
+   },
+   "food": {
+    "line": "Today, Saturday, December 26, 2026, a dozen eggs costs $2.30 on average, two cents less than the month before.",
+    "src": "US city average for November, St. Louis Fed",
+    "url": "https://fred.stlouisfed.org/series/APU0000708111"
+   },
+   "weather": {
+    "line": "Today, Saturday, December 26, 2026, nearly 49,000 customers in Maine are still without power after the Christmas storm.",
+    "src": "PowerOutage.us, via The Watchers, 4 AM",
+    "url": "https://watchers.news/2026/12/26/new-storm-threatens-maine-as-crews-work-to-restore-power-after-christmas-flooding/"
+   },
+   "sky": {
+    "line": "Today, Saturday, December 26, 2026, the solar storm has passed. The index of magnetic activity reads 1.3 so far, down from 5.7 on Thursday.",
+    "src": "Planetary K index, NOAA Space Weather Prediction Center",
+    "url": "https://www.swpc.noaa.gov/products/planetary-k-index"
+   }
+  },
+  "sets": [
+   [
+    {
+     "s": "news",
+     "id": "2017748462",
+     "when": "November 1940",
+     "cap": "People in bus on rainy day in Norwich, Connecticut.",
+     "alt": "Dark shapes of passengers in hats behind the fogged windows of a bus with Connecticut painted along its side.",
+     "where": "Norwich, Connecticut",
+     "who": "Unidentified. The archive says only that they are people in a bus.",
+     "story": "The windows have fogged over and turned the passengers into hats and shoulders. Someone on the right seems to be leaning across to talk, and we cannot tell what is being said. Delano photographed the rain in Norwich all over town: the umbrellas, the wet sidewalks, a woman waiting for a bus.",
+     "mood": "seclusion",
+     "why": "people talking behind glass, with the sound turned down.",
+     "photographer": "Jack Delano",
+     "bio": "Jack Delano (1914–1997) was born in what is now Ukraine and came to the United States at eight. The FSA hired him in 1940. An assignment took him to Puerto Rico in 1941, and he later settled there for good.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-020706-M3",
+     "w": 1024,
+     "h": 720
+    },
+    {
+     "s": "uncertainty",
+     "id": "2017717704",
+     "when": "November 1938",
+     "cap": "Going to back door to ask for handout, Omaha, Nebraska.",
+     "alt": "A man in a hat walks away up a wide driveway beside a large stone house, toward a small back entrance.",
+     "where": "Omaha, Nebraska",
+     "who": "Unidentified. The archive tells us what he was about to ask for, not his name.",
+     "story": "The house is stone, the driveway is wide, and he is going around the back. We do not learn who opened the door. The first caption used a harsher word for him, and the agency took it out. Vachon was 24 and said later that he spent a cold week in Omaha and walked a hundred miles.",
+     "mood": "apprehension",
+     "why": "the last few steps before you find out.",
+     "photographer": "John Vachon",
+     "bio": "John Vachon (1914–1975) joined the FSA in 1936 as an assistant messenger and learned photography while looking after its picture files. He was later a staff photographer for Look.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-001298-M1",
+     "w": 1024,
+     "h": 755
+    },
+    {
+     "s": "gas",
+     "id": "2017754177",
+     "when": "Probably March 1939",
+     "cap": "June in January, Miami Beach, Florida.",
+     "alt": "Two sunbathers lie on the sand with newspapers over their heads, among shoes, towels and scattered pages.",
+     "where": "Miami Beach, Florida",
+     "who": "Unidentified. The archive does not mention the people, and their faces are covered.",
+     "story": "Two people have put the newspaper to its best use. One page has a boxing notice on it, another a comic strip. Their shoes are off and nobody is reading. Wolcott photographed the winter visitors of Miami Beach in the same season that she photographed fruit pickers elsewhere in Florida, and the two sets of pictures sit in one archive.",
+     "mood": "ease",
+     "why": "a small weight gone, and nothing to do about it but lie down.",
+     "photographer": "Marion Post Wolcott",
+     "bio": "Marion Post Wolcott (1910–1990) was a teacher, then a newspaper photographer in Philadelphia who was kept on “ladies’ stories.” She left the FSA in 1942, soon after she married.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-030438-M4",
+     "w": 1024,
+     "h": 731
+    }
+   ],
+   [
+    {
+     "s": "food",
+     "id": "2017763190",
+     "when": "August 1936",
+     "cap": "Migrant cotton pickers at lunchtime. Near Radstown, Texas.",
+     "alt": "Three women sit on a porch step with metal lunch pails and a cotton sack; five children and teenagers stand and sit around the doorway behind them.",
+     "where": "South Texas. The archive writes “Radstown,” probably Robstown",
+     "who": "Unidentified. The archive calls them migrant cotton pickers.",
+     "story": "Three women have stopped to eat, with tin pails on the stone in front of them and a long white cotton sack folded over one knee. Most of the young people behind them are watching something we cannot see. Lange spent that August among the cotton fields of South Texas, where she also photographed the weighing of the sacks and the shacks the pickers slept in.",
+     "mood": "steadiness",
+     "why": "little has changed, and they have sat down together anyway.",
+     "photographer": "Dorothea Lange",
+     "bio": "Dorothea Lange (1895–1965) ran a San Francisco portrait studio before turning to the streets in the Depression. She made this in the same year as “Migrant Mother.”",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF34-009819-E",
+     "w": 968,
+     "h": 1024
+    },
+    {
+     "s": "weather",
+     "id": "2017721497",
+     "when": "October 1935",
+     "cap": "Drying apples, one of the few sources of income for the mountain folk, Shenandoah National Park, Virginia.",
+     "alt": "A man in a dark suit and hat crouches on a shingled roof, working among sliced apples laid out to dry, beside a metal tub.",
+     "where": "Shenandoah National Park, Virginia",
+     "who": "Unidentified. The archive calls the people here “mountain folk.”",
+     "story": "He is working his way up the roof on his hands and feet, bent over hundreds of slices of apple, with a metal tub behind him. The shingles hold them up to the sun and the wind. The land around him was becoming a national park. At least 500 families were moved off these mountains in the 1930s to make it.",
+     "mood": "patience",
+     "why": "a slow job on a roof, done by hand until it is finished.",
+     "photographer": "Arthur Rothstein",
+     "bio": "Arthur Rothstein (1915–1985) was 20 and just out of Columbia University when Roy Stryker, his former professor, hired him in 1935. He was the first photographer Stryker sent into the field, and later ran photography at Look.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-002189-M1",
+     "w": 1024,
+     "h": 746
+    },
+    {
+     "s": "sky",
+     "id": "2017748368",
+     "when": "November 1940",
+     "cap": "A giant seaplane under construction at the Vought-Sikorsky Aircraft Corporation, Stratford, Connecticut.",
+     "alt": "The dark unfinished hull of a seaplane rises in front of a factory’s wall of windows, with a wing and work platforms behind.",
+     "where": "Vought-Sikorsky Aircraft Corporation, Stratford, Connecticut",
+     "who": "No one is named. A worker stands half hidden on the platform to the right.",
+     "story": "From the front it looks more like a creature than a machine. It has not touched water yet. The archive does not say which seaplane it is. On the same visit Delano photographed Navy planes on the assembly floor. The United States was still at peace, for another 13 months.",
+     "mood": "awe",
+     "why": "something enormous, and for now completely still.",
+     "photographer": "Jack Delano",
+     "bio": "Jack Delano (1914–1997) was born in what is now Ukraine and came to the United States at eight. The FSA hired him in 1940. An assignment took him to Puerto Rico in 1941, and he later settled there for good.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-020686-M3",
+     "w": 1024,
+     "h": 709
+    }
+   ]
+  ],
+  "thisday": {
+   "id": "2017763339",
+   "exact": false,
+   "when": "December 1936",
+   "cap": "A game of checkers in a pool hall in Spencer, Iowa. Saturday afternoons and evenings are the crowded times.",
+   "alt": "Men in caps and heavy coats sit and stand around a checkerboard, on a floor scattered with litter.",
+   "where": "A pool hall in Spencer, Iowa",
+   "who": "Unidentified. The archive does not name the players or the men watching.",
+   "photographer": "Russell Lee",
+   "bio": "Russell Lee (1903–1986) trained as a chemical engineer, then turned to painting and photography. He joined the project in 1936 and was known for using direct flash indoors.",
+   "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF34-010016-D",
+   "w": 1024,
+   "h": 752
+  }
  }
 };
