@@ -8,7 +8,7 @@ Needs: pip install pillow.  loc.gov allows 20 requests a minute; going over bloc
 When loc.gov fails, pages kept from earlier draws in spare/ are used instead.
 Left out: photographs already shown, untitled ones, and any without "No known restrictions".
 """
-import glob, json, os, random, subprocess, sys, time
+import glob, json, os, random, re, subprocess, sys, time
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image, ImageDraw
 
@@ -25,7 +25,8 @@ def curl(url, out=None):
 
 def used():
     days = [json.load(open(f)) for f in glob.glob(f'{HOME}/days/*.json')]
-    return {p['id'] for d in days for s in d['sets'] for p in s} | {d[k]['id'] for d in days for k in ('thisday', 'rejected') if d.get(k)}
+    first = set(re.findall(r'\b2017\d{6}\b', ''.join(open(f).read() for f in glob.glob(f'{HOME}/old/*.js'))))  # shown in earlier versions
+    return first | {p['id'] for d in days for s in d['sets'] for p in s} | {d[k]['id'] for d in days for k in ('thisday', 'rejected') if d.get(k)}
 
 
 def draw(work):
