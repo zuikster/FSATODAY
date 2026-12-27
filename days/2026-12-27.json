@@ -1,0 +1,142 @@
+{
+ "signals": {
+  "weather": {
+   "line": "Today, Sunday, December 27, 2026, a nor’easter is moving up the East Coast, with up to four inches of rain forecast for parts of coastal New England.",
+   "src": "National Weather Service forecasts, via The Watchers",
+   "url": "https://watchers.news/2026/12/27/major-noreaster-forecast-to-bring-heavy-rain-from-washington-to-boston-and-heavy-snow-inland-u-s/"
+  },
+  "food": {
+   "line": "Today, Sunday, December 27, 2026, a gallon of milk averaged $4.19 at last count, in November, nine cents more than in October.",
+   "src": "US city average for November, St. Louis Fed",
+   "url": "https://fred.stlouisfed.org/series/APU0000709112"
+  },
+  "drought": {
+   "line": "Today, Sunday, December 27, 2026, 32% of the lower 48 states is in drought, against 41% a year ago.",
+   "src": "Map of December 22, US Drought Monitor",
+   "url": "https://droughtmonitor.unl.edu/"
+  },
+  "news": {
+   "line": "Today, Sunday, December 27, 2026, the news still leans slightly dark. In a sample of 3,882 stories from Saturday, 53% were negative.",
+   "src": "A sample of stories collected by GDELT",
+   "url": "https://www.gdeltproject.org/"
+  },
+  "sky": {
+   "line": "Today, Sunday, December 27, 2026, New York has 9 hours and 17 minutes of daylight, 22 seconds more than yesterday.",
+   "src": "Calculated for New York City",
+   "url": "https://aa.usno.navy.mil/data/RS_OneYear"
+  },
+  "market": {
+   "line": "Today, Sunday, December 27, 2026, the stock market is closed until Monday. The Dow gained 965 points last week and stopped at 50,539.",
+   "src": "Closes of December 18 and 24, St. Louis Fed",
+   "url": "https://fred.stlouisfed.org/series/DJIA"
+  }
+ },
+ "sets": [
+  [
+   {
+    "s": "weather",
+    "id": "2017763182",
+    "when": "August 1936",
+    "cap": "Cotton picking in south Texas.",
+    "alt": "A metal hook with a knotted rope hangs in the foreground; behind it two people bend low in a cotton field under a blank sky.",
+    "where": "South Texas",
+    "who": "Unidentified. The archive does not mention the two pickers, whose faces are turned to the plants.",
+    "story": "The hook and rope hang so close to the camera that they cut the picture in two. The hook looks like the end of a cotton scale. Lange photographed sacks being weighed in these fields the same month. Nothing is on it yet. Behind it two pickers go on working, bent under their sacks, and the sky takes up half the frame.",
+    "mood": "suspense",
+    "why": "an empty hook, and everyone behind it still at work.",
+    "photographer": "Dorothea Lange",
+    "bio": "Dorothea Lange (1895–1965) ran a San Francisco portrait studio before turning to the streets in the Depression. She made this in the same year as “Migrant Mother.”",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF34-009798-E"
+   },
+   {
+    "s": "food",
+    "id": "2017716354",
+    "when": "September 1936",
+    "cap": "Horse judging at the fair, Albany, Vermont.",
+    "alt": "A man in a hat and jacket opens a horse’s mouth with both hands while a man with a cigarette leans in to look.",
+    "where": "The fair in Albany, Vermont",
+    "who": "Unidentified. The archive does not name the judge, the man with the cigarette or the horse.",
+    "story": "A horse’s teeth give away its age, and the man with his hands in its mouth seems to like what he finds. The man behind him wants to see too. The horse has its head up and one eye on the pair of them. At the same fair Mydans photographed two women trading confidences on the grass and old men sitting out the afternoon on some steps.",
+    "mood": "scrutiny",
+    "why": "a long, close look before anyone agrees on what a thing is worth.",
+    "photographer": "Carl Mydans",
+    "bio": "Carl Mydans (1907–2004) joined the program in 1935 and left the next year to become one of Life’s first staff photographers. He was later held prisoner by the Japanese for nearly two years.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-000781-M2"
+   },
+   {
+    "s": "drought",
+    "id": "2017845019",
+    "when": "February 1943",
+    "cap": "Students leaving the school laundry with clean shirts and linen. Bethune-Cookman College, Daytona Beach, Florida.",
+    "alt": "A smiling young man steps out of a brick doorway with a tall stack of folded laundry; behind him women iron in a bright room.",
+    "where": "Bethune-Cookman College, Daytona Beach, Florida",
+    "who": "Unidentified. The archive calls them students and gives no names.",
+    "story": "He comes out into the light with his arms full, and his smile is wider than laundry usually earns. Behind him the work goes on at the ironing boards. Another caption from this visit explains that students worked in the laundry to pay their tuition, so the shirts he carries may have been somebody’s school fees.",
+    "mood": "relief",
+    "why": "walking out of a door with the job done.",
+    "photographer": "Gordon Parks",
+    "bio": "Gordon Parks (1912–2006), born in Fort Scott, Kansas, came to the FSA on a fellowship. He went on to more than two decades at Life and directed The Learning Tree and Shaft.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USW3-016870-C"
+   }
+  ],
+  [
+   {
+    "s": "news",
+    "id": "2017764615",
+    "when": "December 1937",
+    "cap": "The jury during the trial of Nationalists. Note three empty chairs. Ponce, Puerto Rico.",
+    "alt": "Men in pale suits sit in two rows of a jury box beside three empty chairs, under framed portraits and an American flag.",
+    "where": "A courtroom in Ponce, Puerto Rico",
+    "who": "Unidentified. The archive calls them only the jury.",
+    "story": "In March 1937 police in Ponce had opened fire on a march by the Nationalist Party, and 19 people died. That December Rosskam photographed a trial of Nationalists in the city: the judge, the audience, and this jury. The caption asks us to notice the three empty chairs and does not say why they are empty. Another records that everyone who entered the court was searched for arms.",
+    "mood": "reserve",
+    "why": "people hearing bad news and giving nothing away.",
+    "photographer": "Edwin Rosskam",
+    "bio": "Edwin Rosskam (1903–1985) was born in Germany. He and his wife, the photographer Louise Rosskam, both worked for Roy Stryker, and they returned to Puerto Rico to work for its government.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF34-012569-E"
+   },
+   {
+    "s": "sky",
+    "id": "2017763183",
+    "when": "August 1936",
+    "cap": "Tally. Cotton field in South Texas.",
+    "alt": "A man in a hat crouches with a folded cloth over his shoulder, writing in a tiny notebook on his torn knee; another man stands beside him, cut off at the chest.",
+    "where": "South Texas",
+    "who": "Unidentified. The archive names neither the man writing nor the man standing over him.",
+    "story": "He has made a desk of his knee, where the cloth has worn through. The notebook is smaller than his hand. Lange lets the hat hide his face and cuts the other man off at the chest, so that what is left is the pencil and the page. The caption gives it one word: “Tally.”",
+    "mood": "concentration",
+    "why": "small amounts, written down one at a time.",
+    "photographer": "Dorothea Lange",
+    "bio": "Dorothea Lange (1895–1965) ran a San Francisco portrait studio before turning to the streets in the Depression. She made this in the same year as “Migrant Mother.”",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF34-009805-E"
+   },
+   {
+    "s": "market",
+    "id": "2017723126",
+    "when": "September 1937",
+    "cap": "Barbershop, Québec, Canada.",
+    "alt": "A closed dark door at the top of a few steps, between two striped barber poles, under a sign that reads Barbier, Lt. Drolet, Barber.",
+    "where": "Québec, Canada",
+    "who": "No one is in the picture. The sign over the door gives a name, Lt. Drolet.",
+    "story": "The door is shut and nobody is on the steps. The sign says barber twice, once in French and once in English, with the owner’s name in larger letters between them. Rothstein was 22 and a long way from the farms he usually photographed. He walked around Québec that September taking pictures of shopfronts, street corners and alleys.",
+    "mood": "composure",
+    "why": "a neat front, closed for now, and in no hurry.",
+    "photographer": "Arthur Rothstein",
+    "bio": "Arthur Rothstein (1915–1985) was 20 and just out of Columbia University when Roy Stryker, his former professor, hired him in 1935. He was the first photographer Stryker sent into the field, and later ran photography at Look.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-002690-M2"
+   }
+  ]
+ ],
+ "thisday": {
+  "id": "2017781858",
+  "exact": false,
+  "when": "December 1938",
+  "cap": "Supervised sleep in nursery school. Lakeview Project, Arkansas.",
+  "alt": "Small children asleep in a row of cots under quilts and striped blankets, against a wall of pine boards.",
+  "where": "The nursery school of the Lakeview Project, Arkansas",
+  "who": "Unidentified. The archive does not name the children.",
+  "photographer": "Russell Lee",
+  "bio": "Russell Lee (1903–1986) trained as a chemical engineer, then turned to painting and photography. He joined the project in 1936 and was known for using direct flash indoors.",
+  "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF34-031851-D"
+ }
+}
