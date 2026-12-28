@@ -1,0 +1,154 @@
+{
+ "signals": {
+  "news": {
+   "line": "Today, Monday, December 28, 2026, the news has turned darker. In a sample of 3,976 stories from Sunday, 59% were negative, the most in the twelve days we have counted.",
+   "src": "A sample of stories collected by GDELT",
+   "url": "https://www.gdeltproject.org/"
+  },
+  "weather": {
+   "line": "Today, Monday, December 28, 2026, more than 300,000 customers from North Carolina to Maine are without power as a nor’easter hits the East Coast.",
+   "src": "The Weather Channel, 6:20 AM",
+   "url": "https://weather.com/2026/12/28/sports-recreation/ski/noreaster-bomb-cyclone-winds-flooding-northeast"
+  },
+  "fear": {
+   "line": "Today, Monday, December 28, 2026, Wall Street’s fear index stands at 15.7 at its last reading. In mid-December it was above 25.",
+   "src": "VIX closes of December 23 and 15, St. Louis Fed",
+   "url": "https://fred.stlouisfed.org/series/VIXCLS"
+  },
+  "sky": {
+   "line": "Today, Monday, December 28, 2026, the moon is 72% lit and shrinking. The new moon comes on January 7.",
+   "src": "Moon phases, US Naval Observatory",
+   "url": "https://aa.usno.navy.mil/data/MoonPhases"
+  },
+  "market": {
+   "line": "Today, Monday, December 28, 2026, the stock market opens again after three days closed. The Dow starts at 50,539.",
+   "src": "Close of December 24, St. Louis Fed",
+   "url": "https://fred.stlouisfed.org/series/DJIA"
+  },
+  "crops": {
+   "line": "Today, Monday, December 28, 2026, the last monthly wheat price is $196 a metric ton, $21 less than the month before.",
+   "src": "World price for November, St. Louis Fed",
+   "url": "https://fred.stlouisfed.org/series/PWHEAMTUSDM"
+  }
+ },
+ "sets": [
+  [
+   {
+    "s": "news",
+    "id": "2017724282",
+    "when": "January 1939",
+    "cap": "Wife of evicted sharecropper, New Madrid County, Missouri.",
+    "alt": "A woman in a felt hat and a heavy coat with a torn fur collar looks into the camera, holding a worn box under her arm; people stand behind her.",
+    "where": "New Madrid County, Missouri",
+    "who": "Unidentified. The archive calls her only the wife of an evicted sharecropper.",
+    "story": "The fur on her collar is coming away and one side of her coat is patched, but the hat is set just so. She holds a worn box against her side with both hands closed in front of it, and we are not told what is in it. More than 1,500 evicted people camped along two Missouri highways that month so that the country would have to see them. She looks straight at the man with the camera.",
+    "mood": "gravity",
+    "why": "a face that has heard worse and does not look away.",
+    "photographer": "Arthur Rothstein",
+    "bio": "Arthur Rothstein (1915–1985) was 20 and just out of Columbia University when Roy Stryker, his former professor, hired him in 1935. He was the first photographer Stryker sent into the field, and later ran photography at Look.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-002943-M1"
+   },
+   {
+    "s": "weather",
+    "id": "2017846608",
+    "when": "February 1943",
+    "cap": "Evening at home on George Mutz’s ranch. Moreno Valley, Colfax County, New Mexico.",
+    "alt": "In a dim papered room a person in a rocking chair is hidden behind a magazine, boots up on a bench, while a small child stands beside an older one near the window.",
+    "where": "George Mutz’s ranch, Moreno Valley, New Mexico",
+    "who": "Not named. The caption gives only the owner of the ranch, George Mutz. Other captions call him a second-generation cattleman and mention a daughter.",
+    "story": "All we get of the person in the rocking chair is the soles of two boots and a magazine with a woman’s face on the cover. A lamp stands on the desk, books line it, and the window behind the children is black. The long shadow and the wire across the floor suggest that Collier brought his own light. By day he had followed the same family saddling horses and feeding cattle.",
+    "mood": "shelter",
+    "why": "a dark window, and everyone on the right side of it.",
+    "photographer": "John Collier Jr.",
+    "bio": "John Collier Jr. (1913–1992) was left with hearing loss by a car accident at the age of eight. He grew up partly in Taos, New Mexico, and later wrote one of the first textbooks on using photography in anthropology.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USW3-018653-C"
+   },
+   {
+    "s": "fear",
+    "id": "2017743978",
+    "when": "July 1941",
+    "cap": "Picnic on the Fourth of July, Vale, Oregon.",
+    "alt": "A child with braided hair lies on a plaid blanket on the grass, head on a cushion, holding up a page of comic strips.",
+    "where": "The picnic grounds in Vale, Oregon",
+    "who": "Unidentified. The archive describes the picnic, not the child.",
+    "story": "The parade is over and the comics are open. The child has found a cushion and the edge of the blanket, and has left the picnic without going anywhere. Lee stayed all day in Vale: the floats, the crowd, the water fountain, a baby asleep. It was the last Fourth of July before the United States entered the war.",
+    "mood": "absorption",
+    "why": "too deep in the page to worry about anything.",
+    "photographer": "Russell Lee",
+    "bio": "Russell Lee (1903–1986) trained as a chemical engineer, then turned to painting and photography. He joined the project in 1936 and was known for using direct flash indoors.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-013088-M4"
+   }
+  ],
+  [
+   {
+    "s": "sky",
+    "id": "2017848675",
+    "when": "April 1943",
+    "cap": "Little boy riding on a streetcar. Washington, D.C.",
+    "alt": "A small boy in a cap looks back over a streetcar seat, stripes of sun and shadow on his face, beside a row of barred windows.",
+    "where": "A streetcar in Washington, D.C.",
+    "who": "Unidentified. The archive calls him a little boy.",
+    "story": "He has turned away from the window to look at Bubley, holding on to the bar with one hand. The sun comes through and lays lines across his forehead. The man in the hat behind him has no idea that a picture is being made. Bubley was 22 and photographed the city’s public places that spring: streetcars, bars, the bus terminal, the cherry blossoms.",
+    "mood": "pensiveness",
+    "why": "a face half in the light, and thinking it over.",
+    "photographer": "Esther Bubley",
+    "bio": "Esther Bubley (1921–1998), born in Phillips, Wisconsin, was hired as a darkroom assistant in 1942 and began photographing wartime Washington. She later worked for Life, UNICEF and the Ladies’ Home Journal.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USW3-021027-E"
+   },
+   {
+    "s": "market",
+    "id": "2017752255",
+    "when": "September 1938",
+    "cap": "Children at Greenbelt, Maryland.",
+    "alt": "Children ride two crossed seesaws under a wide clear sky, some high in the air and some near the ground.",
+    "where": "A playground in Greenbelt, Maryland",
+    "who": "Unidentified. The archive calls them children.",
+    "story": "Two seesaws share one frame, so there is always somebody up and somebody coming down. Wolcott crouched low and gave most of the picture to the sky. Greenbelt was a new town, planned and built by the federal government, and its first families had moved in only the year before. She photographed its school, its clinic and its footpaths on the same visit.",
+    "mood": "buoyancy",
+    "why": "up again, for now, with the ground still in sight.",
+    "photographer": "Marion Post Wolcott",
+    "bio": "Marion Post Wolcott (1910–1990) was a teacher, then a newspaper photographer in Philadelphia who was kept on “ladies’ stories.” She left the FSA in 1942, soon after she married.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-030031-M1"
+   },
+   {
+    "s": "crops",
+    "id": "2017868561",
+    "when": "Spring 1936",
+    "cap": "File of oil drums near Grays Ferry Road. Philadelphia, Pennsylvania.",
+    "alt": "Rows of scuffed metal drums lie stacked on their sides, filling the frame.",
+    "where": "Near Grays Ferry Road, Philadelphia, Pennsylvania",
+    "who": "No one is in the picture.",
+    "story": "Dents, drips and flaking paint are all that tell one drum from the next. The record does not say whose they were, or whether they were full. Vanderbilt made several frames of the pile, and in this one there is almost nothing else in view. He was a librarian, and later he would put this whole archive in order.",
+    "mood": "indifference",
+    "why": "so much of one thing that no single piece seems to matter.",
+    "photographer": "Paul Vanderbilt",
+    "bio": "Paul Vanderbilt (1905–1992) was a librarian. In the 1940s he put more than 200,000 of the project’s photographs in order, and then became the first head of prints and photographs at the Library of Congress.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USW3-056241-E"
+   }
+  ]
+ ],
+ "thisday": {
+  "id": "2017864257",
+  "exact": false,
+  "when": "December 1943",
+  "cap": "Joey Massman, infant son of a petty officer who is studying in Washington, sleeping in a bureau drawer. Washington, D.C.",
+  "alt": "A baby in a white gown lies in an open wooden drawer with one arm raised, under a chair that holds an alarm clock and a small bottle.",
+  "where": "Washington, D.C.",
+  "who": "Joey Massman. Other captions name his parents, Hugh and Lynn Massman.",
+  "photographer": "Esther Bubley",
+  "bio": "Esther Bubley (1921–1998), born in Phillips, Wisconsin, was hired as a darkroom assistant in 1942 and began photographing wartime Washington. She later worked for Life, UNICEF and the Ladies’ Home Journal.",
+  "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USW3-040617-D"
+ },
+ "rejected": {
+  "id": "2017735644",
+  "rejected": true,
+  "when": "August 1937",
+  "cap": "Untitled. Possibly related to “Corner of general store, Ericsburg, Minnesota.”",
+  "alt": "Two girls stand with their hands behind their backs at a shop counter, between a large scale and shelves of cans; the punched hole falls between their heads.",
+  "where": "Probably a general store in Ericsburg, Minnesota",
+  "who": "Unidentified. The negative reached the Library with no caption. The date, place and photographer come from a related negative.",
+  "photographer": "Russell Lee",
+  "bio": "Russell Lee (1903–1986) trained as a chemical engineer, then turned to painting and photography. He joined the project in 1936 and was known for using direct flash indoors.",
+  "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-011252-M4"
+ }
+}
