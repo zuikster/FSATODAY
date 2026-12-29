@@ -1405,5 +1405,161 @@ const DAYS={
    "w": 1024,
    "h": 728
   }
+ },
+ "2026-12-29": {
+  "signals": {
+   "fear": {
+    "line": "Today, Tuesday, December 29, 2026, Wall Street’s fear index stands at 14.8 at its last reading, its lowest close since September.",
+    "src": "VIX close of December 24, St. Louis Fed",
+    "url": "https://fred.stlouisfed.org/series/VIXCLS"
+   },
+   "weather": {
+    "line": "Today, Tuesday, December 29, 2026, the East Coast is digging out of a nor’easter. More than 750,000 customers were without power on Monday.",
+    "src": "PowerOutage.us, via The Hawk",
+    "url": "https://www.thehawk.in/news/world/america/us-storm-leaves-750000-without-power"
+   },
+   "uncertainty": {
+    "line": "Today, Tuesday, December 29, 2026, the index of economic policy uncertainty has jumped to 559, from 328 the day before.",
+    "src": "Readings for December 27 and 26, St. Louis Fed",
+    "url": "https://fred.stlouisfed.org/series/USEPUINDXD"
+   },
+   "news": {
+    "line": "Today, Tuesday, December 29, 2026, the news is still dark. In a sample of 6,203 stories from Monday, 60% were negative.",
+    "src": "A sample of stories collected by GDELT",
+    "url": "https://www.gdeltproject.org/"
+   },
+   "market": {
+    "line": "Today, Tuesday, December 29, 2026, the Dow starts the day at 50,482, after slipping 57 points on Monday.",
+    "src": "Close of December 28, St. Louis Fed",
+    "url": "https://fred.stlouisfed.org/series/DJIA"
+   },
+   "sky": {
+    "line": "Today, Tuesday, December 29, 2026, the Earth’s magnetic field is restless. The index of activity has reached 4, and a solar storm begins at 5.",
+    "src": "Planetary K index, NOAA Space Weather Prediction Center",
+    "url": "https://www.swpc.noaa.gov/products/planetary-k-index"
+   }
+  },
+  "sets": [
+   [
+    {
+     "s": "fear",
+     "id": "2017788735",
+     "when": "April 1941",
+     "cap": "Swinging his girl on roller skates. Savoy Ballroom, Chicago, Illinois.",
+     "alt": "A man on roller skates swings a laughing woman off her feet while a crowd of skaters stands watching along the wall.",
+     "where": "The Savoy Ballroom, Chicago, Illinois",
+     "who": "Unidentified. The archive calls them a man and “his girl.”",
+     "story": "Her skates have left the floor and blurred, and he has both arms locked around her waist. Behind them the regulars have cleared a space. One raises a hand and several are grinning at the camera. Lee worked in Black neighborhoods of Chicago that April, and he also photographed the instructors, a couple talking by the rink and the bar down on 47th Street.",
+     "mood": "exhilaration",
+     "why": "swung off the floor, and not worried about landing.",
+     "photographer": "Russell Lee",
+     "bio": "Russell Lee (1903–1986) trained as a chemical engineer, then turned to painting and photography. He joined the project in 1936 and was known for using direct flash indoors.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF34-038538-D",
+     "w": 1024,
+     "h": 796
+    },
+    {
+     "s": "weather",
+     "id": "2017729090",
+     "when": "Summer 1937",
+     "cap": "Aboard a trap fishing boat. Fishermen in the dory which is towed out behind the motor driven boat disengage net supports in preparation for pulling the net into the boat. Provincetown, Massachusetts.",
+     "alt": "A lone figure in oilskins stands in a dory inside a ring of nets and poles, hauling on a line; the low shore is far behind.",
+     "where": "The water off Provincetown, Massachusetts",
+     "who": "Unidentified. The archive speaks of fishermen in the dory; we can see one.",
+     "story": "The horizon tips, because Rosskam was standing on a boat too. The dory is inside the trap, a huge net hung from poles, and it has to be loosened by hand before the catch can come up. Another caption in the series explains the money: the men worked on shares, and the company took half.",
+     "mood": "isolation",
+     "why": "a small figure on a lot of water, working a line.",
+     "photographer": "Edwin Rosskam",
+     "bio": "Edwin Rosskam (1903–1985) was born in Germany. He and his wife, the photographer Louise Rosskam, both worked for Roy Stryker, and they returned to Puerto Rico to work for its government.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-005065-M2",
+     "w": 1024,
+     "h": 727
+    },
+    {
+     "s": "uncertainty",
+     "id": "2017760756",
+     "when": "July 1936",
+     "cap": "Sign on highway near Madras, Oregon.",
+     "alt": "A roadside sign on rough wooden posts in empty rangeland reads Ethiopia 11,000 miles, Joe’s Service two miles.",
+     "where": "A highway near Madras, Oregon",
+     "who": "No one is in the picture. The only name is Joe’s, on the sign.",
+     "story": "Ethiopia had been in the headlines for months. Italy invaded it in October 1935 and took the capital in May 1936, two months before this picture. Somebody near Madras worked out the distance, or made it up, and added the way to Joe’s. Rothstein was in Oregon to photograph sheep, sawmills and government work camps. He stopped for this.",
+     "mood": "bewilderment",
+     "why": "a sign that tells you exactly how far you are from everything.",
+     "photographer": "Arthur Rothstein",
+     "bio": "Arthur Rothstein (1915–1985) was 20 and just out of Columbia University when Roy Stryker, his former professor, hired him in 1935. He was the first photographer Stryker sent into the field, and later ran photography at Look.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF34-004771-E",
+     "w": 1024,
+     "h": 894
+    }
+   ],
+   [
+    {
+     "s": "news",
+     "id": "2017744809",
+     "when": "March 1942",
+     "cap": "Cattleman at the Imperial County Fair. El Centro (vicinity), California.",
+     "alt": "A man with a deeply lined face, in a pale cowboy hat and worn leather jacket, looks sideways past the camera with his arms folded on a rail.",
+     "where": "The Imperial County Fair, near El Centro, California",
+     "who": "Unidentified. The archive calls him a cattleman.",
+     "story": "His eyes have gone to something on our right and he does not seem impressed by it. The creases in his face and the creases in his jacket could have been made by the same weather. Behind him the grandstand is out of focus. Lee took more than one frame of him, and the look barely changes between them.",
+     "mood": "skepticism",
+     "why": "someone who has listened to all of it before.",
+     "photographer": "Russell Lee",
+     "bio": "Russell Lee (1903–1986) trained as a chemical engineer, then turned to painting and photography. He joined the project in 1936 and was known for using direct flash indoors.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-013272-M1",
+     "w": 712,
+     "h": 1024
+    },
+    {
+     "s": "market",
+     "id": "2017848518",
+     "when": "March 1943",
+     "cap": "Rounding a curve along the Atchison, Topeka, and Santa Fe Railroad between Clovis and Vaughn, New Mexico. Yeso, New Mexico.",
+     "alt": "Seen through a window over the roofs of tank cars, a long freight train bends across an empty plain toward a distant plume of smoke.",
+     "where": "Yeso, New Mexico",
+     "who": "No one is in view. In other captions from the trip Delano names men of the crew, among them fireman C. P. Fryer and head brakeman Thomas H. Knight.",
+     "story": "The smoke on the horizon belongs to the front of the same train. Delano is riding far back, looking out along the roofs, and the curve is so long that the engine is almost out of sight. He photographed this stretch of the Santa Fe stop by stop: Melrose, Tolar, Fort Sumner, Ricardo, Yeso.",
+     "mood": "drift",
+     "why": "a slow bend, with the engine too far away to see.",
+     "photographer": "Jack Delano",
+     "bio": "Jack Delano (1914–1997) was born in what is now Ukraine and came to the United States at eight. The FSA hired him in 1940. An assignment took him to Puerto Rico in 1941, and he later settled there for good.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USW3-020659-E",
+     "w": 987,
+     "h": 1024
+    },
+    {
+     "s": "sky",
+     "id": "2017761455",
+     "when": "April 1936",
+     "cap": "Housing under Wisconsin Avenue viaduct. Milwaukee, Wisconsin.",
+     "alt": "The huge concrete arch of a viaduct stretches over shingled roofs, bare trees and a line of washing.",
+     "where": "Under the Wisconsin Avenue viaduct, Milwaukee, Wisconsin",
+     "who": "No one is in the picture. The washing on the line says that somebody is home.",
+     "story": "The arch is so wide that a whole neighborhood fits under it, with chimneys, trees and laundry. A second bridge crosses behind the first. Mydans photographed Milwaukee’s housing that April street by street, and his captions read like a list of addresses. From up here the people who lived with the traffic overhead are only roofs.",
+     "mood": "smallness",
+     "why": "something enormous overhead, and the washing out as usual.",
+     "photographer": "Carl Mydans",
+     "bio": "Carl Mydans (1907–2004) joined the program in 1935 and left the next year to become one of Life’s first staff photographers. He was later held prisoner by the Japanese for nearly two years.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF34-006029-D",
+     "w": 1024,
+     "h": 763
+    }
+   ]
+  ],
+  "thisday": {
+   "id": "2017877001",
+   "exact": true,
+   "when": "December 29, 1890, the theatre opened, according to the note on the print",
+   "cap": "Harrigan’s Theatre, 67 West 35th Street, New York. Theatre opened Dec 29, 1890 – “Reilly and the 400.”",
+   "alt": "An ornate theatre front with HARRIGAN’S THEATRE carved over three arched windows, a painted sign for Reilly and the 400 on its side wall, and handwriting along the bottom edge.",
+   "where": "67 West 35th Street, New York. The note on the print says 63, and the Library corrects it.",
+   "who": "No one is named. The theatre was built for the playwright Edward Harrigan and opened with his own play. Some histories give December 22 as the opening day.",
+   "photographer": "an unidentified photographer",
+   "bio": "Not recorded. This is a copy of an older print, made by the Office of War Information between 1940 and 1943. The theatre was renamed the Garrick in 1895.",
+   "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USW331-054959-ZC",
+   "w": 822,
+   "h": 1024
+  }
  }
 };
