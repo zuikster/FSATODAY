@@ -1,0 +1,142 @@
+{
+ "signals": {
+  "weather": {
+   "line": "Today, Wednesday, December 30, 2026, a storm is moving into California, and parts of the Sierra Nevada could get 6 to 12 feet of snow.",
+   "src": "National Weather Service, via the Associated Press",
+   "url": "https://www.clickorlando.com/news/2026/12/30/massive-storm-moves-into-california-with-blizzard-conditions-and-heavy-rain-likely/"
+  },
+  "market": {
+   "line": "Today, Wednesday, December 30, 2026, the Dow starts the day at 50,456, after slipping 26 points on Tuesday.",
+   "src": "Close of December 29, St. Louis Fed",
+   "url": "https://fred.stlouisfed.org/series/DJIA"
+  },
+  "uncertainty": {
+   "line": "Today, Wednesday, December 30, 2026, the index of economic policy uncertainty has risen to 780, from 508 the day before.",
+   "src": "Readings for December 28 and 27, St. Louis Fed",
+   "url": "https://fred.stlouisfed.org/series/USEPUINDXD"
+  },
+  "gas": {
+   "line": "Today, Wednesday, December 30, 2026, gasoline has almost stopped falling. A gallon of regular costs $3.32 on average, less than a cent below last week.",
+   "src": "Weekly average of December 28, St. Louis Fed",
+   "url": "https://fred.stlouisfed.org/series/GASREGW"
+  },
+  "sky": {
+   "line": "Today, Wednesday, December 30, 2026, the moon is half lit, on its way from full to new.",
+   "src": "Moon phases, US Naval Observatory",
+   "url": "https://aa.usno.navy.mil/data/MoonPhases"
+  },
+  "news": {
+   "line": "Today, Wednesday, December 30, 2026, the news is a little less dark. In a sample of 6,849 stories from Tuesday, 56% were negative, against 60% on Monday.",
+   "src": "A sample of stories collected by GDELT",
+   "url": "https://www.gdeltproject.org/"
+  }
+ },
+ "sets": [
+  [
+   {
+    "s": "weather",
+    "id": "2017848462",
+    "when": "March 1943",
+    "cap": "Abbie Caldwell, employed in the Atchison, Topeka and Santa Fe Railroad yard to clean out potash cars. Clovis, New Mexico.",
+    "alt": "A woman in a pale work coat, wire glasses and a striped railroad cap with goggles pushed up on it looks past the camera, beside the wooden door of a freight car.",
+    "where": "The Santa Fe Railroad yard in Clovis, New Mexico",
+    "who": "Abbie Caldwell. Another caption says that her husband worked in the roundhouse and that her son was in the Army.",
+    "story": "Her goggles are pushed up and her collar is buttoned to the neck. The job was to clean out freight cars that had carried potash, and she did it with a crew of women: Delano also photographed her with Almeta Williams, Beatrice Davis and Liza Goss. He gave all four their names. Low sun comes across the yard and she looks straight into it.",
+    "mood": "readiness",
+    "why": "goggles on, coat buttoned, and eyes on whatever is coming.",
+    "photographer": "Jack Delano",
+    "bio": "Jack Delano (1914–1997) was born in what is now Ukraine and came to the United States at eight. The FSA hired him in 1940. An assignment took him to Puerto Rico in 1941, and he later settled there for good.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USW3-020604-E"
+   },
+   {
+    "s": "market",
+    "id": "2017846933",
+    "when": "February 1943",
+    "cap": "A rancher’s daughter knitting during a poker party at George Turner’s ranch. Moreno Valley, Colfax County, New Mexico.",
+    "alt": "A girl in a plaid shirt and jeans sits on a stool beside an iron stove, looking down at her knitting, with a shaggy dog at her feet.",
+    "where": "George Turner’s ranch, Moreno Valley, New Mexico",
+    "who": "Not named. The archive calls her a rancher’s daughter.",
+    "story": "Somewhere outside the frame men are playing cards; Collier photographed them that evening too. She has the stove, the wool and the dog, and has counted herself out of the game. The knitting is only just started. The caption does not say which rancher was her father.",
+    "mood": "unconcern",
+    "why": "small sums change hands nearby, and she does not look up.",
+    "photographer": "John Collier Jr.",
+    "bio": "John Collier Jr. (1913–1992) was left with hearing loss by a car accident at the age of eight. He grew up partly in Taos, New Mexico, and later wrote one of the first textbooks on using photography in anthropology.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USW3-018992-E"
+   },
+   {
+    "s": "uncertainty",
+    "id": "2017716554",
+    "when": "October 1936",
+    "cap": "Family wash is heavy in this tenement section of the French quarter, Manchester, New Hampshire.",
+    "alt": "Seen from below, layer on layer of washing hangs from lines strung between tenements, covering most of the sky.",
+    "where": "The French section of Manchester, New Hampshire",
+    "who": "No one is in the picture. The archive speaks only of “family wash.”",
+    "story": "Mydans pointed the camera straight up from the yard and let the sheets take the sky. It is hard to say which line belongs to whom. This was the part of Manchester where workers of the Amoskeag mills lived. The mills had closed, and in the same series he photographed tenement doors with padlocks on them.",
+    "mood": "turbulence",
+    "why": "everything flapping at once, and no way to see past it.",
+    "photographer": "Carl Mydans",
+    "bio": "Carl Mydans (1907–2004) joined the program in 1935 and left the next year to become one of Life’s first staff photographers. He was later held prisoner by the Japanese for nearly two years.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-000842-M5"
+   }
+  ],
+  [
+   {
+    "s": "gas",
+    "id": "2017732091",
+    "when": "August 1938",
+    "cap": "Getting ready for dinner during wheat harvest, central Ohio.",
+    "alt": "A man in overalls, his back to us, cleans up at a mirror hung on the outside wall of a house; a boy in overalls leans on a ladder and watches him.",
+    "where": "A farm in central Ohio",
+    "who": "Unidentified. The archive does not say who they are or whether they are related.",
+    "story": "The mirror has been hung outdoors so that the men can wash before they come in to eat. We see the man’s face only in the glass. The boy has put his hands in his pockets and is studying how it is done. Shahn made at least three pictures of this and moved closer for one of them. He was sent to central Ohio that summer to photograph life in small farm towns.",
+    "mood": "admiration",
+    "why": "nothing much is happening, and he does not want to miss it.",
+    "photographer": "Ben Shahn",
+    "bio": "Ben Shahn (1898–1969) was born in Kaunas, Lithuania, and came to Brooklyn at the age of six. He was mainly a painter and muralist, and he used his own photographs for his paintings.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-006551-M4"
+   },
+   {
+    "s": "sky",
+    "id": "2017720273",
+    "when": "July 1940",
+    "cap": "Union Station, Chicago, Illinois.",
+    "alt": "The bases of a long row of stone columns recede into the distance, with sharp slips of sunlight on a dark pavement.",
+    "where": "Union Station, Chicago, Illinois",
+    "who": "No one is identified. There is part of a figure beside a car on the left, and a pair of legs at the far end.",
+    "story": "A railroad station is full of people, and Vachon has photographed the floor. Light falls between the columns in thin white blades, one after another, smaller each time. He was 26. In the same weeks he went around Chicago photographing its crowds, billboards, shop windows and streetcar stops.",
+    "mood": "balance",
+    "why": "half in the light, half in the dark, and evenly spaced.",
+    "photographer": "John Vachon",
+    "bio": "John Vachon (1914–1975) joined the FSA in 1936 as an assistant messenger and learned photography while looking after its picture files. He was later a staff photographer for Look.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-001911-M1"
+   },
+   {
+    "s": "news",
+    "id": "2017729798",
+    "when": "July 1941",
+    "cap": "Looking out of their home, Washington, D.C.",
+    "alt": "A man and a young girl lean side by side on the sill of an open window in a white wooden house, both looking off to the right.",
+    "where": "Washington, D.C.",
+    "who": "Unidentified. The archive notes only that they are Black and that this is their home.",
+    "story": "They have the same pose: elbows on the sill, hands hanging, heads turned the same way. Whatever they are looking at is outside the picture. A tree is pushing up in front of the house. Rosskam photographed several Black neighborhoods in Washington that July, including the alley houses hidden behind the main streets.",
+    "mood": "curiosity",
+    "why": "leaning out to see whether it is getting any better.",
+    "photographer": "Edwin Rosskam",
+    "bio": "Edwin Rosskam (1903–1985) was born in Germany. He and his wife, the photographer Louise Rosskam, both worked for Roy Stryker, and they returned to Puerto Rico to work for its government.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-005221-M2"
+   }
+  ]
+ ],
+ "thisday": {
+  "id": "2017776443",
+  "exact": false,
+  "when": "December 1937",
+  "cap": "Mr. and Mrs. John Laberdee, a farm couple whose children have left the submarginal area. Jefferson County, New York.",
+  "alt": "An old woman in a rocking chair and an old man on the edge of a bed sit side by side in a small dark room, beside a chest of drawers.",
+  "where": "Jefferson County, New York",
+  "who": "Mr. and Mrs. John Laberdee. “Submarginal” was the government’s word for land too poor to farm.",
+  "photographer": "Arthur Rothstein",
+  "bio": "Arthur Rothstein (1915–1985) was 20 and just out of Columbia University when Roy Stryker, his former professor, hired him in 1935. He was the first photographer Stryker sent into the field, and later ran photography at Look.",
+  "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF34-026142-D"
+ }
+}
