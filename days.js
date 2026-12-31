@@ -1717,5 +1717,161 @@ const DAYS={
    "w": 1024,
    "h": 742
   }
+ },
+ "2026-12-31": {
+  "signals": {
+   "weather": {
+    "line": "Today, Thursday, December 31, 2026, a storm has reached Southern California. Up to 16 inches of rain could fall in the hills, and the Rose Parade is postponed.",
+    "src": "Associated Press",
+    "url": "https://www.clickorlando.com/news/2026/12/31/massive-winter-storm-slams-southern-california-after-bringing-blizzard-conditions-to-mountains/"
+   },
+   "market": {
+    "line": "Today, Thursday, December 31, 2026, the Dow starts its last day of the year at 49,963, after losing 493 points on Wednesday.",
+    "src": "Close of December 30, St. Louis Fed",
+    "url": "https://fred.stlouisfed.org/series/DJIA"
+   },
+   "uncertainty": {
+    "line": "Today, Thursday, December 31, 2026, the index of economic policy uncertainty stands at 979. It has not been higher since May.",
+    "src": "Reading for December 29, St. Louis Fed",
+    "url": "https://fred.stlouisfed.org/series/USEPUINDXD"
+   },
+   "sky": {
+    "line": "Today, Thursday, December 31, 2026, the year ends with 9 hours and 19 minutes of daylight in New York, 37 seconds more than yesterday.",
+    "src": "Calculated for New York City",
+    "url": "https://aa.usno.navy.mil/data/RS_OneYear"
+   },
+   "fear": {
+    "line": "Today, Thursday, December 31, 2026, Wall Street’s fear gauge, the VIX, reads 15.55, barely changed from the day before.",
+    "src": "Close of December 29, Chicago Board Options Exchange, via St. Louis Fed",
+    "url": "https://fred.stlouisfed.org/series/VIXCLS"
+   },
+   "news": {
+    "line": "Today, Thursday, December 31, 2026, the news is as dark as it was yesterday. In a sample of 7,635 stories from Wednesday, 56% were negative.",
+    "src": "A sample of stories collected by GDELT",
+    "url": "https://www.gdeltproject.org/"
+   }
+  },
+  "sets": [
+   [
+    {
+     "s": "weather",
+     "id": "2017762302",
+     "when": "Summer 1936",
+     "cap": "Lucille Burroughs, daughter of a cotton sharecropper. Hale County, Alabama.",
+     "alt": "A girl in a wide straw hat and a pale dress with a large collar looks straight into the camera, in front of a wall of rough boards.",
+     "where": "Hale County, Alabama",
+     "who": "Lucille Burroughs, the daughter of Floyd and Allie Mae Burroughs. She was ten.",
+     "story": "The Metropolitan Museum of Art writes that at ten she could pick 150 pounds of cotton in a day. Her parents owed a lifelong debt to the landlord, who owned their cabin, their tools and their mules. Evans and the writer James Agee spent several weeks with three families that summer. Their book, “Let Us Now Praise Famous Men,” calls her Maggie Louise Gudger.",
+     "mood": "steadiness",
+     "why": "a level look from under a wide brim, whatever the sky is doing.",
+     "photographer": "Walker Evans",
+     "bio": "Walker Evans (1903–1975), born in St. Louis, joined the project in 1935 and left in 1937. In the summer of 1936 he was on leave from it to work for Fortune magazine with the writer James Agee.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF342-008140-A",
+     "w": 1024,
+     "h": 827
+    },
+    {
+     "s": "market",
+     "id": "2017737409",
+     "when": "September 1938",
+     "cap": "Shoe repair shop, Jeanerette, Louisiana.",
+     "alt": "A giant shoe with painted stitching hangs from a wooden beam against an empty sky, crossed by wires.",
+     "where": "A shoe repair shop in Jeanerette, Louisiana",
+     "who": "No one is in the picture. The archive does not name the shop’s owner.",
+     "story": "It is a shop sign, a single shoe far too big for anyone, hung out over the street by hooks and wire. The stitches and the laces have been drawn in with care. Lee kept looking up at signs on this trip: he also photographed a painted whiskey bottle in Jeanerette, and in Rayne the board of a company that called itself the largest shipper of frogs in the world.",
+     "mood": "precariousness",
+     "why": "a great weight in the air, and a few thin wires holding it there.",
+     "photographer": "Russell Lee",
+     "bio": "Russell Lee (1903–1986) trained as a chemical engineer, then turned to painting and photography. He joined the project in 1936 and was known for using direct flash indoors.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-011635-M4",
+     "w": 1024,
+     "h": 720
+    },
+    {
+     "s": "uncertainty",
+     "id": "2017722737",
+     "when": "September 1937",
+     "cap": "Anton Weber, resettled farmer, Tompkins County, New York.",
+     "alt": "A man in a battered hat, a stained work shirt and suspenders holds one hand to his face and looks off to the side.",
+     "where": "Tompkins County, New York",
+     "who": "Anton Weber, a farmer.",
+     "story": "“Resettled” means that the government had helped him move, a program meant for families on land too poor to farm. The caption does not say where he had come from. Rothstein also photographed his barn and silo, and his neighbor Duane Seely. In another picture from the same visit Weber stands in the same spot with both hands lowered.",
+     "mood": "apprehension",
+     "why": "a hand to the face, and his eyes on something we cannot see.",
+     "photographer": "Arthur Rothstein",
+     "bio": "Arthur Rothstein (1915–1985) was 20 and just out of Columbia University when Roy Stryker, his former professor, hired him in 1935. He was the first photographer Stryker sent into the field, and later ran photography at Look.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-002609-M3",
+     "w": 744,
+     "h": 1024
+    }
+   ],
+   [
+    {
+     "s": "sky",
+     "id": "2017748051",
+     "when": "July 1940",
+     "cap": "Truckload of migratory agricultural workers leaving Belcross, North Carolina, for another job in Onley, Virginia.",
+     "alt": "A loaded truck, small in the distance, drives away across a flat field under a wide cloudy sky; the corner of a barn is at the right.",
+     "where": "Near Belcross, North Carolina",
+     "who": "Farm workers from Florida, too far off to see. Other captions count thirty-five of them and name the driver, Sam Cooper, who led the crew.",
+     "story": "They had finished picking potatoes, and Cooper had found them another job across the water in Virginia. Delano photographed them climbing aboard, then stayed behind and let the truck get small. He also photographed the farmhouse where all thirty-five had been living, now empty. Later he caught up with them at the ferry in Norfolk.",
+     "mood": "departure",
+     "why": "one season is finished, and the next is somewhere down the road.",
+     "photographer": "Jack Delano",
+     "bio": "Jack Delano (1914–1997) was born in what is now Ukraine and came to the United States at eight. The FSA hired him in 1940. An assignment took him to Puerto Rico in 1941, and he later settled there for good.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-020618-M1",
+     "w": 1024,
+     "h": 726
+    },
+    {
+     "s": "fear",
+     "id": "2017757807",
+     "when": "May or June 1941",
+     "cap": "Congestion outside the Pratt and Whitney United Aircraft plant at the afternoon change of shift. East Hartford, Connecticut.",
+     "alt": "A man in a white shirt with rolled sleeves walks along the edge of a road packed with cars; a bare forearm sticks up from the window of the nearest one.",
+     "where": "East Hartford, Connecticut",
+     "who": "Unidentified. The archive does not say whether the man on foot worked at the plant.",
+     "story": "The shift has just changed and every car is trying to leave at once. Someone has put an arm out of a car window, and a man has gone past on foot. The plant made aircraft engines. The United States was not yet at war, but the orders were coming: the company grew from about 3,000 workers to 40,000 by 1943.",
+     "mood": "nonchalance",
+     "why": "a jam on every side, and he strolls through it.",
+     "photographer": "Marion Post Wolcott",
+     "bio": "Marion Post Wolcott (1910–1990) was a teacher, then a newspaper photographer in Philadelphia who was kept on “ladies’ stories.” She left the FSA in 1942, soon after she married.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-031220-M2",
+     "w": 1024,
+     "h": 727
+    },
+    {
+     "s": "news",
+     "id": "2017717966",
+     "when": "May 1939",
+     "cap": "Coal miner and wife, Kempton, West Virginia.",
+     "alt": "A woman with folded arms and a man with ruffled hair stand in a dark doorway; she looks away to the side and he looks at the camera.",
+     "where": "Kempton, on the border of West Virginia and Maryland",
+     "who": "Not named. The archive calls them only a coal miner and his wife.",
+     "story": "Kempton was a coal company’s town, and that month its miners were on strike; Vachon photographed some of them sitting on the boardwalk. The state line ran through the place: the store and the post office were in West Virginia, most of the rest in Maryland. The mine closed for good in April 1950.",
+     "mood": "wariness",
+     "why": "she watches the road and he watches us.",
+     "photographer": "John Vachon",
+     "bio": "John Vachon (1914–1975) joined the FSA in 1936 as an assistant messenger and learned photography while looking after its picture files. He was later a staff photographer for Look.",
+     "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-001376-M1",
+     "w": 1024,
+     "h": 739
+    }
+   ]
+  ],
+  "thisday": {
+   "id": "2017841453",
+   "exact": true,
+   "when": "December 31, 1942",
+   "cap": "Mr. and Mrs. Di Costanzo at the bar of their restaurant on Mulberry Street on New Year’s Eve. New York, New York.",
+   "alt": "A man in a pale jacket and a laughing woman in an apron touch glasses of wine behind a bar, under paper bells, tinsel and hanging bottles in straw.",
+   "where": "Marconi’s Restaurant, Mulberry Street, New York City",
+   "who": "Mr. and Mrs. Di Costanzo, the owners. Other captions say that the family held its yearly dinner there that night, that few customers came, and that a picture of their son, who was in the Army, hung by the flag.",
+   "photographer": "Marjory Collins",
+   "bio": "Marjory Collins (1912–1985), born in New York City, photographed for magazines before she joined the Office of War Information in 1942. She worked mostly on everyday life on the home front.",
+   "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USW3-013068-E",
+   "w": 996,
+   "h": 1024
+  }
  }
 };
