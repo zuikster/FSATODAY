@@ -1,0 +1,154 @@
+{
+ "signals": {
+  "weather": {
+   "line": "Today, Friday, January 1, 2027, heavy rain is falling on Los Angeles, a tornado touched down in Altadena on Thursday, and the Rose Parade has to wait until Saturday.",
+   "src": "Associated Press",
+   "url": "https://www.clickorlando.com/news/2027/01/01/new-year-starts-in-california-with-more-drenching-rains-and-blizzard-conditions-in-the-mountains/"
+  },
+  "market": {
+   "line": "Today, Friday, January 1, 2027, Wall Street is closed. The Dow ended the year at 49,521, after losing 442 points on its last day.",
+   "src": "Close of December 31, St. Louis Fed",
+   "url": "https://fred.stlouisfed.org/series/DJIA"
+  },
+  "fear": {
+   "line": "Today, Friday, January 1, 2027, Wall Street’s fear gauge, the VIX, has edged up to 16.8 from 15.6.",
+   "src": "Closes of December 30 and 29, Chicago Board Options Exchange, via St. Louis Fed",
+   "url": "https://fred.stlouisfed.org/series/VIXCLS"
+  },
+  "drought": {
+   "line": "Today, Friday, January 1, 2027, drought is loosening its hold. It covers 30% of the lower 48 states, down from 32% a week earlier.",
+   "src": "Maps of December 29 and 22, US Drought Monitor",
+   "url": "https://droughtmonitor.unl.edu/"
+  },
+  "jobless": {
+   "line": "Today, Friday, January 1, 2027, new unemployment claims stand at 188,000 a week, 6,000 more than the week before.",
+   "src": "Claims for the week ending December 26, St. Louis Fed",
+   "url": "https://fred.stlouisfed.org/series/ICSA"
+  },
+  "news": {
+   "line": "Today, Friday, January 1, 2027, the news begins the year a little lighter. In a sample of 6,532 stories from Thursday, 55% were negative, against 56% on Wednesday.",
+   "src": "A sample of stories collected by GDELT",
+   "url": "https://www.gdeltproject.org/"
+  }
+ },
+ "sets": [
+  [
+   {
+    "s": "weather",
+    "id": "2017718138",
+    "when": "September 1939",
+    "cap": "Boys watching parade, Letter Carriers Convention, Milwaukee, Wisconsin.",
+    "alt": "Three boys in worn trousers stand with their backs to us at the edge of a brick street while a band in white uniforms marches past; the frame cuts off the tops of their heads.",
+    "where": "Milwaukee, Wisconsin",
+    "who": "Unidentified. The archive calls them only boys.",
+    "story": "The parade is out of focus and the boys are sharp. Vachon stood behind them and let their backs tell it: a torn cuff, one trouser leg higher than the other, something white folded into a back pocket. The marchers were with the letter carriers’ union, which had been founded in Milwaukee in 1889 and came back for its convention fifty years later.",
+    "mood": "anticipation",
+    "why": "standing at the curb, waiting for the next thing to come down the street.",
+    "photographer": "John Vachon",
+    "bio": "John Vachon (1914–1975) joined the FSA in 1936 as an assistant messenger and learned photography while looking after its picture files. He was later a staff photographer for Look.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-001417-M5"
+   },
+   {
+    "s": "market",
+    "id": "2017737623",
+    "when": "September 1938",
+    "cap": "Farmer in store, Lake Dick Project, Arkansas.",
+    "alt": "A young man in a work shirt leans far back in a chair, one arm stretched along a wire bin of fruit, his eyes lowered.",
+    "where": "The store at Lake Dick, near Altheimer, Arkansas",
+    "who": "Unidentified. The archive calls him a farmer.",
+    "story": "Lake Dick was a government experiment: families ran one large cotton farm together, each household with an equal share. The general store belonged to the cooperative too, so the chair and the fruit beside him were partly his if he was a member. Lee was there in the cotton harvest. The cooperative was dissolved in 1945.",
+    "mood": "weariness",
+    "why": "leaning back at the end of it, with nothing left to add.",
+    "photographer": "Russell Lee",
+    "bio": "Russell Lee (1903–1986) trained as a chemical engineer, then turned to painting and photography. He joined the project in 1936 and was known for using direct flash indoors.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-011682-M4"
+   },
+   {
+    "s": "fear",
+    "id": "2017844182",
+    "when": "February 1943",
+    "cap": "Industrial training for war work offered to women by New York University under United States Government sponsorship. Measuring the right angle of a part for a radio receiver with a T square. New York, New York.",
+    "alt": "A young woman with painted nails, a large ring and a flowered blouse holds a steel measuring tool level with her chin and looks down along it.",
+    "where": "New York University, New York City",
+    "who": "Not named. The archive says that she had studied interior decorating.",
+    "story": "She had been learning to decorate rooms, and now she is checking whether a radio part is square. Collins photographed others in the same course: a former housewife measuring to a thousandth of an inch, and a teacher and a private secretary learning to use an electric drill.",
+    "mood": "exactness",
+    "why": "the smallest change matters, and she is looking for it.",
+    "photographer": "Marjory Collins",
+    "bio": "Marjory Collins (1912–1985), born in New York City, photographed for magazines before she joined the Office of War Information in 1942. She worked mostly on everyday life on the home front.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USW3-015976-D"
+   }
+  ],
+  [
+   {
+    "s": "drought",
+    "id": "2017722077",
+    "when": "January 1937",
+    "cap": "Orange picking, Polk County, Florida.",
+    "alt": "A picker stands high in the top of an orange tree beside a ladder that points into the sky, with a large white cloud behind.",
+    "where": "Polk County, Florida",
+    "who": "One picker is easy to see and is not named. Other captions in the series say that many of the pickers were migrants.",
+    "story": "The ladder goes up past the tree and ends in the air. From the ground Rothstein could fit in the whole grove and still give most of the picture to the sky. He followed the fruit that January from the trees to the canning plant, where he photographed the workers sitting outside at the change of shift.",
+    "mood": "openness",
+    "why": "green to the edges, and a great deal of sky.",
+    "photographer": "Arthur Rothstein",
+    "bio": "Arthur Rothstein (1915–1985) was 20 and just out of Columbia University when Roy Stryker, his former professor, hired him in 1935. He was the first photographer Stryker sent into the field, and later ran photography at Look.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-002381-M1"
+   },
+   {
+    "s": "jobless",
+    "id": "2017716279",
+    "when": "September 1936",
+    "cap": "Some are content to just “set,” Albany Fair, Vermont.",
+    "alt": "An old man with a white mustache and a cap sits in a patch of sun, elbow on his knee, in front of a torn circus poster; a horse stands in the shade behind him.",
+    "where": "The fair at Albany, Vermont",
+    "who": "Unidentified. The archive gives no name.",
+    "story": "The quotation marks around “set” are in the original caption. Around him the fair was busy: Mydans also photographed a three-legged race, a wheelbarrow race and a good deal of talk about livestock. This man has found the sun and a place to put his back. The poster beside him is for a circus.",
+    "mood": "contentment",
+    "why": "doing nothing, and in no hurry to stop.",
+    "photographer": "Carl Mydans",
+    "bio": "Carl Mydans (1907–2004) joined the program in 1935 and left the next year to become one of Life’s first staff photographers. He was later held prisoner by the Japanese for nearly two years.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-000765-M5"
+   },
+   {
+    "s": "news",
+    "id": "2017844284",
+    "when": "Fall 1943",
+    "cap": "Style show of clothes worn by better-dressed office workers, presented by the Chrysler Girls’ Club of the Chrysler Corporation at Saks Fifth Avenue store. Detroit, Michigan.",
+    "alt": "A smiling woman in a belted dress and high-heeled white sandals poses against a granite wall, a bag over her shoulder, looking off to the side.",
+    "where": "Detroit, Michigan",
+    "who": "Not named. The caption does not say whether she worked at Chrysler or was a model.",
+    "story": "The war was at its height and Detroit’s car factories were making weapons. The Office of War Information also wanted this: what a well-dressed secretary might wear to the office. She stands on the pavement as if on a stage, one foot forward, beside a long crack in the concrete.",
+    "mood": "brightness",
+    "why": "a smile over the shoulder, and a clean wall behind it.",
+    "photographer": "Arthur S. Siegel",
+    "bio": "Arthur S. Siegel (1913–1978), born in Detroit, photographed for the Office of War Information and the Army Air Corps during the war. He later headed the photography department at the Institute of Design in Chicago.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USW3-016078-C"
+   }
+  ]
+ ],
+ "thisday": {
+  "id": "2017724440",
+  "exact": false,
+  "when": "January 1939",
+  "cap": "Union barbershop, Herrin, Illinois.",
+  "alt": "Through a shop window painted “Union Hair Cuts 25¢,” a barber in a white jacket reaches for something while a customer sits under a striped cloth.",
+  "where": "Herrin, Illinois",
+  "who": "The barber and his customer are unidentified. Herrin was a coal town. Another caption says that only two of its mines were still working.",
+  "photographer": "Arthur Rothstein",
+  "bio": "Arthur Rothstein (1915–1985) was 20 and just out of Columbia University when Roy Stryker, his former professor, hired him in 1935. He was the first photographer Stryker sent into the field, and later ran photography at Look.",
+  "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-002976-M3"
+ },
+ "rejected": {
+  "id": "2017716088",
+  "rejected": true,
+  "when": "August 1936",
+  "cap": "Untitled. Possibly related to “Threshing, Tygart Valley, West Virginia.”",
+  "alt": "Straw flies from a machine beside a man in a hat, with hills behind him; the punched hole hangs in the pale sky like a black sun.",
+  "where": "Probably Tygart Valley, West Virginia",
+  "who": "Unidentified. The negative reached the Library with no caption. The date, place and photographer come from a related negative.",
+  "photographer": "Carl Mydans",
+  "bio": "Carl Mydans (1907–2004) joined the program in 1935 and left the next year to become one of Life’s first staff photographers. He was later held prisoner by the Japanese for nearly two years.",
+  "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-000722-M3"
+ }
+}
