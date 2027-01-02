@@ -1,0 +1,142 @@
+{
+ "signals": {
+  "weather": {
+   "line": "Today, Saturday, January 2, 2027, the rain is due to stop in Pasadena, and the Rose Parade, a day late, is to start at 8 in the morning.",
+   "src": "ABC News forecast, January 1",
+   "url": "https://abcnews.com/US/millions-extreme-flood-mudslide-threats-amid-west-coast/story?id=139296613"
+  },
+  "uncertainty": {
+   "line": "Today, Saturday, January 2, 2027, the index of economic policy uncertainty has jumped to 982, from 685 the day before.",
+   "src": "Readings for December 31 and 30, St. Louis Fed",
+   "url": "https://fred.stlouisfed.org/series/USEPUINDXD"
+  },
+  "food": {
+   "line": "Today, Saturday, January 2, 2027, a pound of white bread costs $1.88 on average, five cents more than in August.",
+   "src": "US city average for November, the latest published, St. Louis Fed",
+   "url": "https://fred.stlouisfed.org/series/APU0000702111"
+  },
+  "news": {
+   "line": "Today, Saturday, January 2, 2027, less than half of the news is negative. In a sample of 5,378 stories from New Year’s Day it was 49%, against 55% the day before.",
+   "src": "A sample of stories collected by GDELT",
+   "url": "https://www.gdeltproject.org/"
+  },
+  "sky": {
+   "line": "Today, Saturday, January 2, 2027, the moon is a thin crescent, 22% lit, and fading toward the new moon on Thursday.",
+   "src": "Calculated; moon phases, US Naval Observatory",
+   "url": "https://aa.usno.navy.mil/data/MoonPhases"
+  },
+  "crops": {
+   "line": "Today, Saturday, January 2, 2027, corn stands at $210 a metric ton, its second monthly fall in a row.",
+   "src": "World price for November, the latest published, St. Louis Fed",
+   "url": "https://fred.stlouisfed.org/series/PMAIZMTUSDM"
+  }
+ },
+ "sets": [
+  [
+   {
+    "s": "weather",
+    "id": "2017843209",
+    "when": "January 1943",
+    "cap": "Jewel Borders, a student. Bethune-Cookman College, Daytona Beach, Florida.",
+    "alt": "A smiling young woman with a long string of beads leans beside the rough trunk of a palm tree and looks up into the sun.",
+    "where": "Bethune-Cookman College, Daytona Beach, Florida",
+    "who": "Jewel Borders, a student at the college. The archive says nothing more about her.",
+    "story": "Parks photographed several students under these palms, and most of the captions say only “a student.” She is one of the few with a name. He had been sent to show a Black college in wartime, and he also followed its founder, Mary McLeod Bethune, who had just stepped down as president.",
+    "mood": "radiance",
+    "why": "the face of someone who has stepped out into the sun.",
+    "photographer": "Gordon Parks",
+    "bio": "Gordon Parks (1912–2006), born in Fort Scott, Kansas, came to the FSA on a fellowship. He went on to more than two decades at Life and directed The Learning Tree and Shaft.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USW3-014842-C"
+   },
+   {
+    "s": "uncertainty",
+    "id": "2017774871",
+    "when": "October 1941",
+    "cap": "New York City.",
+    "alt": "The Empire State Building and another tower stand pale in the haze above crowded rooftops, with the dark edge of a skyscraper close on the left.",
+    "where": "Midtown Manhattan, New York City",
+    "who": "No one is in the picture.",
+    "story": "The caption is three words long. Rothstein was high up in a tower, looking out over the roofs, and the haze has taken the edges off everything more than a few blocks away. He turned the camera in several directions from up there. It was October 1941, two months before the attack on Pearl Harbor.",
+    "mood": "haziness",
+    "why": "the big shapes are still there, but nothing behind them is clear.",
+    "photographer": "Arthur Rothstein",
+    "bio": "Arthur Rothstein (1915–1985) was 20 and just out of Columbia University when Roy Stryker, his former professor, hired him in 1935. He was the first photographer Stryker sent into the field, and later ran photography at Look.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF34-024323-D"
+   },
+   {
+    "s": "food",
+    "id": "2017770194",
+    "when": "June 1937",
+    "cap": "Feet of a cotton hoer near Clarksdale, Mississippi.",
+    "alt": "Seen from the knees down, a person in a checked skirt stands barefoot behind a pair of worn canvas shoes split at the toes.",
+    "where": "Near Clarksdale, Mississippi",
+    "who": "A Black cotton hoer, according to the archive. It gives no name.",
+    "story": "The shoes have been taken off and set in front of her, side by side. They are torn at the toes and the lace is a scrap. Lange wrote beside another picture from that month that the cotton hoers of the Delta worked from six in the morning to seven in the evening for one dollar.",
+    "mood": "endurance",
+    "why": "every cent counted, and the day still to stand through.",
+    "photographer": "Dorothea Lange",
+    "bio": "Dorothea Lange (1895–1965) ran a San Francisco portrait studio before turning to the streets in the Depression. She made this in the same year as “Migrant Mother.”",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF34-017285-C"
+   }
+  ],
+  [
+   {
+    "s": "news",
+    "id": "2017846919",
+    "when": "February 1943",
+    "cap": "William Heck’s son. Moreno Valley, Colfax County, New Mexico.",
+    "alt": "A small boy in a big felt hat and knitted gloves kneels on dry grass in front of a dog lying with its nose to the ground.",
+    "where": "Moreno Valley, Colfax County, New Mexico",
+    "who": "The son of the rancher William Heck. The archive does not give his first name or his age.",
+    "story": "The hat is a grown man’s shape and the gloves are too big for his hands. Whatever he has on the ground, the dog is more interested in it than in Collier. The boy’s father was a second-generation cattleman; that same month Collier photographed him shoeing a horse and holding his herd on the winter range.",
+    "mood": "tenderness",
+    "why": "a small thing between two friends, and nobody in a hurry.",
+    "photographer": "John Collier Jr.",
+    "bio": "John Collier Jr. (1913–1992) was left with hearing loss by a car accident at the age of eight. He grew up partly in Taos, New Mexico, and later wrote one of the first textbooks on using photography in anthropology.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USW3-018978-E"
+   },
+   {
+    "s": "sky",
+    "id": "2017745253",
+    "when": "1939",
+    "cap": "A government clerk’s room, showing a desk with books, telephone and directory, and a desk lamp on it. Washington, D.C.",
+    "alt": "A bent desk lamp throws light on scattered papers, an open address book and a black telephone; the rest of the room is dark.",
+    "where": "A clerk’s room in Washington, D.C.",
+    "who": "No one is in the picture. The archive does not name the clerk.",
+    "story": "It is a room someone lives in: there are country scenes on the wallpaper, and the telephone sits on top of the directory. The lamp is on, the papers are spread out, and the chair’s owner is missing. Myers also photographed Washington’s office workers going home in the afternoon, on foot and by streetcar.",
+    "mood": "solitude",
+    "why": "one small light, and darkness all around it.",
+    "photographer": "David Myers",
+    "bio": "David Myers (1914–2004), born in Auburn, New York, photographed for the FSA as a young man after seeing Walker Evans’s work. He became a cinematographer and filmed Woodstock and The Last Waltz.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-015598-M2"
+   },
+   {
+    "s": "crops",
+    "id": "2017736190",
+    "when": "November 1937",
+    "cap": "Pupil in rural school. Williams County, North Dakota.",
+    "alt": "A boy in a dark wool jacket turns from his desk and looks straight into the camera; behind him, out of focus, a girl bites her finger and a boy rests his head on his hand.",
+    "where": "A country school in Williams County, North Dakota",
+    "who": "Unidentified. The archive calls him a pupil.",
+    "story": "The lesson is going on behind him, with something chalked on the blackboard, and he has turned all the way round to face Lee. He is not smiling. Lee photographed his classmates one at a time in the same way. This was dust country: in Williston, the county seat, he photographed the sidewalks that month after a dust storm.",
+    "mood": "seriousness",
+    "why": "a child looking at the thing as if he will be asked about it later.",
+    "photographer": "Russell Lee",
+    "bio": "Russell Lee (1903–1986) trained as a chemical engineer, then turned to painting and photography. He joined the project in 1936 and was known for using direct flash indoors.",
+    "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USF33-011374-M3"
+   }
+  ]
+ ],
+ "thisday": {
+  "id": "2017845945",
+  "exact": false,
+  "when": "January 1943",
+  "cap": "Father Cassidy, the Catholic priest of the parish of Peñasco, with his father, who is a rancher in Mora County. Taos County, New Mexico.",
+  "alt": "A young priest in glasses and a dark overcoat and an older man in a work jacket and cap sit side by side, looking at each other, with a dog between them.",
+  "where": "Taos County, New Mexico",
+  "who": "Father Cassidy, the priest at Peñasco, and his father, a rancher. The archive does not name the father or the dog.",
+  "photographer": "John Collier Jr.",
+  "bio": "John Collier Jr. (1913–1992) was left with hearing loss by a car accident at the age of eight. He grew up partly in Taos, New Mexico, and later wrote one of the first textbooks on using photography in anthropology.",
+  "credit": "Farm Security Administration/Office of War Information Collection, Library of Congress, Prints & Photographs Division, LC-USW3-017929-C"
+ }
+}

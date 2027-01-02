@@ -78,5 +78,10 @@
   "mean_tone": -0.9,
   "percent_negative": 54.7,
   "stories": 6532
+ },
+ "2027-01-01": {
+  "mean_tone": -0.38,
+  "percent_negative": 48.7,
+  "stories": 5378
  }
 }
